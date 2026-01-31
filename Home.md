@@ -18,7 +18,6 @@
 ## 🔗 קישורים מהירים
 * **[🕹️ שחקו עכשיו במשחק](https://giamat13.github.io/space-game)**
 * **[💬 דיווח על באגים](https://github.com/giamat13/space-game/issues)**
-* **[⭐ תנו כוכב לפרויקט!](https://github.com/giamat13/space-game)**
 
 ---
 
