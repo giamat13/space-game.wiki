@@ -1,154 +1,27 @@
-# 🛸 חלליות ויכולות (Skins)
+# ויקיפדיה - Space Defender
 
-כל חללית במשחק מangangs נתונים שמשפיעים על ירי, מהירות הקליעים, נזק ו-HP. חלליות מ
+ברוכים הבאים למשחק Space Defender! זהו משחק יריות חלל קלאסי עם מערכת חלליות מתקדמת.
 
-נפתחים לפי השלב המקסימלי שהשיגו השחקן.
+## תוכן עניינים
 
----
+### 🚀 חלליות
+- [[Classic](https://claude.ai/chat/ships/classic.md)](./ships/classic.md) - החללית הבסיסית
+- [[Interceptor](https://claude.ai/chat/ships/interceptor.md)](./ships/interceptor.md) - וריאנט מהיר
+- [[Tanker](https://claude.ai/chat/ships/tanker.md)](./ships/tanker.md) - שריון כבד
+- [[Phoenix](https://claude.ai/chat/ships/phoenix.md)](./ships/phoenix.md) - ירי מהיר ונזק מוגבר (נפתחת בשלב 3)
+- [[Vortex](https://claude.ai/chat/ships/vortex.md)](./ships/vortex.md) - קצב ירי אולטרה מהיר (נפתחת בשלב 5)
+- [[Joker](https://claude.ai/chat/ships/joker.md)](./ships/joker.md) - מצב כאוס ושלוש חיים (נפתחת בשלב 10)
 
-## 🔓 מערכת הפתיחה
+### 👾 אויבים
+- [[אויב אדום](https://claude.ai/chat/enemies/red-enemy.md)](./enemies/red-enemy.md) - אויב בסיסי
+- [[אויב כתום](https://claude.ai/chat/enemies/orange-enemy.md)](./enemies/orange-enemy.md) - אויב מתקדם עם HP גבוה
 
-ה-Skins נפתחים לפי השלב הגבוה ביותר שהשיגו השחקן אי פעם — גם אם השחקן הפסיד לאחר מכן. השלב המקסימלי נשמר ב-Cookie בשם `maxLevel`.
+### 🎯 אובייקטים
+- [[המבורגר](https://claude.ai/chat/objects/burger.md)](./objects/burger.md) - מזון לריפוי HP
+- [[אסטרואיד](https://claude.ai/chat/objects/asteroid.md)](./objects/asteroid.md) - מכשול מסוכן
 
-| Skin | שלב הפתיחה |
-|---|---|
-| Classic | פתוח מהתחילה |
-| Interceptor | פתוח מהתחילה |
-| Tanker | פתוח מהתחילה |
-| Phoenix | שלב 3 |
-| Vortex | שלב 5 |
-| Joker | שלב 10 |
-
-כשהשחקן מגיע לשלב הנדרש, ה-Skin נפתח אוטומטיות בשולמן הבחירה לפני תחילת משחק חדש. ה-Skin נשמר גם כאשר המשחק נפתח מחדש (נשמר ב-Cookie בשם `unlockedSkins`).
-
----
-
-## Classic
-
-| נתון | ערך |
-|---|---|
-| שלב הפתיחה | 0 (פתוח מהתחילה) |
-| Fire Rate | 1.0 |
-| Bullet Speed | 1.0 |
-| Bullet Damage | 1.0 |
-| HP מקסימלי | 200 (ברירת המחדל) |
-| יכולת מיוחדת | אין |
-| תיאור בקוד | `Balanced fighter` |
-
----
-
-## Interceptor
-
-| נתון | ערך |
-|---|---|
-| שלב הפתיחה | 0 (פתוח מהתחילה) |
-| Fire Rate | 1.0 |
-| Bullet Speed | 1.0 |
-| Bullet Damage | 1.0 |
-| HP מקסימלי | 200 (ברירת המחדל) |
-| יכולת מיוחדת | אין |
-| תיאור בקוד | `Speed variant` |
-
----
-
-## Tanker
-
-| נתון | ערך |
-|---|---|
-| שלב הפתיחה | 0 (פתוח מהתחילה) |
-| Fire Rate | 1.0 |
-| Bullet Speed | 1.0 |
-| Bullet Damage | 1.0 |
-| HP מקסימלי | 200 (ברירת המחדל) |
-| יכולת מיוחדת | אין |
-| תיאור בקוד | `Heavy armor` |
-
----
-
-## Phoenix
-
-| נתון | ערך |
-|---|---|
-| שלב הפתיחה | 3 |
-| Fire Rate | 1.3 |
-| Bullet Speed | 1.2 |
-| Bullet Damage | 1.5 |
-| HP מקסימלי | 200 (ברירת המחדל) |
-| יכולת מיוחדת | Phoenix Feathers |
-| תיאור בקוד | `Faster fire rate - More damage` |
-
-### יכולת מיוחדת — Phoenix Feathers
-
-* **תקופת הקירוב (Cooldown):** 30,000 מילשניות (30 שניות). הערך הוא `state.phoenixAbility.cooldown`.
-* **מה קורה כשמפעילים:** יורים 3 feathers אחד אחרי השני, כל אחד בהפרש של 100 מילשניות.
-* כל feather נועד לפי הכיוון של הPosition האחרון של העכבר — אותו `state.lastMouseX` ו-`state.lastMouseY`.
-* כל feather מ
- נזק של **5.0** לכל אוייב שהוא פוגע בו.
-* כשהofeather פוגע, הוא יוצר פוצץ עם **רדיוס של 150 פיקסלים** — כל אויב בתוך הרדיוס הזה מקבל נזק של 5.0 גם כן.
-
----
-
-## Vortex
-
-| נתון | ערך |
-|---|---|
-| שלב הפתיחה | 5 |
-| Fire Rate | 1.6 |
-| Bullet Speed | 1.4 |
-| Bullet Damage | 2.0 |
-| HP מקסימלי | 400 |
-| יכולת מיוחדת | Vortex Laser |
-| תיאור בקוד | `Ultra-fast fire - 2X dmg - 2X HP` |
-
-### יכולת מיוחדת — Vortex Laser
-
-* **תקופת הקירוב (Cooldown):** 45,000 מילשניות (45 שניות). הערך הוא `state.specialAbility.cooldown`.
-* **מה קורה כשמפעילים:**
-    * יוצר 12 קורות אור סביב השיפ, כל אחד בזוויות שוות (360 מחולקים ל-12).
-    * כל הקורות נמחקים אחרי 300 מילשניות.
-    * כל האויבים (red ו-orange) נהרגים מייד. red נותן **50 נקודות**, orange נותן **150 נקודות**.
-    * כל האסטרואידים נהרגים מייד (לא נותנים נקודות).
-    * כל הקליעי האויבים שמ
- כרגע בשטח נהרגים מייד.
-
----
-
-## Joker
-
-| נתון | ערך |
-|---|---|
-| שלב הפתיחה | 10 |
-| Fire Rate | 2.0 |
-| Bullet Speed | 1.6 |
-| Bullet Damage | 3.0 |
-| HP מקסימלי | 600 |
-| יכולת מיוחדת | Chaos Mode |
-| תיאור בקוד | `CHAOS MODE (45s CD) - Fire bullets - 2X fire rate - 3X dmg - 3 lives!` |
-| תכונה מיוחדת | `isFire: true` — הקליעים שלו הם קליעי אש |
-
-### יכולת מיוחדת — Chaos Mode
-
-* **תקופת הקירוב (Cooldown):** 45,000 מילשניות (45 שניות). הערך הוא `state.jokerAbility.cooldown`.
-* **משך הפעילות:** 10,000 מילשניות (10 שניות) מהרגע שהפעילו.
-* **מה קורה כשמפעילים:**
-    * כל האויבים שמ
- כרגע בשטח הופכים ל-**Chaotic**. הם מתחילים לירוב על אויבים אחרים (לא chaotic) בלבד.
-    * כל אוייב שהומר ל-Chaotic נותן **75% מהנקודות** מייד — אוטומטיות: red נותן `Math.floor(50 * 0.75) = 37` נקודות, orange נותן `Math.floor(150 * 0.75) = 112` נקודות.
-    * אוייבים chaotic נפתחים גם כן בשטח כל עוד Chaos Mode פעיל (תוך 10 השניות).
-    * כשהoיבים chaotic הרגו אוייב רגיל, אותו אוייב נותן **25 נקודות** לred ו-**75 נקודות** לorange.
-    * אוייבים chaotic לא נותנים נזק לשיפ של השחקן כשהם מגיעים לתחתון.
-* **חשוב:** אוייבים שהפכו ל-Chaotic נשאו כך גם כאשר ה-10 שניות נגמו. הEffect לא נמוחק.
-* כל אוייב chaotic מתחילה דלי ירי ראשון אחרי **1,000 מילשניות** (שניה אחת) מהמיר.
-
----
-
-## טבלת השוואה מלאה
-
-| Skin | Fire Rate | Bullet Speed | Bullet Damage | HP מקסימלי | Cooldown יכולת |
-|---|---|---|---|---|---|
-| Classic | 1.0 | 1.0 | 1.0 | 200 | — |
-| Interceptor | 1.0 | 1.0 | 1.0 | 200 | — |
-| Tanker | 1.0 | 1.0 | 1.0 | 200 | — |
-| Phoenix | 1.3 | 1.2 | 1.5 | 200 | 30s |
-| Vortex | 1.6 | 1.4 | 2.0 | 400 | 45s |
-| Joker | 2.0 | 1.6 | 3.0 | 600 | 45s |
+### ⚙️ מערכות
+- [[מערכת נקודות](https://claude.ai/chat/systems/score.md)](./systems/score.md) - איך צוברים נקודות
+- [[מערכת שלבים](https://claude.ai/chat/systems/levels.md)](./systems/levels.md) - התקדמות במשחק
+- [[לוח שיאים](https://claude.ai/chat/systems/leaderboard.md)](./systems/leaderboard.md) - תיעוד ההישגים שלך
+- [[הגדרות](https://claude.ai/chat/systems/settings.md)](./systems/settings.md) - התאמה אישית של המשחק
