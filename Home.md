@@ -1,117 +1,388 @@
+<a name="lang-he"></a>
+
 # SPACE GAME
 
-מדריך מלא למשחק: ספינות, אויבים, בוסים ומכניקות. הכל בשש שפות.
+מדריך מלא ל־**SPACE GAME**: ספינות, אויבים, בוסים ומכניקות. כל דף קיים בשש שפות.
 
-**בסיס:** [Gameplay-Basics](Gameplay-Basics) · [Controls](Controls) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Damage-and-Difficulty](Damage-and-Difficulty) · [Ammo](Ammo) · [Pickups](Pickups) · [Shop-and-Upgrades](Shop-and-Upgrades) · [Achievements](Achievements) · [Speedrun](Speedrun) · [Accounts-and-Leaderboards](Accounts-and-Leaderboards)
+**קפיצה לשפה:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
 
-**בוסים:** [Bosses](Bosses) · [Boss-Architect](Boss-Architect) · [Boss-Bastion](Boss-Bastion) · [Boss-Bombardier](Boss-Bombardier) · [Boss-Bulwark](Boss-Bulwark) · [Boss-Chrono](Boss-Chrono) · [Boss-Crusher](Boss-Crusher) · [Boss-Cubeking](Boss-Cubeking) · [Boss-Dreadnought](Boss-Dreadnought) · [Boss-Echo](Boss-Echo) · [Boss-Eclipse](Boss-Eclipse) · [Boss-Emperor](Boss-Emperor) · [Boss-Frost](Boss-Frost) · [Boss-Gale](Boss-Gale) · [Boss-Hive](Boss-Hive) · [Boss-Hydra](Boss-Hydra) · [Boss-Leech](Boss-Leech) · [Boss-Magnetar](Boss-Magnetar) · [Boss-Mitosis](Boss-Mitosis) · [Boss-Nightshade](Boss-Nightshade) · [Boss-Null](Boss-Null) · [Boss-Phantom](Boss-Phantom) · [Boss-Prism](Boss-Prism) · [Boss-Rampart](Boss-Rampart) · [Boss-Rebound](Boss-Rebound) · [Boss-Serpent](Boss-Serpent) · [Boss-Shardkeeper](Boss-Shardkeeper) · [Boss-Storm](Boss-Storm) · [Boss-Suneater](Boss-Suneater) · [Boss-Twins](Boss-Twins) · [Boss-Warden](Boss-Warden)
+## 🚀 התחילו כאן
 
-**אויבים:** [Enemies](Enemies) · [Enemy-Blue](Enemy-Blue) · [Enemy-Carrier](Enemy-Carrier) · [Enemy-Diver](Enemy-Diver) · [Enemy-Elite](Enemy-Elite) · [Enemy-Fighter](Enemy-Fighter) · [Enemy-Green](Enemy-Green) · [Enemy-Juggernaut](Enemy-Juggernaut) · [Enemy-Layer](Enemy-Layer) · [Enemy-Leech](Enemy-Leech) · [Enemy-Medic](Enemy-Medic) · [Enemy-Orange](Enemy-Orange) · [Enemy-Orbiter](Enemy-Orbiter) · [Enemy-Phase](Enemy-Phase) · [Enemy-Red](Enemy-Red) · [Enemy-Shard](Enemy-Shard) · [Enemy-Sniper](Enemy-Sniper) · [Enemy-Splitter](Enemy-Splitter) · [Enemy-Swarm](Enemy-Swarm) · [Enemy-Warden](Enemy-Warden) · [Enemy-Wasp](Enemy-Wasp) · [Enemy-Wraith](Enemy-Wraith)
+| דף | מה תמצאו |
+|---|---|
+| [Gameplay Basics](Gameplay-Basics) | איך משחקים, מטרת המשחק ולולאת המשחק |
+| [Controls](Controls) | מקשים, עכבר, מגע ושלט |
+| [Scoring](Scoring) | ניקוד, מטבעות ושיאים |
+| [Level Up](Level-Up) | עליית שלב |
+| [Damage and Difficulty](Damage-and-Difficulty) | נזק וקושי |
+| [Ammo](Ammo) | תחמושת |
+| [Pickups](Pickups) | מה אוספים ומה זה נותן |
+| [Shop and Upgrades](Shop-and-Upgrades) | חנות, שדרוגים וספינות |
 
-**ספינות:** [Ship-Classic](Ship-Classic) · [Ship-Dragon](Ship-Dragon) · [Ship-Interceptor](Ship-Interceptor) · [Ship-Joker](Ship-Joker) · [Ship-Phoenix](Ship-Phoenix) · [Ship-Tanker](Ship-Tanker) · [Ship-Vortex](Ship-Vortex)
+## 📚 קטגוריות
 
-**יכולות:** [Ability-Dragon-Inferno](Ability-Dragon-Inferno) · [Ability-Joker-Chaos](Ability-Joker-Chaos) · [Ability-Phoenix-Feathers](Ability-Phoenix-Feathers) · [Ability-Vortex-Laser](Ability-Vortex-Laser)
+**🛸 ספינות:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
 
-**מכניקות ומוטציות:** [Mech-Asteroids](Mech-Asteroids) · [Mech-Boss-Exposed](Mech-Boss-Exposed) · [Mech-Boss-Phases](Mech-Boss-Phases) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Mech-Boss-Rewards](Mech-Boss-Rewards) · [Mech-Burgers-and-Fat](Mech-Burgers-and-Fat) · [Mech-Clones](Mech-Clones) · [Mech-Corridor-Walls](Mech-Corridor-Walls) · [Mech-Darkness](Mech-Darkness) · [Mech-Dive](Mech-Dive) · [Mech-Ingredients](Mech-Ingredients) · [Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins) · [Mech-Kill-Heal](Mech-Kill-Heal) · [Mech-Lightning](Mech-Lightning) · [Mech-Nova](Mech-Nova) · [Mech-Orb](Mech-Orb) · [Mech-Pull](Mech-Pull) · [Mech-Shard-Ring](Mech-Shard-Ring) · [Mech-Time-Bomb](Mech-Time-Bomb) · [Mech-Wind](Mech-Wind) · [Mut-Bricks](Mut-Bricks) · [Mut-Dusk](Mut-Dusk) · [Mut-Escort](Mut-Escort) · [Mut-Gravity](Mut-Gravity) · [Mut-Meteors](Mut-Meteors) · [Mut-Mines](Mut-Mines) · [Mut-Missiles](Mut-Missiles) · [Mut-Orbs](Mut-Orbs) · [Mut-Shards](Mut-Shards) · [Mut-Storm](Mut-Storm)
+**⚡ יכולות מיוחדות:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
 
-**למפתחים ולהגדרות:** [Settings](Settings) · [Languages](Languages) · [Education-Mode](Education-Mode) · [Developer-Debug](Developer-Debug) · [Deployment](Deployment) · [Contributing](Contributing)
+<details><summary><b>👾 אויבים</b> (21) — [Enemies](Enemies)</summary>
+
+[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+
+</details>
+
+<details><summary><b>👹 בוסים</b> (30) — [Bosses](Bosses)</summary>
+
+[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+
+</details>
+
+<details><summary><b>🧩 מכניקות</b> (20)</summary>
+
+[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+
+</details>
+
+<details><summary><b>🧬 מוטציות של בוסים</b> (10)</summary>
+
+[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+</details>
+
+## ⚙️ חשבון, מצבים ופיתוח
+
+- [Accounts and Leaderboards](Accounts-and-Leaderboards) — חשבון, סנכרון וטבלאות שיאים
+- [Achievements](Achievements) — הישגים
+- [Speedrun](Speedrun) — ספידראן
+- [Education Mode](Education-Mode) — מצב חינוכי
+- [Settings](Settings) — הגדרות
+- [Languages](Languages) — שפות
+- [Developer Debug](Developer-Debug) — כלי דיבאג
+- [Deployment](Deployment) — פריסה
+- [Contributing](Contributing) — איך לתרום
 
 ---
 
+<a name="lang-en"></a>
+
 # SPACE GAME
 
-A complete guide to the game: ships, enemies, bosses and mechanics. Everything in six languages.
+The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Every page exists in six languages.
 
-**Basics:** [Gameplay-Basics](Gameplay-Basics) · [Controls](Controls) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Damage-and-Difficulty](Damage-and-Difficulty) · [Ammo](Ammo) · [Pickups](Pickups) · [Shop-and-Upgrades](Shop-and-Upgrades) · [Achievements](Achievements) · [Speedrun](Speedrun) · [Accounts-and-Leaderboards](Accounts-and-Leaderboards)
+**Jump to language:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
 
-**Bosses:** [Bosses](Bosses) · [Boss-Architect](Boss-Architect) · [Boss-Bastion](Boss-Bastion) · [Boss-Bombardier](Boss-Bombardier) · [Boss-Bulwark](Boss-Bulwark) · [Boss-Chrono](Boss-Chrono) · [Boss-Crusher](Boss-Crusher) · [Boss-Cubeking](Boss-Cubeking) · [Boss-Dreadnought](Boss-Dreadnought) · [Boss-Echo](Boss-Echo) · [Boss-Eclipse](Boss-Eclipse) · [Boss-Emperor](Boss-Emperor) · [Boss-Frost](Boss-Frost) · [Boss-Gale](Boss-Gale) · [Boss-Hive](Boss-Hive) · [Boss-Hydra](Boss-Hydra) · [Boss-Leech](Boss-Leech) · [Boss-Magnetar](Boss-Magnetar) · [Boss-Mitosis](Boss-Mitosis) · [Boss-Nightshade](Boss-Nightshade) · [Boss-Null](Boss-Null) · [Boss-Phantom](Boss-Phantom) · [Boss-Prism](Boss-Prism) · [Boss-Rampart](Boss-Rampart) · [Boss-Rebound](Boss-Rebound) · [Boss-Serpent](Boss-Serpent) · [Boss-Shardkeeper](Boss-Shardkeeper) · [Boss-Storm](Boss-Storm) · [Boss-Suneater](Boss-Suneater) · [Boss-Twins](Boss-Twins) · [Boss-Warden](Boss-Warden)
+## 🚀 Start here
 
-**Enemies:** [Enemies](Enemies) · [Enemy-Blue](Enemy-Blue) · [Enemy-Carrier](Enemy-Carrier) · [Enemy-Diver](Enemy-Diver) · [Enemy-Elite](Enemy-Elite) · [Enemy-Fighter](Enemy-Fighter) · [Enemy-Green](Enemy-Green) · [Enemy-Juggernaut](Enemy-Juggernaut) · [Enemy-Layer](Enemy-Layer) · [Enemy-Leech](Enemy-Leech) · [Enemy-Medic](Enemy-Medic) · [Enemy-Orange](Enemy-Orange) · [Enemy-Orbiter](Enemy-Orbiter) · [Enemy-Phase](Enemy-Phase) · [Enemy-Red](Enemy-Red) · [Enemy-Shard](Enemy-Shard) · [Enemy-Sniper](Enemy-Sniper) · [Enemy-Splitter](Enemy-Splitter) · [Enemy-Swarm](Enemy-Swarm) · [Enemy-Warden](Enemy-Warden) · [Enemy-Wasp](Enemy-Wasp) · [Enemy-Wraith](Enemy-Wraith)
+| Page | What you will find |
+|---|---|
+| [Gameplay Basics](Gameplay-Basics) | How to play, the goal and the game loop |
+| [Controls](Controls) | Keys, mouse, touch and gamepad |
+| [Scoring](Scoring) | Score, coins and records |
+| [Level Up](Level-Up) | Leveling up |
+| [Damage and Difficulty](Damage-and-Difficulty) | Damage and difficulty |
+| [Ammo](Ammo) | Ammo |
+| [Pickups](Pickups) | What you collect and what it does |
+| [Shop and Upgrades](Shop-and-Upgrades) | Shop, upgrades and ships |
 
-**Ships:** [Ship-Classic](Ship-Classic) · [Ship-Dragon](Ship-Dragon) · [Ship-Interceptor](Ship-Interceptor) · [Ship-Joker](Ship-Joker) · [Ship-Phoenix](Ship-Phoenix) · [Ship-Tanker](Ship-Tanker) · [Ship-Vortex](Ship-Vortex)
+## 📚 Categories
 
-**Abilities:** [Ability-Dragon-Inferno](Ability-Dragon-Inferno) · [Ability-Joker-Chaos](Ability-Joker-Chaos) · [Ability-Phoenix-Feathers](Ability-Phoenix-Feathers) · [Ability-Vortex-Laser](Ability-Vortex-Laser)
+**🛸 Ships:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
 
-**Mechanics and mutations:** [Mech-Asteroids](Mech-Asteroids) · [Mech-Boss-Exposed](Mech-Boss-Exposed) · [Mech-Boss-Phases](Mech-Boss-Phases) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Mech-Boss-Rewards](Mech-Boss-Rewards) · [Mech-Burgers-and-Fat](Mech-Burgers-and-Fat) · [Mech-Clones](Mech-Clones) · [Mech-Corridor-Walls](Mech-Corridor-Walls) · [Mech-Darkness](Mech-Darkness) · [Mech-Dive](Mech-Dive) · [Mech-Ingredients](Mech-Ingredients) · [Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins) · [Mech-Kill-Heal](Mech-Kill-Heal) · [Mech-Lightning](Mech-Lightning) · [Mech-Nova](Mech-Nova) · [Mech-Orb](Mech-Orb) · [Mech-Pull](Mech-Pull) · [Mech-Shard-Ring](Mech-Shard-Ring) · [Mech-Time-Bomb](Mech-Time-Bomb) · [Mech-Wind](Mech-Wind) · [Mut-Bricks](Mut-Bricks) · [Mut-Dusk](Mut-Dusk) · [Mut-Escort](Mut-Escort) · [Mut-Gravity](Mut-Gravity) · [Mut-Meteors](Mut-Meteors) · [Mut-Mines](Mut-Mines) · [Mut-Missiles](Mut-Missiles) · [Mut-Orbs](Mut-Orbs) · [Mut-Shards](Mut-Shards) · [Mut-Storm](Mut-Storm)
+**⚡ Special abilities:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
 
-**Developers and settings:** [Settings](Settings) · [Languages](Languages) · [Education-Mode](Education-Mode) · [Developer-Debug](Developer-Debug) · [Deployment](Deployment) · [Contributing](Contributing)
+<details><summary><b>👾 Enemies</b> (21) — [Enemies](Enemies)</summary>
+
+[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+
+</details>
+
+<details><summary><b>👹 Bosses</b> (30) — [Bosses](Bosses)</summary>
+
+[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+
+</details>
+
+<details><summary><b>🧩 Mechanics</b> (20)</summary>
+
+[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+
+</details>
+
+<details><summary><b>🧬 Boss mutations</b> (10)</summary>
+
+[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+</details>
+
+## ⚙️ Account, modes and development
+
+- [Accounts and Leaderboards](Accounts-and-Leaderboards) — Account, sync and leaderboards
+- [Achievements](Achievements) — Achievements
+- [Speedrun](Speedrun) — Speedrun
+- [Education Mode](Education-Mode) — Education mode
+- [Settings](Settings) — Settings
+- [Languages](Languages) — Languages
+- [Developer Debug](Developer-Debug) — Debug tools
+- [Deployment](Deployment) — Deployment
+- [Contributing](Contributing) — How to contribute
 
 ---
 
+<a name="lang-ar"></a>
+
 # SPACE GAME
 
-دليل كامل للعبة: السفن والأعداء والزعماء والميكانيكا. كل شيء بست لغات.
+الدليل الكامل للعبة **SPACE GAME**: السفن والأعداء والزعماء والميكانيكا. كل صفحة متوفرة بست لغات.
 
-**الأساسيات:** [Gameplay-Basics](Gameplay-Basics) · [Controls](Controls) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Damage-and-Difficulty](Damage-and-Difficulty) · [Ammo](Ammo) · [Pickups](Pickups) · [Shop-and-Upgrades](Shop-and-Upgrades) · [Achievements](Achievements) · [Speedrun](Speedrun) · [Accounts-and-Leaderboards](Accounts-and-Leaderboards)
+**انتقل إلى اللغة:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
 
-**الزعماء:** [Bosses](Bosses) · [Boss-Architect](Boss-Architect) · [Boss-Bastion](Boss-Bastion) · [Boss-Bombardier](Boss-Bombardier) · [Boss-Bulwark](Boss-Bulwark) · [Boss-Chrono](Boss-Chrono) · [Boss-Crusher](Boss-Crusher) · [Boss-Cubeking](Boss-Cubeking) · [Boss-Dreadnought](Boss-Dreadnought) · [Boss-Echo](Boss-Echo) · [Boss-Eclipse](Boss-Eclipse) · [Boss-Emperor](Boss-Emperor) · [Boss-Frost](Boss-Frost) · [Boss-Gale](Boss-Gale) · [Boss-Hive](Boss-Hive) · [Boss-Hydra](Boss-Hydra) · [Boss-Leech](Boss-Leech) · [Boss-Magnetar](Boss-Magnetar) · [Boss-Mitosis](Boss-Mitosis) · [Boss-Nightshade](Boss-Nightshade) · [Boss-Null](Boss-Null) · [Boss-Phantom](Boss-Phantom) · [Boss-Prism](Boss-Prism) · [Boss-Rampart](Boss-Rampart) · [Boss-Rebound](Boss-Rebound) · [Boss-Serpent](Boss-Serpent) · [Boss-Shardkeeper](Boss-Shardkeeper) · [Boss-Storm](Boss-Storm) · [Boss-Suneater](Boss-Suneater) · [Boss-Twins](Boss-Twins) · [Boss-Warden](Boss-Warden)
+## 🚀 ابدأ من هنا
 
-**الأعداء:** [Enemies](Enemies) · [Enemy-Blue](Enemy-Blue) · [Enemy-Carrier](Enemy-Carrier) · [Enemy-Diver](Enemy-Diver) · [Enemy-Elite](Enemy-Elite) · [Enemy-Fighter](Enemy-Fighter) · [Enemy-Green](Enemy-Green) · [Enemy-Juggernaut](Enemy-Juggernaut) · [Enemy-Layer](Enemy-Layer) · [Enemy-Leech](Enemy-Leech) · [Enemy-Medic](Enemy-Medic) · [Enemy-Orange](Enemy-Orange) · [Enemy-Orbiter](Enemy-Orbiter) · [Enemy-Phase](Enemy-Phase) · [Enemy-Red](Enemy-Red) · [Enemy-Shard](Enemy-Shard) · [Enemy-Sniper](Enemy-Sniper) · [Enemy-Splitter](Enemy-Splitter) · [Enemy-Swarm](Enemy-Swarm) · [Enemy-Warden](Enemy-Warden) · [Enemy-Wasp](Enemy-Wasp) · [Enemy-Wraith](Enemy-Wraith)
+| الصفحة | ماذا ستجد |
+|---|---|
+| [Gameplay Basics](Gameplay-Basics) | كيف تلعب والهدف وحلقة اللعب |
+| [Controls](Controls) | المفاتيح والفأرة واللمس وذراع التحكم |
+| [Scoring](Scoring) | النقاط والعملات والأرقام القياسية |
+| [Level Up](Level-Up) | رفع المستوى |
+| [Damage and Difficulty](Damage-and-Difficulty) | الضرر والصعوبة |
+| [Ammo](Ammo) | الذخيرة |
+| [Pickups](Pickups) | ما تجمعه وفائدته |
+| [Shop and Upgrades](Shop-and-Upgrades) | المتجر والترقيات والسفن |
 
-**السفن:** [Ship-Classic](Ship-Classic) · [Ship-Dragon](Ship-Dragon) · [Ship-Interceptor](Ship-Interceptor) · [Ship-Joker](Ship-Joker) · [Ship-Phoenix](Ship-Phoenix) · [Ship-Tanker](Ship-Tanker) · [Ship-Vortex](Ship-Vortex)
+## 📚 الفئات
 
-**القدرات:** [Ability-Dragon-Inferno](Ability-Dragon-Inferno) · [Ability-Joker-Chaos](Ability-Joker-Chaos) · [Ability-Phoenix-Feathers](Ability-Phoenix-Feathers) · [Ability-Vortex-Laser](Ability-Vortex-Laser)
+**🛸 السفن:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
 
-**الميكانيكا والطفرات:** [Mech-Asteroids](Mech-Asteroids) · [Mech-Boss-Exposed](Mech-Boss-Exposed) · [Mech-Boss-Phases](Mech-Boss-Phases) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Mech-Boss-Rewards](Mech-Boss-Rewards) · [Mech-Burgers-and-Fat](Mech-Burgers-and-Fat) · [Mech-Clones](Mech-Clones) · [Mech-Corridor-Walls](Mech-Corridor-Walls) · [Mech-Darkness](Mech-Darkness) · [Mech-Dive](Mech-Dive) · [Mech-Ingredients](Mech-Ingredients) · [Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins) · [Mech-Kill-Heal](Mech-Kill-Heal) · [Mech-Lightning](Mech-Lightning) · [Mech-Nova](Mech-Nova) · [Mech-Orb](Mech-Orb) · [Mech-Pull](Mech-Pull) · [Mech-Shard-Ring](Mech-Shard-Ring) · [Mech-Time-Bomb](Mech-Time-Bomb) · [Mech-Wind](Mech-Wind) · [Mut-Bricks](Mut-Bricks) · [Mut-Dusk](Mut-Dusk) · [Mut-Escort](Mut-Escort) · [Mut-Gravity](Mut-Gravity) · [Mut-Meteors](Mut-Meteors) · [Mut-Mines](Mut-Mines) · [Mut-Missiles](Mut-Missiles) · [Mut-Orbs](Mut-Orbs) · [Mut-Shards](Mut-Shards) · [Mut-Storm](Mut-Storm)
+**⚡ القدرات الخاصة:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
 
-**المطورون والإعدادات:** [Settings](Settings) · [Languages](Languages) · [Education-Mode](Education-Mode) · [Developer-Debug](Developer-Debug) · [Deployment](Deployment) · [Contributing](Contributing)
+<details><summary><b>👾 الأعداء</b> (21) — [Enemies](Enemies)</summary>
+
+[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+
+</details>
+
+<details><summary><b>👹 الزعماء</b> (30) — [Bosses](Bosses)</summary>
+
+[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+
+</details>
+
+<details><summary><b>🧩 الميكانيكا</b> (20)</summary>
+
+[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+
+</details>
+
+<details><summary><b>🧬 طفرات الزعماء</b> (10)</summary>
+
+[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+</details>
+
+## ⚙️ الحساب والأوضاع والتطوير
+
+- [Accounts and Leaderboards](Accounts-and-Leaderboards) — الحساب والمزامنة وقوائم المتصدرين
+- [Achievements](Achievements) — الإنجازات
+- [Speedrun](Speedrun) — التحدي السريع
+- [Education Mode](Education-Mode) — الوضع التعليمي
+- [Settings](Settings) — الإعدادات
+- [Languages](Languages) — اللغات
+- [Developer Debug](Developer-Debug) — أدوات التصحيح
+- [Deployment](Deployment) — النشر
+- [Contributing](Contributing) — كيف تساهم
 
 ---
 
+<a name="lang-ru"></a>
+
 # SPACE GAME
 
-Полное руководство по игре: корабли, враги, боссы и механики. Всё на шести языках.
+Полное руководство по **SPACE GAME**: корабли, враги, боссы и механики. Каждая страница есть на шести языках.
 
-**Основы:** [Gameplay-Basics](Gameplay-Basics) · [Controls](Controls) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Damage-and-Difficulty](Damage-and-Difficulty) · [Ammo](Ammo) · [Pickups](Pickups) · [Shop-and-Upgrades](Shop-and-Upgrades) · [Achievements](Achievements) · [Speedrun](Speedrun) · [Accounts-and-Leaderboards](Accounts-and-Leaderboards)
+**Перейти к языку:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
 
-**Боссы:** [Bosses](Bosses) · [Boss-Architect](Boss-Architect) · [Boss-Bastion](Boss-Bastion) · [Boss-Bombardier](Boss-Bombardier) · [Boss-Bulwark](Boss-Bulwark) · [Boss-Chrono](Boss-Chrono) · [Boss-Crusher](Boss-Crusher) · [Boss-Cubeking](Boss-Cubeking) · [Boss-Dreadnought](Boss-Dreadnought) · [Boss-Echo](Boss-Echo) · [Boss-Eclipse](Boss-Eclipse) · [Boss-Emperor](Boss-Emperor) · [Boss-Frost](Boss-Frost) · [Boss-Gale](Boss-Gale) · [Boss-Hive](Boss-Hive) · [Boss-Hydra](Boss-Hydra) · [Boss-Leech](Boss-Leech) · [Boss-Magnetar](Boss-Magnetar) · [Boss-Mitosis](Boss-Mitosis) · [Boss-Nightshade](Boss-Nightshade) · [Boss-Null](Boss-Null) · [Boss-Phantom](Boss-Phantom) · [Boss-Prism](Boss-Prism) · [Boss-Rampart](Boss-Rampart) · [Boss-Rebound](Boss-Rebound) · [Boss-Serpent](Boss-Serpent) · [Boss-Shardkeeper](Boss-Shardkeeper) · [Boss-Storm](Boss-Storm) · [Boss-Suneater](Boss-Suneater) · [Boss-Twins](Boss-Twins) · [Boss-Warden](Boss-Warden)
+## 🚀 Начните здесь
 
-**Враги:** [Enemies](Enemies) · [Enemy-Blue](Enemy-Blue) · [Enemy-Carrier](Enemy-Carrier) · [Enemy-Diver](Enemy-Diver) · [Enemy-Elite](Enemy-Elite) · [Enemy-Fighter](Enemy-Fighter) · [Enemy-Green](Enemy-Green) · [Enemy-Juggernaut](Enemy-Juggernaut) · [Enemy-Layer](Enemy-Layer) · [Enemy-Leech](Enemy-Leech) · [Enemy-Medic](Enemy-Medic) · [Enemy-Orange](Enemy-Orange) · [Enemy-Orbiter](Enemy-Orbiter) · [Enemy-Phase](Enemy-Phase) · [Enemy-Red](Enemy-Red) · [Enemy-Shard](Enemy-Shard) · [Enemy-Sniper](Enemy-Sniper) · [Enemy-Splitter](Enemy-Splitter) · [Enemy-Swarm](Enemy-Swarm) · [Enemy-Warden](Enemy-Warden) · [Enemy-Wasp](Enemy-Wasp) · [Enemy-Wraith](Enemy-Wraith)
+| Страница | Что внутри |
+|---|---|
+| [Gameplay Basics](Gameplay-Basics) | Как играть, цель и игровой цикл |
+| [Controls](Controls) | Клавиши, мышь, касания и геймпад |
+| [Scoring](Scoring) | Очки, монеты и рекорды |
+| [Level Up](Level-Up) | Повышение уровня |
+| [Damage and Difficulty](Damage-and-Difficulty) | Урон и сложность |
+| [Ammo](Ammo) | Боезапас |
+| [Pickups](Pickups) | Что собирать и зачем |
+| [Shop and Upgrades](Shop-and-Upgrades) | Магазин, улучшения и корабли |
 
-**Корабли:** [Ship-Classic](Ship-Classic) · [Ship-Dragon](Ship-Dragon) · [Ship-Interceptor](Ship-Interceptor) · [Ship-Joker](Ship-Joker) · [Ship-Phoenix](Ship-Phoenix) · [Ship-Tanker](Ship-Tanker) · [Ship-Vortex](Ship-Vortex)
+## 📚 Категории
 
-**Способности:** [Ability-Dragon-Inferno](Ability-Dragon-Inferno) · [Ability-Joker-Chaos](Ability-Joker-Chaos) · [Ability-Phoenix-Feathers](Ability-Phoenix-Feathers) · [Ability-Vortex-Laser](Ability-Vortex-Laser)
+**🛸 Корабли:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
 
-**Механики и мутации:** [Mech-Asteroids](Mech-Asteroids) · [Mech-Boss-Exposed](Mech-Boss-Exposed) · [Mech-Boss-Phases](Mech-Boss-Phases) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Mech-Boss-Rewards](Mech-Boss-Rewards) · [Mech-Burgers-and-Fat](Mech-Burgers-and-Fat) · [Mech-Clones](Mech-Clones) · [Mech-Corridor-Walls](Mech-Corridor-Walls) · [Mech-Darkness](Mech-Darkness) · [Mech-Dive](Mech-Dive) · [Mech-Ingredients](Mech-Ingredients) · [Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins) · [Mech-Kill-Heal](Mech-Kill-Heal) · [Mech-Lightning](Mech-Lightning) · [Mech-Nova](Mech-Nova) · [Mech-Orb](Mech-Orb) · [Mech-Pull](Mech-Pull) · [Mech-Shard-Ring](Mech-Shard-Ring) · [Mech-Time-Bomb](Mech-Time-Bomb) · [Mech-Wind](Mech-Wind) · [Mut-Bricks](Mut-Bricks) · [Mut-Dusk](Mut-Dusk) · [Mut-Escort](Mut-Escort) · [Mut-Gravity](Mut-Gravity) · [Mut-Meteors](Mut-Meteors) · [Mut-Mines](Mut-Mines) · [Mut-Missiles](Mut-Missiles) · [Mut-Orbs](Mut-Orbs) · [Mut-Shards](Mut-Shards) · [Mut-Storm](Mut-Storm)
+**⚡ Особые способности:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
 
-**Разработчикам и настройки:** [Settings](Settings) · [Languages](Languages) · [Education-Mode](Education-Mode) · [Developer-Debug](Developer-Debug) · [Deployment](Deployment) · [Contributing](Contributing)
+<details><summary><b>👾 Враги</b> (21) — [Enemies](Enemies)</summary>
+
+[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+
+</details>
+
+<details><summary><b>👹 Боссы</b> (30) — [Bosses](Bosses)</summary>
+
+[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+
+</details>
+
+<details><summary><b>🧩 Механики</b> (20)</summary>
+
+[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+
+</details>
+
+<details><summary><b>🧬 Мутации боссов</b> (10)</summary>
+
+[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+</details>
+
+## ⚙️ Аккаунт, режимы и разработка
+
+- [Accounts and Leaderboards](Accounts-and-Leaderboards) — Аккаунт, синхронизация и таблицы лидеров
+- [Achievements](Achievements) — Достижения
+- [Speedrun](Speedrun) — Спидран
+- [Education Mode](Education-Mode) — Учебный режим
+- [Settings](Settings) — Настройки
+- [Languages](Languages) — Языки
+- [Developer Debug](Developer-Debug) — Отладка
+- [Deployment](Deployment) — Публикация
+- [Contributing](Contributing) — Как внести вклад
 
 ---
 
+<a name="lang-fr"></a>
+
 # SPACE GAME
 
-Guide complet du jeu : vaisseaux, ennemis, boss et mécaniques. Tout en six langues.
+Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Chaque page existe en six langues.
 
-**Bases:** [Gameplay-Basics](Gameplay-Basics) · [Controls](Controls) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Damage-and-Difficulty](Damage-and-Difficulty) · [Ammo](Ammo) · [Pickups](Pickups) · [Shop-and-Upgrades](Shop-and-Upgrades) · [Achievements](Achievements) · [Speedrun](Speedrun) · [Accounts-and-Leaderboards](Accounts-and-Leaderboards)
+**Aller à la langue:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
 
-**Boss:** [Bosses](Bosses) · [Boss-Architect](Boss-Architect) · [Boss-Bastion](Boss-Bastion) · [Boss-Bombardier](Boss-Bombardier) · [Boss-Bulwark](Boss-Bulwark) · [Boss-Chrono](Boss-Chrono) · [Boss-Crusher](Boss-Crusher) · [Boss-Cubeking](Boss-Cubeking) · [Boss-Dreadnought](Boss-Dreadnought) · [Boss-Echo](Boss-Echo) · [Boss-Eclipse](Boss-Eclipse) · [Boss-Emperor](Boss-Emperor) · [Boss-Frost](Boss-Frost) · [Boss-Gale](Boss-Gale) · [Boss-Hive](Boss-Hive) · [Boss-Hydra](Boss-Hydra) · [Boss-Leech](Boss-Leech) · [Boss-Magnetar](Boss-Magnetar) · [Boss-Mitosis](Boss-Mitosis) · [Boss-Nightshade](Boss-Nightshade) · [Boss-Null](Boss-Null) · [Boss-Phantom](Boss-Phantom) · [Boss-Prism](Boss-Prism) · [Boss-Rampart](Boss-Rampart) · [Boss-Rebound](Boss-Rebound) · [Boss-Serpent](Boss-Serpent) · [Boss-Shardkeeper](Boss-Shardkeeper) · [Boss-Storm](Boss-Storm) · [Boss-Suneater](Boss-Suneater) · [Boss-Twins](Boss-Twins) · [Boss-Warden](Boss-Warden)
+## 🚀 Commencez ici
 
-**Ennemis:** [Enemies](Enemies) · [Enemy-Blue](Enemy-Blue) · [Enemy-Carrier](Enemy-Carrier) · [Enemy-Diver](Enemy-Diver) · [Enemy-Elite](Enemy-Elite) · [Enemy-Fighter](Enemy-Fighter) · [Enemy-Green](Enemy-Green) · [Enemy-Juggernaut](Enemy-Juggernaut) · [Enemy-Layer](Enemy-Layer) · [Enemy-Leech](Enemy-Leech) · [Enemy-Medic](Enemy-Medic) · [Enemy-Orange](Enemy-Orange) · [Enemy-Orbiter](Enemy-Orbiter) · [Enemy-Phase](Enemy-Phase) · [Enemy-Red](Enemy-Red) · [Enemy-Shard](Enemy-Shard) · [Enemy-Sniper](Enemy-Sniper) · [Enemy-Splitter](Enemy-Splitter) · [Enemy-Swarm](Enemy-Swarm) · [Enemy-Warden](Enemy-Warden) · [Enemy-Wasp](Enemy-Wasp) · [Enemy-Wraith](Enemy-Wraith)
+| Page | Contenu |
+|---|---|
+| [Gameplay Basics](Gameplay-Basics) | Comment jouer, le but et la boucle de jeu |
+| [Controls](Controls) | Touches, souris, tactile et manette |
+| [Scoring](Scoring) | Score, pièces et records |
+| [Level Up](Level-Up) | Montée de niveau |
+| [Damage and Difficulty](Damage-and-Difficulty) | Dégâts et difficulté |
+| [Ammo](Ammo) | Munitions |
+| [Pickups](Pickups) | Ce que vous ramassez et à quoi ça sert |
+| [Shop and Upgrades](Shop-and-Upgrades) | Boutique, améliorations et vaisseaux |
 
-**Vaisseaux:** [Ship-Classic](Ship-Classic) · [Ship-Dragon](Ship-Dragon) · [Ship-Interceptor](Ship-Interceptor) · [Ship-Joker](Ship-Joker) · [Ship-Phoenix](Ship-Phoenix) · [Ship-Tanker](Ship-Tanker) · [Ship-Vortex](Ship-Vortex)
+## 📚 Catégories
 
-**Capacités:** [Ability-Dragon-Inferno](Ability-Dragon-Inferno) · [Ability-Joker-Chaos](Ability-Joker-Chaos) · [Ability-Phoenix-Feathers](Ability-Phoenix-Feathers) · [Ability-Vortex-Laser](Ability-Vortex-Laser)
+**🛸 Vaisseaux:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
 
-**Mécaniques et mutations:** [Mech-Asteroids](Mech-Asteroids) · [Mech-Boss-Exposed](Mech-Boss-Exposed) · [Mech-Boss-Phases](Mech-Boss-Phases) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Mech-Boss-Rewards](Mech-Boss-Rewards) · [Mech-Burgers-and-Fat](Mech-Burgers-and-Fat) · [Mech-Clones](Mech-Clones) · [Mech-Corridor-Walls](Mech-Corridor-Walls) · [Mech-Darkness](Mech-Darkness) · [Mech-Dive](Mech-Dive) · [Mech-Ingredients](Mech-Ingredients) · [Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins) · [Mech-Kill-Heal](Mech-Kill-Heal) · [Mech-Lightning](Mech-Lightning) · [Mech-Nova](Mech-Nova) · [Mech-Orb](Mech-Orb) · [Mech-Pull](Mech-Pull) · [Mech-Shard-Ring](Mech-Shard-Ring) · [Mech-Time-Bomb](Mech-Time-Bomb) · [Mech-Wind](Mech-Wind) · [Mut-Bricks](Mut-Bricks) · [Mut-Dusk](Mut-Dusk) · [Mut-Escort](Mut-Escort) · [Mut-Gravity](Mut-Gravity) · [Mut-Meteors](Mut-Meteors) · [Mut-Mines](Mut-Mines) · [Mut-Missiles](Mut-Missiles) · [Mut-Orbs](Mut-Orbs) · [Mut-Shards](Mut-Shards) · [Mut-Storm](Mut-Storm)
+**⚡ Capacités spéciales:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
 
-**Développeurs et réglages:** [Settings](Settings) · [Languages](Languages) · [Education-Mode](Education-Mode) · [Developer-Debug](Developer-Debug) · [Deployment](Deployment) · [Contributing](Contributing)
+<details><summary><b>👾 Ennemis</b> (21) — [Enemies](Enemies)</summary>
+
+[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+
+</details>
+
+<details><summary><b>👹 Boss</b> (30) — [Bosses](Bosses)</summary>
+
+[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+
+</details>
+
+<details><summary><b>🧩 Mécaniques</b> (20)</summary>
+
+[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+
+</details>
+
+<details><summary><b>🧬 Mutations des boss</b> (10)</summary>
+
+[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+</details>
+
+## ⚙️ Compte, modes et développement
+
+- [Accounts and Leaderboards](Accounts-and-Leaderboards) — Compte, synchronisation et classements
+- [Achievements](Achievements) — Succès
+- [Speedrun](Speedrun) — Speedrun
+- [Education Mode](Education-Mode) — Mode éducatif
+- [Settings](Settings) — Paramètres
+- [Languages](Languages) — Langues
+- [Developer Debug](Developer-Debug) — Outils de débogage
+- [Deployment](Deployment) — Déploiement
+- [Contributing](Contributing) — Comment contribuer
 
 ---
 
+<a name="lang-es"></a>
+
 # SPACE GAME
 
-Guía completa del juego: naves, enemigos, jefes y mecánicas. Todo en seis idiomas.
+La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada página existe en seis idiomas.
 
-**Básicos:** [Gameplay-Basics](Gameplay-Basics) · [Controls](Controls) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Damage-and-Difficulty](Damage-and-Difficulty) · [Ammo](Ammo) · [Pickups](Pickups) · [Shop-and-Upgrades](Shop-and-Upgrades) · [Achievements](Achievements) · [Speedrun](Speedrun) · [Accounts-and-Leaderboards](Accounts-and-Leaderboards)
+**Ir al idioma:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
 
-**Jefes:** [Bosses](Bosses) · [Boss-Architect](Boss-Architect) · [Boss-Bastion](Boss-Bastion) · [Boss-Bombardier](Boss-Bombardier) · [Boss-Bulwark](Boss-Bulwark) · [Boss-Chrono](Boss-Chrono) · [Boss-Crusher](Boss-Crusher) · [Boss-Cubeking](Boss-Cubeking) · [Boss-Dreadnought](Boss-Dreadnought) · [Boss-Echo](Boss-Echo) · [Boss-Eclipse](Boss-Eclipse) · [Boss-Emperor](Boss-Emperor) · [Boss-Frost](Boss-Frost) · [Boss-Gale](Boss-Gale) · [Boss-Hive](Boss-Hive) · [Boss-Hydra](Boss-Hydra) · [Boss-Leech](Boss-Leech) · [Boss-Magnetar](Boss-Magnetar) · [Boss-Mitosis](Boss-Mitosis) · [Boss-Nightshade](Boss-Nightshade) · [Boss-Null](Boss-Null) · [Boss-Phantom](Boss-Phantom) · [Boss-Prism](Boss-Prism) · [Boss-Rampart](Boss-Rampart) · [Boss-Rebound](Boss-Rebound) · [Boss-Serpent](Boss-Serpent) · [Boss-Shardkeeper](Boss-Shardkeeper) · [Boss-Storm](Boss-Storm) · [Boss-Suneater](Boss-Suneater) · [Boss-Twins](Boss-Twins) · [Boss-Warden](Boss-Warden)
+## 🚀 Empieza aquí
 
-**Enemigos:** [Enemies](Enemies) · [Enemy-Blue](Enemy-Blue) · [Enemy-Carrier](Enemy-Carrier) · [Enemy-Diver](Enemy-Diver) · [Enemy-Elite](Enemy-Elite) · [Enemy-Fighter](Enemy-Fighter) · [Enemy-Green](Enemy-Green) · [Enemy-Juggernaut](Enemy-Juggernaut) · [Enemy-Layer](Enemy-Layer) · [Enemy-Leech](Enemy-Leech) · [Enemy-Medic](Enemy-Medic) · [Enemy-Orange](Enemy-Orange) · [Enemy-Orbiter](Enemy-Orbiter) · [Enemy-Phase](Enemy-Phase) · [Enemy-Red](Enemy-Red) · [Enemy-Shard](Enemy-Shard) · [Enemy-Sniper](Enemy-Sniper) · [Enemy-Splitter](Enemy-Splitter) · [Enemy-Swarm](Enemy-Swarm) · [Enemy-Warden](Enemy-Warden) · [Enemy-Wasp](Enemy-Wasp) · [Enemy-Wraith](Enemy-Wraith)
+| Página | Qué encontrarás |
+|---|---|
+| [Gameplay Basics](Gameplay-Basics) | Cómo jugar, el objetivo y el bucle de juego |
+| [Controls](Controls) | Teclas, ratón, táctil y mando |
+| [Scoring](Scoring) | Puntos, monedas y récords |
+| [Level Up](Level-Up) | Subir de nivel |
+| [Damage and Difficulty](Damage-and-Difficulty) | Daño y dificultad |
+| [Ammo](Ammo) | Munición |
+| [Pickups](Pickups) | Qué recoges y para qué sirve |
+| [Shop and Upgrades](Shop-and-Upgrades) | Tienda, mejoras y naves |
 
-**Naves:** [Ship-Classic](Ship-Classic) · [Ship-Dragon](Ship-Dragon) · [Ship-Interceptor](Ship-Interceptor) · [Ship-Joker](Ship-Joker) · [Ship-Phoenix](Ship-Phoenix) · [Ship-Tanker](Ship-Tanker) · [Ship-Vortex](Ship-Vortex)
+## 📚 Categorías
 
-**Habilidades:** [Ability-Dragon-Inferno](Ability-Dragon-Inferno) · [Ability-Joker-Chaos](Ability-Joker-Chaos) · [Ability-Phoenix-Feathers](Ability-Phoenix-Feathers) · [Ability-Vortex-Laser](Ability-Vortex-Laser)
+**🛸 Naves:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
 
-**Mecánicas y mutaciones:** [Mech-Asteroids](Mech-Asteroids) · [Mech-Boss-Exposed](Mech-Boss-Exposed) · [Mech-Boss-Phases](Mech-Boss-Phases) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Mech-Boss-Rewards](Mech-Boss-Rewards) · [Mech-Burgers-and-Fat](Mech-Burgers-and-Fat) · [Mech-Clones](Mech-Clones) · [Mech-Corridor-Walls](Mech-Corridor-Walls) · [Mech-Darkness](Mech-Darkness) · [Mech-Dive](Mech-Dive) · [Mech-Ingredients](Mech-Ingredients) · [Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins) · [Mech-Kill-Heal](Mech-Kill-Heal) · [Mech-Lightning](Mech-Lightning) · [Mech-Nova](Mech-Nova) · [Mech-Orb](Mech-Orb) · [Mech-Pull](Mech-Pull) · [Mech-Shard-Ring](Mech-Shard-Ring) · [Mech-Time-Bomb](Mech-Time-Bomb) · [Mech-Wind](Mech-Wind) · [Mut-Bricks](Mut-Bricks) · [Mut-Dusk](Mut-Dusk) · [Mut-Escort](Mut-Escort) · [Mut-Gravity](Mut-Gravity) · [Mut-Meteors](Mut-Meteors) · [Mut-Mines](Mut-Mines) · [Mut-Missiles](Mut-Missiles) · [Mut-Orbs](Mut-Orbs) · [Mut-Shards](Mut-Shards) · [Mut-Storm](Mut-Storm)
+**⚡ Habilidades especiales:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
 
-**Desarrolladores y ajustes:** [Settings](Settings) · [Languages](Languages) · [Education-Mode](Education-Mode) · [Developer-Debug](Developer-Debug) · [Deployment](Deployment) · [Contributing](Contributing)
+<details><summary><b>👾 Enemigos</b> (21) — [Enemies](Enemies)</summary>
+
+[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+
+</details>
+
+<details><summary><b>👹 Jefes</b> (30) — [Bosses](Bosses)</summary>
+
+[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+
+</details>
+
+<details><summary><b>🧩 Mecánicas</b> (20)</summary>
+
+[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+
+</details>
+
+<details><summary><b>🧬 Mutaciones de jefes</b> (10)</summary>
+
+[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+</details>
+
+## ⚙️ Cuenta, modos y desarrollo
+
+- [Accounts and Leaderboards](Accounts-and-Leaderboards) — Cuenta, sincronización y clasificaciones
+- [Achievements](Achievements) — Logros
+- [Speedrun](Speedrun) — Speedrun
+- [Education Mode](Education-Mode) — Modo educativo
+- [Settings](Settings) — Ajustes
+- [Languages](Languages) — Idiomas
+- [Developer Debug](Developer-Debug) — Herramientas de depuración
+- [Deployment](Deployment) — Despliegue
+- [Contributing](Contributing) — Cómo contribuir
+
