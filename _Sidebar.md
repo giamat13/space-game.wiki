@@ -1,16 +1,22 @@
-**מגיני החלל**
+- [Home](Home)
 
-- [[בית|Home]]
-- [[חלליות|חלליות]]
-- [[יכולות מיוחדות|יכולות-מיוחדות]]
-- [[מכניקת המשחק|מכניקת-המשחק]]
-- [[אויבים|אויבים]]
-- [[אויבים מתקדמים|אויבים-מתקדמים]]
-- [[בוסים|בוסים]]
-- [[אובייקטים|אובייקטים]]
-- [[חנות ומטבעות|חנות-ומטבעות]]
-- [[הישגים ושיאים|הישגים-ושיאים]]
-- [[חשבון וסנכרון|חשבון-וסנכרון]]
-- [[מצב חינוכי|מצב-חינוכי]]
-- [[מדריך שליטה|מדריך-שליטה]]
-- [[למפתחים|למפתחים]]
+- [Gameplay-Basics](Gameplay-Basics)
+- [Controls](Controls)
+- [Scoring](Scoring)
+- [Pickups](Pickups)
+- [Shop-and-Upgrades](Shop-and-Upgrades)
+- [Achievements](Achievements)
+- [Speedrun](Speedrun)
+- [Accounts-and-Leaderboards](Accounts-and-Leaderboards)
+
+- [Bosses](Bosses)
+- [Enemies](Enemies)
+- [Ship-Classic](Ship-Classic)
+- [Ship-Dragon](Ship-Dragon)
+
+- [Settings](Settings)
+- [Languages](Languages)
+- [Education-Mode](Education-Mode)
+- [Developer-Debug](Developer-Debug)
+- [Deployment](Deployment)
+- [Contributing](Contributing)

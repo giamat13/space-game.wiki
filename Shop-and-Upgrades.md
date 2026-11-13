@@ -1,0 +1,219 @@
+# חנות ושדרוגים (Shop and Upgrades)
+
+המטבעות נוצרים במשחק ([Scoring](Scoring)) ונשמרים בענן. בחנות קונים שני סוגי שדרוגים: **HP לכל ספינה** ו**שדרוגים חד-פעמיים**. הלוגיקה ב-`js/data.js`.
+
+## שדרוגי HP
+
+- כל ספינה יכולה לקבל עד **10 רמות** של HP.
+- כל רמה: **+50 HP** למקסימום.
+- מחירים: 3,000 · 6,000 · 10,000 · 15,000 · 21,000 · 28,000 · 36,000 · 45,000 · 55,000 · 66,000 (מצטבר: 285,000).
+- **מכירה**: מחזירים 75% מהמחיר של הרמה האחרונה.
+
+## שדרוגים חד-פעמיים
+
+| שדרוג | מחיר | דורש | מה הוא עושה |
+|---|---|---|---|
+| `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 נוצות במקום 3 |
+| `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | נוצות ממוקדות (כחולות, רודפות) |
+| `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | נזק נוצה 999 במקום 5 |
+| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): קירור יכולת 15 שניות במקום 30 |
+| `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): השפעה מתוארת בטקסט ב-`upgDragonHomingDesc` |
+| `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 מטבעות כל 10 הריגות ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
+
+### שדרוגי ניקוד
+
+ראו [Scoring](Scoring): `double_score` (×2) עד `score_x10` (×10). לוקחים רק את המכפיל הגבוה.
+
+## השבתה והפעלה
+
+- כל שדרוג שנקנה ניתן **להשבתה** בלי לאבד אותו. מושבת = לא פעיל במשחק.
+- **הסרה** מחזירה 75% מהמחיר.
+
+## קישורים
+
+[Scoring](Scoring) · [Accounts-and-Leaderboards](Accounts-and-Leaderboards) · [Ship-Phoenix](Ship-Phoenix)
+
+---
+
+# Shop and Upgrades
+
+Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the shop you buy two kinds of upgrades: **HP per ship** and **one-time upgrades**. The logic is in `js/data.js`.
+
+## HP upgrades
+
+- Every ship can get up to **10 levels** of HP.
+- Each level: **+50 max HP**.
+- Prices: 3,000 · 6,000 · 10,000 · 15,000 · 21,000 · 28,000 · 36,000 · 45,000 · 55,000 · 66,000 (total: 285,000).
+- **Selling**: you get back 75% of the price of the last level.
+
+## One-time upgrades
+
+| Upgrade | Price | Requires | What it does |
+|---|---|---|---|
+| `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 feathers instead of 3 |
+| `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Homing feathers (blue, they chase) |
+| `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Feather damage 999 instead of 5 |
+| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): ability cooldown 15 seconds instead of 30 |
+| `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): effect described in the text of `upgDragonHomingDesc` |
+| `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 coins every 10 kills ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
+
+### Score upgrades
+
+See [Scoring](Scoring): `double_score` (×2) up to `score_x10` (×10). Only the highest multiplier counts.
+
+## Disable and enable
+
+- Every upgrade you buy can be **disabled** without losing it. Disabled = not active in the game.
+- **Removing** returns 75% of the price.
+
+## Links
+
+[Scoring](Scoring) · [Accounts-and-Leaderboards](Accounts-and-Leaderboards) · [Ship-Phoenix](Ship-Phoenix)
+
+---
+
+# المتجر والترقيات (Shop and Upgrades)
+
+تُجمع العملات في اللعبة ([Scoring](Scoring)) وتُحفظ في السحابة. في المتجر تشتري نوعين من الترقيات: **صحة لكل سفينة** و**ترقيات لمرة واحدة**. المنطق موجود في `js/data.js`.
+
+## ترقيات الصحة
+
+- يمكن لكل سفينة الحصول على حتى **10 مستويات** من الصحة.
+- كل مستوى: **+50 صحة قصوى**.
+- الأسعار: 3,000 · 6,000 · 10,000 · 15,000 · 21,000 · 28,000 · 36,000 · 45,000 · 55,000 · 66,000 (المجموع التراكمي: 285,000).
+- **البيع**: تسترد 75% من سعر آخر مستوى.
+
+## ترقيات لمرة واحدة
+
+| الترقية | السعر | تتطلب | ماذا تفعل |
+|---|---|---|---|
+| `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 ريشات بدل 3 |
+| `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | ريشات موجهة (زرقاء، تطارد الهدف) |
+| `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | ضرر الريشة 999 بدل 5 |
+| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): تبريد القدرة 15 ثانية بدل 30 |
+| `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): التأثير موصوف في نص `upgDragonHomingDesc` |
+| `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 عملة كل 10 قتلات ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
+
+### ترقيات النقاط
+
+انظر [Scoring](Scoring): من `double_score` (×2) حتى `score_x10` (×10). يُؤخذ أعلى مضاعف فقط.
+
+## التعطيل والتفعيل
+
+- يمكن **تعطيل** أي ترقية اشتريتها دون أن تفقدها. المعطّلة = غير فعّالة في اللعبة.
+- **الإزالة** تسترد 75% من السعر.
+
+## الروابط
+
+[Scoring](Scoring) · [الحساب والمتصدرون](Accounts-and-Leaderboards) · [Ship-Phoenix](Ship-Phoenix)
+
+---
+
+# Магазин и улучшения (Shop and Upgrades)
+
+Монеты зарабатываются в игре ([Scoring](Scoring)) и сохраняются в облаке. В магазине покупаются два типа улучшений: **HP для каждого корабля** и **разовые улучшения**. Логика находится в `js/data.js`.
+
+## Улучшения HP
+
+- Каждый корабль может получить до **10 уровней** HP.
+- Каждый уровень: **+50 макс. HP**.
+- Цены: 3,000 · 6,000 · 10,000 · 15,000 · 21,000 · 28,000 · 36,000 · 45,000 · 55,000 · 66,000 (всего: 285,000).
+- **Продажа**: возвращается 75% цены последнего уровня.
+
+## Разовые улучшения
+
+| Улучшение | Цена | Требует | Что делает |
+|---|---|---|---|
+| `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 перьев вместо 3 |
+| `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Самонаводящиеся перья (синие, преследуют цель) |
+| `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Урон пера 999 вместо 5 |
+| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): перезарядка способности 15 секунд вместо 30 |
+| `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): эффект описан в тексте `upgDragonHomingDesc` |
+| `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 монет каждые 10 убийств ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
+
+### Улучшения очков
+
+См. [Scoring](Scoring): от `double_score` (×2) до `score_x10` (×10). Учитывается только самый высокий множитель.
+
+## Отключение и включение
+
+- Любое купленное улучшение можно **отключить**, не теряя его. Отключённое = не работает в игре.
+- **Удаление** возвращает 75% цены.
+
+## Ссылки
+
+[Scoring](Scoring) · [Аккаунт и таблицы лидеров](Accounts-and-Leaderboards) · [Ship-Phoenix](Ship-Phoenix)
+
+---
+
+# Boutique et améliorations (Shop and Upgrades)
+
+Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées dans le cloud. Dans la boutique, on achète deux types d'améliorations : **PV par vaisseau** et **améliorations uniques**. La logique se trouve dans `js/data.js`.
+
+## Améliorations de PV
+
+- Chaque vaisseau peut recevoir jusqu'à **10 niveaux** de PV.
+- Chaque niveau : **+50 PV max**.
+- Prix : 3 000 · 6 000 · 10 000 · 15 000 · 21 000 · 28 000 · 36 000 · 45 000 · 55 000 · 66 000 (total : 285 000).
+- **Revente** : vous récupérez 75 % du prix du dernier niveau.
+
+## Améliorations uniques
+
+| Amélioration | Prix | Nécessite | Effet |
+|---|---|---|---|
+| `phoenix_super_feathers` | 12 000 | — | [Phoenix](Ship-Phoenix) : 5 plumes au lieu de 3 |
+| `phoenix_homing_feathers` | 20 000 | `phoenix_super_feathers` | Plumes à tête chercheuse (bleues, elles poursuivent la cible) |
+| `phoenix_power_feathers` | 25 000 | `phoenix_homing_feathers` | Dégâts de plume 999 au lieu de 5 |
+| `vortex_cooldown_half` | 20 000 | — | [Vortex](Ship-Vortex) : recharge de capacité de 15 secondes au lieu de 30 |
+| `dragon_homing_ricochet` | 25 000 | — | [Baby Dragon](Ship-Dragon) : effet décrit dans le texte de `upgDragonHomingDesc` |
+| `joker_kill_coins` | 50 000 | — | [Joker](Ship-Joker) : 100 pièces toutes les 10 destructions ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
+
+### Améliorations de score
+
+Voir [Scoring](Scoring) : de `double_score` (×2) à `score_x10` (×10). Seul le multiplicateur le plus élevé compte.
+
+## Désactiver et activer
+
+- Chaque amélioration achetée peut être **désactivée** sans être perdue. Désactivée = inactive dans le jeu.
+- **Retirer** une amélioration rapporte 75 % du prix.
+
+## Liens
+
+[Scoring](Scoring) · [Compte et classements](Accounts-and-Leaderboards) · [Ship-Phoenix](Ship-Phoenix)
+
+---
+
+# Tienda y mejoras (Shop and Upgrades)
+
+Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube. En la tienda se compran dos tipos de mejoras: **HP por nave** y **mejoras de un solo uso**. La lógica está en `js/data.js`.
+
+## Mejoras de HP
+
+- Cada nave puede tener hasta **10 niveles** de HP.
+- Cada nivel: **+50 HP máximo**.
+- Precios: 3,000 · 6,000 · 10,000 · 15,000 · 21,000 · 28,000 · 36,000 · 45,000 · 55,000 · 66,000 (total: 285,000).
+- **Venta**: recuperas el 75 % del precio del último nivel.
+
+## Mejoras de un solo uso
+
+| Mejora | Precio | Requiere | Qué hace |
+|---|---|---|---|
+| `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 plumas en lugar de 3 |
+| `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Plumas teledirigidas (azules, persiguen objetivos) |
+| `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Daño de pluma 999 en lugar de 5 |
+| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): enfriamiento de habilidad de 15 segundos en lugar de 30 |
+| `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): efecto descrito en el texto de `upgDragonHomingDesc` |
+| `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 monedas cada 10 destrucciones ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
+
+### Mejoras de puntuación
+
+Ver [Scoring](Scoring): de `double_score` (×2) a `score_x10` (×10). Solo cuenta el multiplicador más alto.
+
+## Desactivar y activar
+
+- Cada mejora comprada se puede **desactivar** sin perderla. Desactivada = no activa en el juego.
+- **Quitar** una mejora devuelve el 75 % del precio.
+
+## Enlaces
+
+[Scoring](Scoring) · [Cuenta y clasificaciones](Accounts-and-Leaderboards) · [Ship-Phoenix](Ship-Phoenix)
