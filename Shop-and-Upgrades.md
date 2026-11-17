@@ -23,7 +23,7 @@
 
 - **ניקוד** (לשונית כללי): ×2, ×4, ×6, ×8, ×10. מחירים: 50,000 · 150,000 · 400,000 · 800,000 · 1,500,000. פרטים: [Scoring](Scoring).
 - **קירור** (לשונית כללי, חל על כל הספינות): ÷2, ÷3, ÷4. מחירים: 150,000 · 400,000 · 900,000.
-- **משך** (בלשונית של כל ספינה, רק Joker ו-Baby Dragon): +5, +10, +15 שניות. מחירים: 15,000 · 30,000 · 50,000.
+- **משך** (בלשונית של כל ספינה, רק Joker, Baby Dragon ו-Ivory): +5, +10, +15 שניות. מחירים: 15,000 · 30,000 · 50,000.
 - **מכירה**: מחזירים 75% מהמחיר של הרמה האחרונה.
 
 ## השבתה והפעלה
@@ -62,7 +62,7 @@ Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the
 
 - **Score** (General tab): ×2, ×4, ×6, ×8, ×10. Prices: 50,000 · 150,000 · 400,000 · 800,000 · 1,500,000. Details: [Scoring](Scoring).
 - **Cooldown** (General tab, applies to every ship): ÷2, ÷3, ÷4. Prices: 150,000 · 400,000 · 900,000.
-- **Duration** (the tab of each ship, only Joker and Baby Dragon): +5, +10, +15 s. Prices: 15,000 · 30,000 · 50,000.
+- **Duration** (the tab of each ship, only Joker, Baby Dragon and Ivory): +5, +10, +15 s. Prices: 15,000 · 30,000 · 50,000.
 - **Selling**: you get back 75% of the price of the top level.
 
 ## Disable and enable
@@ -101,7 +101,7 @@ Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the
 
 - **النقاط** (تبويب عام): ×2 و×4 و×6 و×8 و×10. الأسعار: 50,000 · 150,000 · 400,000 · 800,000 · 1,500,000. التفاصيل: [Scoring](Scoring).
 - **التبريد** (تبويب عام، ينطبق على كل السفن): ÷2 و÷3 و÷4. الأسعار: 150,000 · 400,000 · 900,000.
-- **المدة** (تبويب كل سفينة، فقط Joker وBaby Dragon): +5 و+10 و+15 ثانية. الأسعار: 15,000 · 30,000 · 50,000.
+- **المدة** (تبويب كل سفينة، فقط Joker وBaby Dragon وIvory): +5 و+10 و+15 ثانية. الأسعار: 15,000 · 30,000 · 50,000.
 - **البيع**: تسترد 75% من سعر المستوى الأعلى.
 
 ## التعطيل والتفعيل
@@ -140,7 +140,7 @@ Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the
 
 - **Очки** (вкладка «Общее»): ×2, ×4, ×6, ×8, ×10. Цены: 50 000 · 150 000 · 400 000 · 800 000 · 1 500 000. Подробности: [Scoring](Scoring).
 - **Перезарядка** (вкладка «Общее», действует на все корабли): ÷2, ÷3, ÷4. Цены: 150 000 · 400 000 · 900 000.
-- **Длительность** (вкладка каждого корабля, только Joker и Baby Dragon): +5, +10, +15 с. Цены: 15 000 · 30 000 · 50 000.
+- **Длительность** (вкладка каждого корабля, только Joker, Baby Dragon и Ivory): +5, +10, +15 с. Цены: 15 000 · 30 000 · 50 000.
 - **Продажа**: возвращается 75% цены последнего уровня.
 
 ## Отключение и включение
@@ -179,7 +179,7 @@ Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées 
 
 - **Score** (onglet Général) : ×2, ×4, ×6, ×8, ×10. Prix : 50 000 · 150 000 · 400 000 · 800 000 · 1 500 000. Détails : [Scoring](Scoring).
 - **Recharge** (onglet Général, s’applique à tous les vaisseaux) : ÷2, ÷3, ÷4. Prix : 150 000 · 400 000 · 900 000.
-- **Durée** (onglet de chaque vaisseau, seulement Joker et Baby Dragon) : +5, +10, +15 s. Prix : 15 000 · 30 000 · 50 000.
+- **Durée** (onglet de chaque vaisseau, seulement Joker, Baby Dragon et Ivory) : +5, +10, +15 s. Prix : 15 000 · 30 000 · 50 000.
 - **Revente** : vous récupérez 75 % du prix du dernier niveau.
 
 ## Désactiver et activer
@@ -218,7 +218,7 @@ Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube
 
 - **Puntuación** (pestaña General): ×2, ×4, ×6, ×8, ×10. Precios: 50,000 · 150,000 · 400,000 · 800,000 · 1,500,000. Detalles: [Scoring](Scoring).
 - **Enfriamiento** (pestaña General, afecta a todas las naves): ÷2, ÷3, ÷4. Precios: 150,000 · 400,000 · 900,000.
-- **Duración** (pestaña de cada nave, solo Joker y Baby Dragon): +5, +10, +15 s. Precios: 15,000 · 30,000 · 50,000.
+- **Duración** (pestaña de cada nave, solo Joker, Baby Dragon e Ivory): +5, +10, +15 s. Precios: 15,000 · 30,000 · 50,000.
 - **Venta**: recuperas el 75 % del precio del último nivel.
 
 ## Desactivar y activar

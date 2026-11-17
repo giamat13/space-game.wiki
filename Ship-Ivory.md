@@ -16,6 +16,7 @@
 
 ## יכולת
 - שן המגן (כפתור היכולת): שן עומדת מול הספינה 15 שניות (15000 ms). היא סופגת את 3 הפגיעות הבאות שהיו פוגעות בספינה, והספינה לא מקבלת נזק בזמן הזה. כל עוד השן עומדת, כל ירייה מקבלת נזק ×1.5.
+- שדרוג **משך** (לשונית Ivory, 3 רמות) מוסיף 5 שניות לכל רמה: 20, 25, 30 שניות. ראו [חנות ושדרוגים](Shop-and-Upgrades).
 - כשהשן נשברת אחרי 3 פגיעות, היא נעלמת מיד.
 - קירור: 30000 ms. שדרוגי הקירור הכלליים ([חנות ושדרוגים](Shop-and-Upgrades)) חלים גם עליה.
 
@@ -48,6 +49,7 @@
 
 ## Ability
 - Tooth Shield (ability button): a tooth stands in front of the ship for 15 seconds (15000 ms). It takes the next 3 hits that would have hit the ship, and the ship takes no damage meanwhile. While the tooth stands, every shot deals ×1.5 damage.
+- Duration upgrade (Ivory tab, 3 levels) adds 5 s per level: 20, 25, 30 s. See [Shop and Upgrades](Shop-and-Upgrades).
 - When the tooth breaks after 3 hits, it disappears at once.
 - Cooldown: 30000 ms. The general cooldown upgrades ([Shop and Upgrades](Shop-and-Upgrades)) apply to it too.
 
@@ -80,6 +82,7 @@
 
 ## القدرة
 - درع السن (زر القدرة): تقف سن أمام السفينة لمدة 15 ثانية (15000 ms). تمتص أول 3 ضربات كانت ستصيب السفينة، ولا تتضرر السفينة خلال هذه المدة. وطالما السن واقفة، كل طلقة تسبب ضرراً ×1.5.
+- ترقية **المدة** (تبويب Ivory، 3 مستويات) تضيف 5 ثوانٍ لكل مستوى: 20 و25 و30 ثانية. انظر [المتجر والترقيات](Shop-and-Upgrades).
 - عندما تنكسر السن بعد 3 ضربات تختفي فوراً.
 - التبريد: 30000 ms. ترقيات التبريد العامة ([المتجر والترقيات](Shop-and-Upgrades)) تنطبق عليها أيضاً.
 
@@ -112,6 +115,7 @@
 
 ## Способность
 - Зуб-щит (кнопка способности): зуб стоит перед кораблём 15 секунд (15000 ms). Он принимает на себя следующие 3 удара, которые попали бы в корабль; корабль в это время не получает урона. Пока зуб стоит, каждый выстрел наносит ×1.5 урона.
+- Улучшение **длительности** (вкладка Ivory, 3 уровня) добавляет 5 с за уровень: 20, 25, 30 с. См. [Магазин и улучшения](Shop-and-Upgrades).
 - Когда зуб ломается после 3 ударов, он сразу исчезает.
 - Перезарядка: 30000 ms. Общие улучшения перезарядки ([Магазин и улучшения](Shop-and-Upgrades)) действуют и на неё.
 
@@ -144,6 +148,7 @@
 
 ## Capacité
 - Bouclier-dent (bouton de capacité) : une dent se dresse devant le vaisseau pendant 15 secondes (15000 ms). Elle encaisse les 3 coups suivants qui auraient touché le vaisseau, lequel ne subit aucun dégât pendant ce temps. Tant que la dent est debout, chaque tir inflige ×1.5 dégâts.
+- Amélioration de **durée** (onglet Ivoire, 3 niveaux) : +5 s par niveau, soit 20, 25, 30 s. Voir [Boutique et améliorations](Shop-and-Upgrades).
 - Quand la dent se brise après 3 coups, elle disparaît aussitôt.
 - Recharge : 30000 ms. Les améliorations de recharge générales ([Boutique et améliorations](Shop-and-Upgrades)) s’appliquent aussi.
 
@@ -176,6 +181,7 @@
 
 ## Habilidad
 - Escudo-diente (botón de habilidad): un diente se planta delante de la nave durante 15 segundos (15000 ms). Recibe los siguientes 3 golpes que habrían alcanzado a la nave, y la nave no recibe daño mientras tanto. Mientras el diente está en pie, cada disparo hace ×1.5 de daño.
+- Mejora de **duración** (pestaña de Marfil, 3 niveles): +5 s por nivel, es decir 20, 25, 30 s. Ver [Tienda y mejoras](Shop-and-Upgrades).
 - Cuando el diente se rompe tras 3 golpes, desaparece al instante.
 - Enfriamiento: 30000 ms. Las mejoras de enfriamiento generales ([Tienda y mejoras](Shop-and-Upgrades)) también le afectan.
 
