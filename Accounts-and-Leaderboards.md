@@ -47,6 +47,8 @@
 - `localDataOwner_v1` — מזהה החשבון שההתקדמות במכשיר שייכת לו
 - כל הרשימה נמחקת בהתנתקות ואחרי מחיקת החשבון. `cloudOutbox_v2` לא נמחק.
 - `localBestsSent_v1` — אילו שיאים מקומיים כבר נשלחו לכל חשבון. לא נמחק בהתנתקות.
+- היסטוריית המשחקים נשמרת גם בענן (`users/{uid}/history/{זמן}`), בלי ה-Replay שנשאר במכשיר. בהתחברות ההיסטוריה מהענן והמקומית מתמזגות, ו-50 המשחקים האחרונים נשמרים בשני המקומות. משחקי בדיקה (`startLvl`) לא נשלחים.
+- כניסת החשבון (מפתחות `firebase:`) נשמרת תמיד ב-localStorage האמיתי ולא עוברת דרך `firebase-ls-proxy.js`, כדי שהשחקן לא ינותק בלי שלחץ על התנתקות.
 
 ## מחיקת חשבון
 - פותחים את מסך הפרופיל ולוחצים על **מחק חשבון ונתונים**, מאשרים ומתחברים מחדש.
@@ -111,6 +113,8 @@
 - `localDataOwner_v1` — the account ID that owns the progress on this device
 - Everything in this list is cleared on sign-out and after account deletion. `cloudOutbox_v2` is not cleared.
 - `localBestsSent_v1` — which local best runs were already sent to each account. Not cleared on sign-out.
+- Game history is also kept in the cloud (`users/{uid}/history/{time}`), without the Replay, which stays on the device. On sign-in the cloud history and the local one are merged, and the latest 50 games are kept in both places. Test games (`startLvl`) are not sent.
+- The sign-in (keys starting with `firebase:`) is always kept in the real localStorage and does not go through `firebase-ls-proxy.js`, so a player is not signed out without pressing Logout.
 
 ## Deleting the account
 - Open the profile screen, press **Delete account and data**, confirm and sign in again.
@@ -175,6 +179,8 @@
 - `localDataOwner_v1` — معرّف الحساب الذي يملك التقدّم على هذا الجهاز
 - كل ما في هذه القائمة يُمسح عند تسجيل الخروج وبعد حذف الحساب. لا يُمسح `cloudOutbox_v2`.
 - `localBestsSent_v1` — الأرقام المحلية التي أُرسلت لكل حساب. لا يُمسح عند تسجيل الخروج.
+- سجل الألعاب يُحفظ أيضاً في السحابة (`users/{uid}/history/{الوقت}`)، بدون الـ Replay الذي يبقى على الجهاز. عند تسجيل الدخول يُدمج سجل السحابة مع السجل المحلي، وتُحفظ آخر 50 لعبة في المكانين. ألعاب الاختبار (`startLvl`) لا تُرسل.
+- تسجيل الدخول (المفاتيح التي تبدأ بـ `firebase:`) يُحفظ دائماً في localStorage الحقيقي ولا يمر عبر `firebase-ls-proxy.js`، حتى لا يخرج اللاعب من حسابه دون أن يضغط على تسجيل الخروج.
 
 ## حذف الحساب
 - افتح شاشة الملف الشخصي، واضغط **حذف الحساب والبيانات**، وأكّد ثم سجّل الدخول مجددًا.
@@ -239,6 +245,8 @@
 - `localDataOwner_v1` — ID аккаунта, которому принадлежит прогресс на этом устройстве
 - Всё перечисленное очищается при выходе и после удаления аккаунта. `cloudOutbox_v2` не очищается.
 - `localBestsSent_v1` — какие локальные лучшие результаты уже отправлены каждому аккаунту. При выходе не очищается.
+- История игр хранится и в облаке (`users/{uid}/history/{время}`), без Replay, который остаётся на устройстве. При входе облачная и локальная история объединяются, и последние 50 игр хранятся в обоих местах. Тестовые игры (`startLvl`) не отправляются.
+- Вход в аккаунт (ключи, начинающиеся с `firebase:`) всегда хранится в настоящем localStorage и не проходит через `firebase-ls-proxy.js`, чтобы игрок не выходил из аккаунта без нажатия «Выйти».
 
 ## Удаление аккаунта
 - Откройте экран профиля, нажмите **Удалить аккаунт и данные**, подтвердите и войдите снова.
@@ -303,6 +311,8 @@
 - `localDataOwner_v1` — l'identifiant du compte propriétaire de la progression sur cet appareil
 - Tout ce qui précède est effacé à la déconnexion et après la suppression du compte. `cloudOutbox_v2` n'est pas effacé.
 - `localBestsSent_v1` — les meilleurs scores locaux déjà envoyés à chaque compte. Non effacé à la déconnexion.
+- L'historique des parties est aussi gardé dans le cloud (`users/{uid}/history/{heure}`), sans le Replay, qui reste sur l'appareil. À la connexion, l'historique du cloud et l'historique local sont fusionnés, et les 50 dernières parties sont gardées aux deux endroits. Les parties de test (`startLvl`) ne sont pas envoyées.
+- La connexion (clés commençant par `firebase:`) est toujours gardée dans le vrai localStorage et ne passe pas par `firebase-ls-proxy.js`, pour qu'un joueur ne soit pas déconnecté sans avoir appuyé sur Déconnexion.
 
 ## Supprimer le compte
 - Ouvrez l'écran du profil, appuyez sur **Supprimer le compte et les données**, confirmez et reconnectez-vous.
@@ -367,6 +377,8 @@
 - `localDataOwner_v1`: el ID de la cuenta dueña del progreso en este dispositivo
 - Todo lo anterior se borra al cerrar sesión y tras eliminar la cuenta. `cloudOutbox_v2` no se borra.
 - `localBestsSent_v1`: qué mejores puntuaciones locales ya se enviaron a cada cuenta. No se borra al cerrar sesión.
+- El historial de partidas también se guarda en la nube (`users/{uid}/history/{hora}`), sin el Replay, que queda en el dispositivo. Al iniciar sesión se combinan el historial de la nube y el local, y las últimas 50 partidas se guardan en los dos lugares. Las partidas de prueba (`startLvl`) no se envían.
+- El inicio de sesión (claves que empiezan con `firebase:`) se guarda siempre en el localStorage real y no pasa por `firebase-ls-proxy.js`, para que un jugador no salga de su cuenta sin pulsar Cerrar sesión.
 
 ## Eliminar la cuenta
 - Abre la pantalla de perfil, pulsa **Eliminar cuenta y datos**, confirma y vuelve a iniciar sesión.
