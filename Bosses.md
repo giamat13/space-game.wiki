@@ -26,7 +26,7 @@
 | 5 | [מערבולת הזעם](Boss-Vortex) |
 | 10 | [הליצן](Boss-Joker) |
 | 15 | [ניבי התאומים](Boss-Twins) · פרס: [שנהב](Ship-Ivory) |
-| 25 | [גור הדרקון](Boss-Dragon-Whelp) · פרס: [דרגון תינוק](Ship-Dragon) |
+| 25 | [גור הדרקון](Boss-Dragon-Whelp) · בוס ספינה |
 | 50 | [מלך הקוביות](Boss-Cubeking) |
 | 75 | [מלכת הכוורת](Boss-Hive) |
 | 125 | [המבצר](Boss-Bulwark) |
@@ -95,7 +95,7 @@
 | 5 | [Maelstrom](Boss-Vortex) |
 | 10 | [The Jester](Boss-Joker) |
 | 15 | [Twin Fangs](Boss-Twins) · reward: [Ivory](Ship-Ivory) |
-| 25 | [Dragon Whelp](Boss-Dragon-Whelp) · reward: [Baby Dragon](Ship-Dragon) |
+| 25 | [Dragon Whelp](Boss-Dragon-Whelp) · Ship boss |
 | 50 | [Cube King](Boss-Cubeking) |
 | 75 | [Hive Queen](Boss-Hive) |
 | 125 | [Bulwark](Boss-Bulwark) |
@@ -164,7 +164,7 @@
 | 5 | [الدوامة الهائجة](Boss-Vortex) |
 | 10 | [المهرج](Boss-Joker) |
 | 15 | [النابان التوأمان](Boss-Twins) · المكافأة: [العاج](Ship-Ivory) |
-| 25 | [جرو التنين](Boss-Dragon-Whelp) · المكافأة: [التنين الصغير](Ship-Dragon) |
+| 25 | [جرو التنين](Boss-Dragon-Whelp) · زعيم سفينة |
 | 50 | [ملك المكعبات](Boss-Cubeking) |
 | 75 | [ملكة الخلية](Boss-Hive) |
 | 125 | [الحصن](Boss-Bulwark) |
@@ -233,7 +233,7 @@
 | 5 | [Мальстрём](Boss-Vortex) |
 | 10 | [Шут](Boss-Joker) |
 | 15 | [Клыки-Близнецы](Boss-Twins) · награда: [Слоновая кость](Ship-Ivory) |
-| 25 | [Детёныш дракона](Boss-Dragon-Whelp) · награда: [Малыш-дракон](Ship-Dragon) |
+| 25 | [Детёныш дракона](Boss-Dragon-Whelp) · Босс корабля |
 | 50 | [Король Кубов](Boss-Cubeking) |
 | 75 | [Королева Улья](Boss-Hive) |
 | 125 | [Бастион](Boss-Bulwark) |
@@ -302,7 +302,7 @@
 | 5 | [Maelström](Boss-Vortex) |
 | 10 | [Le Bouffon](Boss-Joker) |
 | 15 | [Crocs Jumeaux](Boss-Twins) · récompense : [Ivoire](Ship-Ivory) |
-| 25 | [Dragonneau](Boss-Dragon-Whelp) · récompense : [Bébé dragon](Ship-Dragon) |
+| 25 | [Dragonneau](Boss-Dragon-Whelp) · Boss de vaisseau |
 | 50 | [Roi des Cubes](Boss-Cubeking) |
 | 75 | [Reine de la Ruche](Boss-Hive) |
 | 125 | [Rempart](Boss-Bulwark) |
@@ -371,7 +371,7 @@
 | 5 | [Maelstrom](Boss-Vortex) |
 | 10 | [El Bufón](Boss-Joker) |
 | 15 | [Colmillos Gemelos](Boss-Twins) · recompensa: [Marfil](Ship-Ivory) |
-| 25 | [Dragoncillo](Boss-Dragon-Whelp) · recompensa: [Dragón bebé](Ship-Dragon) |
+| 25 | [Dragoncillo](Boss-Dragon-Whelp) · Jefe de nave |
 | 50 | [Rey de los Cubos](Boss-Cubeking) |
 | 75 | [Reina de la Colmena](Boss-Hive) |
 | 125 | [Baluarte](Boss-Bulwark) |

@@ -73,7 +73,7 @@
 | 5 | [Vortex](Boss-Vortex) | בוס ספינה |
 | 10 | [Joker](Boss-Joker) | בוס ספינה |
 | 15 | [Twins](Boss-Twins) | רגיל · פרס: [שנהב](Ship-Ivory) |
-| 25 | [גור הדרקון](Boss-Dragon-Whelp) | בוס ספינה · פרס: [דרגון תינוק](Ship-Dragon) |
+| 25 | [גור הדרקון](Boss-Dragon-Whelp) | בוס ספינה |
 | 50 | [Cubeking](Boss-Cubeking) | רגיל |
 | 75 | [Hive](Boss-Hive) | רגיל |
 | 100 | [Dreadnought](Boss-Dreadnought) | אבן דרך |
@@ -215,7 +215,7 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | 5 | [Vortex](Boss-Vortex) | Ship boss |
 | 10 | [Joker](Boss-Joker) | Ship boss |
 | 15 | [Twins](Boss-Twins) | Regular · reward: [Ivory](Ship-Ivory) |
-| 25 | [Dragon Whelp](Boss-Dragon-Whelp) | Ship boss · reward: [Baby Dragon](Ship-Dragon) |
+| 25 | [Dragon Whelp](Boss-Dragon-Whelp) | Ship boss |
 | 50 | [Cubeking](Boss-Cubeking) | Regular |
 | 75 | [Hive](Boss-Hive) | Regular |
 | 100 | [Dreadnought](Boss-Dreadnought) | Milestone |
@@ -357,7 +357,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | 5 | [Vortex](Boss-Vortex) | زعيم سفينة |
 | 10 | [Joker](Boss-Joker) | زعيم سفينة |
 | 15 | [Twins](Boss-Twins) | عادي · المكافأة: [العاج](Ship-Ivory) |
-| 25 | [جرو التنين](Boss-Dragon-Whelp) | زعيم سفينة · المكافأة: [التنين الصغير](Ship-Dragon) |
+| 25 | [جرو التنين](Boss-Dragon-Whelp) | زعيم سفينة |
 | 50 | [Cubeking](Boss-Cubeking) | عادي |
 | 75 | [Hive](Boss-Hive) | عادي |
 | 100 | [Dreadnought](Boss-Dreadnought) | مرحلي |
@@ -499,7 +499,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | 5 | [Vortex](Boss-Vortex) | Босс корабля |
 | 10 | [Joker](Boss-Joker) | Босс корабля |
 | 15 | [Twins](Boss-Twins) | Обычный · награда: [Слоновая кость](Ship-Ivory) |
-| 25 | [Детёныш дракона](Boss-Dragon-Whelp) | Босс корабля · награда: [Малыш-дракон](Ship-Dragon) |
+| 25 | [Детёныш дракона](Boss-Dragon-Whelp) | Босс корабля |
 | 50 | [Cubeking](Boss-Cubeking) | Обычный |
 | 75 | [Hive](Boss-Hive) | Обычный |
 | 100 | [Dreadnought](Boss-Dreadnought) | Веха |
@@ -641,7 +641,7 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | 5 | [Vortex](Boss-Vortex) | Boss de vaisseau |
 | 10 | [Joker](Boss-Joker) | Boss de vaisseau |
 | 15 | [Twins](Boss-Twins) | Régulier · récompense : [Ivoire](Ship-Ivory) |
-| 25 | [Dragonneau](Boss-Dragon-Whelp) | Boss de vaisseau · récompense : [Bébé dragon](Ship-Dragon) |
+| 25 | [Dragonneau](Boss-Dragon-Whelp) | Boss de vaisseau |
 | 50 | [Cubeking](Boss-Cubeking) | Régulier |
 | 75 | [Hive](Boss-Hive) | Régulier |
 | 100 | [Dreadnought](Boss-Dreadnought) | Jalon |
@@ -783,7 +783,7 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | 5 | [Vortex](Boss-Vortex) | Jefe de nave |
 | 10 | [Joker](Boss-Joker) | Jefe de nave |
 | 15 | [Twins](Boss-Twins) | Normal · recompensa: [Marfil](Ship-Ivory) |
-| 25 | [Dragoncillo](Boss-Dragon-Whelp) | Jefe de nave · recompensa: [Dragón bebé](Ship-Dragon) |
+| 25 | [Dragoncillo](Boss-Dragon-Whelp) | Jefe de nave |
 | 50 | [Cubeking](Boss-Cubeking) | Normal |
 | 75 | [Hive](Boss-Hive) | Normal |
 | 100 | [Dreadnought](Boss-Dreadnought) | Hito |
