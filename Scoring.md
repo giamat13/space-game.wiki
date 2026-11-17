@@ -33,17 +33,17 @@
 - **בוס שנהרג**: 5000 נקודות (×3 לבוס מיילסטון). מופיע בנפרד ממונה העליית שלב ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: מי שהופך לכאוטי מקבל 75% מהנקודות מיד ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
-## מכפיל ניקוד (שדרוגים בחנות)
+## מכפיל ניקוד (שדרוג בחנות)
 
-נלקח המכפיל **הגבוה ביותר** מבין השדרוגים הפעילים, לא סכום:
+שדרוג הניקוד הוא שדרוג אחד עם 5 רמות, כמו שדרוג החיים. כל רמה מכפילה את כל הניקוד. כל רמה נקנית לפי המחיר בטבלה. מכירת הרמה העליונה מחזירה 75%.
 
-| שדרוג | מכפיל | מחיר (מטבעות) | דורש |
-|---|---|---|---|
-| `double_score` | ×2 | 300,000 | — |
-| `score_x4` | ×4 | 2,000,000 | `double_score` |
-| `score_x6` | ×6 | 6,000,000 | `score_x4` |
-| `score_x8` | ×8 | 8,000,000 | `score_x6` |
-| `score_x10` | ×10 | 10,000,000 | `score_x8` |
+| רמה | מכפיל | מחיר הרמה (מטבעות) |
+|---|---|---|
+| 1 | ×2 | 150,000 |
+| 2 | ×4 | 400,000 |
+| 3 | ×6 | 1,000,000 |
+| 4 | ×8 | 2,000,000 |
+| 5 | ×10 | 4,000,000 |
 
 ## מטבעות
 
@@ -92,17 +92,17 @@ An enemy's points are multiplied by the **active score multiplier** (see below).
 - **Boss defeated**: 5000 points (×3 for a milestone boss). Counted separately from the level-up ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: whoever becomes chaotic gets 75% of the points at once ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
-## Score multiplier (shop upgrades)
+## Score multiplier (shop upgrade)
 
-The **highest** multiplier among the active upgrades is used, not a sum:
+The score multiplier is one shop upgrade with 5 levels, like the HP upgrade. Each level multiplies all score. Each level is bought at its price in the table. Selling the top level refunds 75%.
 
-| Upgrade | Multiplier | Price (coins) | Requires |
-|---|---|---|---|
-| `double_score` | ×2 | 300,000 | — |
-| `score_x4` | ×4 | 2,000,000 | `double_score` |
-| `score_x6` | ×6 | 6,000,000 | `score_x4` |
-| `score_x8` | ×8 | 8,000,000 | `score_x6` |
-| `score_x10` | ×10 | 10,000,000 | `score_x8` |
+| Level | Multiplier | Level price (coins) |
+|---|---|---|
+| 1 | ×2 | 150,000 |
+| 2 | ×4 | 400,000 |
+| 3 | ×6 | 1,000,000 |
+| 4 | ×8 | 2,000,000 |
+| 5 | ×10 | 4,000,000 |
 
 ## Coins
 
@@ -151,17 +151,17 @@ The **highest** multiplier among the active upgrades is used, not a sum:
 - **زعيم مهزوم**: 5000 نقطة (×3 للزعيم المرحلي). تُحتسب منفصلة عن رفع المستوى ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: من يصبح فوضويًا يحصل فورًا على 75% من النقاط ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
-## مضاعف النقاط (ترقيات المتجر)
+## مضاعف النقاط (ترقية في المتجر)
 
-يُستخدم **أعلى** مضاعف من بين الترقيات النشطة، لا مجموعها:
+مضاعف النقاط ترقية واحدة بخمسة مستويات، مثل ترقية الصحة. كل مستوى يضاعف كل النقاط. يُشترى كل مستوى بسعره في الجدول. بيع أعلى مستوى يسترد 75%.
 
-| الترقية | المضاعف | السعر (عملات) | تتطلب |
-|---|---|---|---|
-| `double_score` | ×2 | 300,000 | — |
-| `score_x4` | ×4 | 2,000,000 | `double_score` |
-| `score_x6` | ×6 | 6,000,000 | `score_x4` |
-| `score_x8` | ×8 | 8,000,000 | `score_x6` |
-| `score_x10` | ×10 | 10,000,000 | `score_x8` |
+| المستوى | المضاعف | سعر المستوى (عملات) |
+|---|---|---|
+| 1 | ×2 | 150,000 |
+| 2 | ×4 | 400,000 |
+| 3 | ×6 | 1,000,000 |
+| 4 | ×8 | 2,000,000 |
+| 5 | ×10 | 4,000,000 |
 
 ## العملات
 
@@ -210,17 +210,17 @@ The **highest** multiplier among the active upgrades is used, not a sum:
 - **Побеждённый босс**: 5000 очков (×3 за босса-вехи). Считается отдельно от повышения уровня ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: кто становится хаотичным, сразу получает 75% очков ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
-## Множитель очков (улучшения магазина)
+## Множитель очков (улучшение магазина)
 
-Берётся **самый высокий** множитель из активных улучшений, а не сумма:
+Множитель очков — одно улучшение с 5 уровнями, как улучшение HP. Каждый уровень умножает все очки. Каждый уровень покупается по цене из таблицы. Продажа верхнего уровня возвращает 75%.
 
-| Улучшение | Множитель | Цена (монеты) | Требует |
-|---|---|---|---|
-| `double_score` | ×2 | 300,000 | — |
-| `score_x4` | ×4 | 2,000,000 | `double_score` |
-| `score_x6` | ×6 | 6,000,000 | `score_x4` |
-| `score_x8` | ×8 | 8,000,000 | `score_x6` |
-| `score_x10` | ×10 | 10,000,000 | `score_x8` |
+| Уровень | Множитель | Цена уровня (монеты) |
+|---|---|---|
+| 1 | ×2 | 150,000 |
+| 2 | ×4 | 400,000 |
+| 3 | ×6 | 1,000,000 |
+| 4 | ×8 | 2,000,000 |
+| 5 | ×10 | 4,000,000 |
 
 ## Монеты
 
@@ -269,17 +269,17 @@ Les points d'un ennemi sont multipliés par le **multiplicateur de score actif**
 - **Boss vaincu** : 5000 points (×3 pour un boss-jalon). Compté à part du passage de niveau ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos** : celui qui devient chaotique reçoit immédiatement 75 % des points ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
-## Multiplicateur de score (améliorations de la boutique)
+## Multiplicateur de score (amélioration de la boutique)
 
-On utilise le multiplicateur **le plus élevé** parmi les améliorations actives, et non la somme :
+Le multiplicateur de score est une seule amélioration à 5 niveaux, comme l'amélioration de PV. Chaque niveau multiplie tous les points. Chaque niveau s'achète à son prix du tableau. Revendre le niveau le plus haut rembourse 75 %.
 
-| Amélioration | Multiplicateur | Prix (pièces) | Nécessite |
-|---|---|---|---|
-| `double_score` | ×2 | 300 000 | — |
-| `score_x4` | ×4 | 2 000 000 | `double_score` |
-| `score_x6` | ×6 | 6 000 000 | `score_x4` |
-| `score_x8` | ×8 | 8 000 000 | `score_x6` |
-| `score_x10` | ×10 | 10 000 000 | `score_x8` |
+| Niveau | Multiplicateur | Prix du niveau (pièces) |
+|---|---|---|
+| 1 | ×2 | 150 000 |
+| 2 | ×4 | 400 000 |
+| 3 | ×6 | 1 000 000 |
+| 4 | ×8 | 2 000 000 |
+| 5 | ×10 | 4 000 000 |
 
 ## Pièces
 
@@ -328,17 +328,17 @@ Los puntos de un enemigo se multiplican por el **multiplicador de puntuación ac
 - **Jefe derrotado**: 5000 puntos (×3 para un jefe hito). Se cuenta aparte de la subida de nivel ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: quien se vuelve caótico recibe el 75 % de los puntos al instante ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
-## Multiplicador de puntuación (mejoras de la tienda)
+## Multiplicador de puntuación (mejora de la tienda)
 
-Se usa el multiplicador **más alto** de las mejoras activas, no la suma:
+El multiplicador de puntuación es una sola mejora con 5 niveles, como la mejora de HP. Cada nivel multiplica toda la puntuación. Cada nivel se compra a su precio de la tabla. Vender el nivel más alto devuelve el 75 %.
 
-| Mejora | Multiplicador | Precio (monedas) | Requiere |
-|---|---|---|---|
-| `double_score` | ×2 | 300,000 | — |
-| `score_x4` | ×4 | 2,000,000 | `double_score` |
-| `score_x6` | ×6 | 6,000,000 | `score_x4` |
-| `score_x8` | ×8 | 8,000,000 | `score_x6` |
-| `score_x10` | ×10 | 10,000,000 | `score_x8` |
+| Nivel | Multiplicador | Precio del nivel (monedas) |
+|---|---|---|
+| 1 | ×2 | 150,000 |
+| 2 | ×4 | 400,000 |
+| 3 | ×6 | 1,000,000 |
+| 4 | ×8 | 2,000,000 |
+| 5 | ×10 | 4,000,000 |
 
 ## Monedas
 

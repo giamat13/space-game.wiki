@@ -8,7 +8,7 @@
 
 | מצב | ניקוד נדרש לשלב הבא |
 |---|---|
-| שלב נמוך מ-`startingLevel` ("שלבי חימום") | **100** נקודות |
+| שלב נמוך מ-`startingLevel` ("שלבי חימום") | **50** נקודות |
 | מעל `startingLevel` | **1000** נקודות |
 
 `startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. לכל ספינה:
@@ -47,7 +47,7 @@ The threshold depends on whether the current level is below the ship's `starting
 
 | Mode | Points needed for the next level |
 |---|---|
-| Level below `startingLevel` ("warm-up levels") | **100** points |
+| Level below `startingLevel` ("warm-up levels") | **50** points |
 | Above `startingLevel` | **1000** points |
 
 `startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. For each ship:
@@ -86,7 +86,7 @@ The points needed are computed as `lastLevelScore + threshold`, so no level is e
 
 | الوضع | النقاط المطلوبة للمستوى التالي |
 |---|---|
-| مستوى أدنى من `startingLevel` ("مستويات الإحماء") | **100** نقطة |
+| مستوى أدنى من `startingLevel` ("مستويات الإحماء") | **50** نقطة |
 | أعلى من `startingLevel` | **1000** نقطة |
 
 `startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. لكل سفينة:
@@ -125,7 +125,7 @@ The points needed are computed as `lastLevelScore + threshold`, so no level is e
 
 | Режим | Очки для следующего уровня |
 |---|---|
-| Уровень ниже `startingLevel` («разминочные уровни») | **100** очков |
+| Уровень ниже `startingLevel` («разминочные уровни») | **50** очков |
 | Выше `startingLevel` | **1000** очков |
 
 `startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. Для каждого корабля:
@@ -164,7 +164,7 @@ Le seuil dépend de la question de savoir si le niveau actuel est inférieur au 
 
 | Mode | Points nécessaires pour le niveau suivant |
 |---|---|
-| Niveau inférieur au `startingLevel` (« niveaux d'échauffement ») | **100** points |
+| Niveau inférieur au `startingLevel` (« niveaux d'échauffement ») | **50** points |
 | Au-dessus du `startingLevel` | **1000** points |
 
 `startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. Pour chaque vaisseau :
@@ -203,7 +203,7 @@ El umbral depende de si el nivel actual es menor que el `startingLevel` de la na
 
 | Modo | Puntos necesarios para el siguiente nivel |
 |---|---|
-| Nivel menor que `startingLevel` ("niveles de calentamiento") | **100** puntos |
+| Nivel menor que `startingLevel` ("niveles de calentamiento") | **50** puntos |
 | Por encima de `startingLevel` | **1000** puntos |
 
 `startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. Para cada nave:

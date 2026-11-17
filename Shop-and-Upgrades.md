@@ -1,6 +1,6 @@
 # חנות ושדרוגים (Shop and Upgrades)
 
-המטבעות נוצרים במשחק ([Scoring](Scoring)) ונשמרים בענן. בחנות קונים שני סוגי שדרוגים: **HP לכל ספינה** ו**שדרוגים חד-פעמיים**. הלוגיקה ב-`js/data.js`.
+המטבעות נוצרים במשחק ([Scoring](Scoring)) ונשמרים בענן. בחנות קונים שלושה סוגים: **HP לכל ספינה**, **שדרוגים חד-פעמיים** ו**מכפיל ניקוד** (ברמות). הלוגיקה ב-`js/data.js`.
 
 ## שדרוגי HP
 
@@ -20,9 +20,9 @@
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): השפעה מתוארת בטקסט ב-`upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 מטבעות כל 10 הריגות ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### שדרוגי ניקוד
+### שדרוג ניקוד
 
-ראו [Scoring](Scoring): `double_score` (×2) עד `score_x10` (×10). לוקחים רק את המכפיל הגבוה.
+שדרוג אחד עם 5 רמות: ×2, ×4, ×6, ×8 ו-×10. מחירים ופרטים: [Scoring](Scoring).
 
 ## השבתה והפעלה
 
@@ -37,7 +37,7 @@
 
 # Shop and Upgrades
 
-Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the shop you buy two kinds of upgrades: **HP per ship** and **one-time upgrades**. The logic is in `js/data.js`.
+Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the shop you buy three kinds of upgrades: **HP per ship**, **one-time upgrades** and the **score multiplier** (in levels). The logic is in `js/data.js`.
 
 ## HP upgrades
 
@@ -57,9 +57,9 @@ Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): effect described in the text of `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 coins every 10 kills ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### Score upgrades
+### Score upgrade
 
-See [Scoring](Scoring): `double_score` (×2) up to `score_x10` (×10). Only the highest multiplier counts.
+One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Scoring](Scoring).
 
 ## Disable and enable
 
@@ -74,7 +74,7 @@ See [Scoring](Scoring): `double_score` (×2) up to `score_x10` (×10). Only the 
 
 # المتجر والترقيات (Shop and Upgrades)
 
-تُجمع العملات في اللعبة ([Scoring](Scoring)) وتُحفظ في السحابة. في المتجر تشتري نوعين من الترقيات: **صحة لكل سفينة** و**ترقيات لمرة واحدة**. المنطق موجود في `js/data.js`.
+تُجمع العملات في اللعبة ([Scoring](Scoring)) وتُحفظ في السحابة. في المتجر تشتري ثلاثة أنواع من الترقيات: **صحة لكل سفينة** و**ترقيات لمرة واحدة** و**مضاعف النقاط** (بمستويات). المنطق موجود في `js/data.js`.
 
 ## ترقيات الصحة
 
@@ -94,9 +94,9 @@ See [Scoring](Scoring): `double_score` (×2) up to `score_x10` (×10). Only the 
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): التأثير موصوف في نص `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 عملة كل 10 قتلات ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### ترقيات النقاط
+### ترقية النقاط
 
-انظر [Scoring](Scoring): من `double_score` (×2) حتى `score_x10` (×10). يُؤخذ أعلى مضاعف فقط.
+ترقية واحدة بخمسة مستويات: ×2 و×4 و×6 و×8 و×10. الأسعار والتفاصيل: [Scoring](Scoring).
 
 ## التعطيل والتفعيل
 
@@ -111,7 +111,7 @@ See [Scoring](Scoring): `double_score` (×2) up to `score_x10` (×10). Only the 
 
 # Магазин и улучшения (Shop and Upgrades)
 
-Монеты зарабатываются в игре ([Scoring](Scoring)) и сохраняются в облаке. В магазине покупаются два типа улучшений: **HP для каждого корабля** и **разовые улучшения**. Логика находится в `js/data.js`.
+Монеты зарабатываются в игре ([Scoring](Scoring)) и сохраняются в облаке. В магазине покупаются три типа улучшений: **HP для каждого корабля**, **разовые улучшения** и **множитель очков** (с уровнями). Логика находится в `js/data.js`.
 
 ## Улучшения HP
 
@@ -131,9 +131,9 @@ See [Scoring](Scoring): `double_score` (×2) up to `score_x10` (×10). Only the 
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): эффект описан в тексте `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 монет каждые 10 убийств ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### Улучшения очков
+### Улучшение очков
 
-См. [Scoring](Scoring): от `double_score` (×2) до `score_x10` (×10). Учитывается только самый высокий множитель.
+Одно улучшение с 5 уровнями: ×2, ×4, ×6, ×8 и ×10. Цены и подробности: [Scoring](Scoring).
 
 ## Отключение и включение
 
@@ -148,7 +148,7 @@ See [Scoring](Scoring): `double_score` (×2) up to `score_x10` (×10). Only the 
 
 # Boutique et améliorations (Shop and Upgrades)
 
-Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées dans le cloud. Dans la boutique, on achète deux types d'améliorations : **PV par vaisseau** et **améliorations uniques**. La logique se trouve dans `js/data.js`.
+Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées dans le cloud. Dans la boutique, on achète trois types d'améliorations : **PV par vaisseau**, **améliorations uniques** et **multiplicateur de score** (par niveaux). La logique se trouve dans `js/data.js`.
 
 ## Améliorations de PV
 
@@ -168,9 +168,9 @@ Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées 
 | `dragon_homing_ricochet` | 25 000 | — | [Baby Dragon](Ship-Dragon) : effet décrit dans le texte de `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50 000 | — | [Joker](Ship-Joker) : 100 pièces toutes les 10 destructions ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### Améliorations de score
+### Amélioration de score
 
-Voir [Scoring](Scoring) : de `double_score` (×2) à `score_x10` (×10). Seul le multiplicateur le plus élevé compte.
+Une amélioration à 5 niveaux : ×2, ×4, ×6, ×8 et ×10. Prix et détails : [Scoring](Scoring).
 
 ## Désactiver et activer
 
@@ -185,7 +185,7 @@ Voir [Scoring](Scoring) : de `double_score` (×2) à `score_x10` (×10). Seul le
 
 # Tienda y mejoras (Shop and Upgrades)
 
-Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube. En la tienda se compran dos tipos de mejoras: **HP por nave** y **mejoras de un solo uso**. La lógica está en `js/data.js`.
+Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube. En la tienda se compran tres tipos de mejoras: **HP por nave**, **mejoras de un solo uso** y **multiplicador de puntuación** (por niveles). La lógica está en `js/data.js`.
 
 ## Mejoras de HP
 
@@ -205,9 +205,9 @@ Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): efecto descrito en el texto de `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 monedas cada 10 destrucciones ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### Mejoras de puntuación
+### Mejora de puntuación
 
-Ver [Scoring](Scoring): de `double_score` (×2) a `score_x10` (×10). Solo cuenta el multiplicador más alto.
+Una mejora con 5 niveles: ×2, ×4, ×6, ×8 y ×10. Precios y detalles: [Scoring](Scoring).
 
 ## Desactivar y activar
 
