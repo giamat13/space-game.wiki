@@ -16,11 +16,13 @@
 
 ## פאזות
 - פאזה 1 (מעל 66% HP): `breath`, `wings`, `breath`
-- פאזה 2 (33%–66%): `breath`, `fire`, `inferno`, `wings`, `dive`
-- פאזה 3 (מתחת ל-33%): `fire`, `dive`, `embers`, `fire`, `inferno`, `wings`, `breath`
+- פאזה 2 (33%–66%): `breath`, `fire`, `volley`, `inferno`, `wings`, `dive`
+- פאזה 3 (מתחת ל-33%): `fire`, `dive`, `volley`, `embers`, `fire`, `gust`, `inferno`, `wings`, `breath`
 
 ## מכניקה
 - `breath`: מטח של עד 5 יריות בפיזור של 46°.
+- `volley`: שלוש התפרצויות מהירות, כל אחת מניפה קטנה של גחלים שמכוונת אל הספינה (אחת כל 260 ms).
+- `gust`: טבעת של גחלים, ואחרי 400 ms משב רוח דוחף את הספינה הצידה, הרחק מהבוס.
 - `inferno`: הבוס מגן על עצמו, ואחרי 700 ms נושף 32 להבות לכל הכיוונים (נזק 15 כל אחת), כמו אינפרנו דרגון של הספינה. המגן נמשך 2 שניות.
 - `wings`: טבעת של עד 10 יריות.
 - `fire`: זרם אש בנתיב מסומן. לפני כן יש התראה של 1000 ms, והזרם נמשך 1100 ms (130 נזק). אחריו הבוס חשוף 600 ms.
@@ -56,11 +58,13 @@
 
 ## Phases
 - Phase 1 (above 66% HP): `breath`, `wings`, `breath`
-- Phase 2 (33%–66%): `breath`, `fire`, `inferno`, `wings`, `dive`
-- Phase 3 (below 33%): `fire`, `dive`, `embers`, `fire`, `inferno`, `wings`, `breath`
+- Phase 2 (33%–66%): `breath`, `fire`, `volley`, `inferno`, `wings`, `dive`
+- Phase 3 (below 33%): `fire`, `dive`, `volley`, `embers`, `fire`, `gust`, `inferno`, `wings`, `breath`
 
 ## Mechanic
 - `breath`: a spread of up to 5 shots over 46°.
+- `volley`: three quick bursts, each a small fan of embers aimed at the ship (one every 260 ms).
+- `gust`: a ring of embers, and after 400 ms a gust pushes the ship sideways, away from the boss.
 - `inferno`: the boss shields itself, and after 700 ms breathes 32 flames in every direction (15 damage each), like the ship’s Dragon Inferno. The shield lasts 2 seconds.
 - `wings`: a ring of up to 10 shots.
 - `fire`: a stream of fire down a marked lane. A 1000 ms warning comes first, the stream lasts 1100 ms (130 damage), then the boss is exposed for 600 ms.
@@ -96,11 +100,13 @@
 
 ## الأطوار
 - الطور 1 (فوق 66% من الصحة): `breath`, `wings`, `breath`
-- الطور 2 (33%–66%): `breath`, `fire`, `inferno`, `wings`, `dive`
-- الطور 3 (تحت 33%): `fire`, `dive`, `embers`, `fire`, `inferno`, `wings`, `breath`
+- الطور 2 (33%–66%): `breath`, `fire`, `volley`, `inferno`, `wings`, `dive`
+- الطور 3 (تحت 33%): `fire`, `dive`, `volley`, `embers`, `fire`, `gust`, `inferno`, `wings`, `breath`
 
 ## الآلية
 - `breath`: رشقة من 5 طلقات كحد أقصى بانتشار 46°.
+- `volley`: ثلاث رشقات سريعة، كل واحدة مروحة صغيرة من الجمرات موجهة نحو السفينة (كل 260 ms).
+- `gust`: حلقة من الجمرات، وبعد 400 ms تدفع ريح السفينة إلى الجانب، بعيدًا عن الزعيم.
 - `inferno`: يحمي الزعيم نفسه، وبعد 700 ms ينفث 32 لهبًا في كل الاتجاهات (ضرر 15 لكل لهب)، مثل جحيم التنين لدى السفينة. يستمر الدرع ثانيتين.
 - `wings`: حلقة من 10 طلقات كحد أقصى.
 - `fire`: تيار نار على ممر محدد. يسبقه تحذير مدته 1000 ms، ويستمر التيار 1100 ms (ضرر 130)، ثم يصبح الزعيم مكشوفًا لمدة 600 ms.
@@ -136,11 +142,13 @@
 
 ## Фазы
 - Фаза 1 (выше 66% HP): `breath`, `wings`, `breath`
-- Фаза 2 (33%–66%): `breath`, `fire`, `inferno`, `wings`, `dive`
-- Фаза 3 (ниже 33%): `fire`, `dive`, `embers`, `fire`, `inferno`, `wings`, `breath`
+- Фаза 2 (33%–66%): `breath`, `fire`, `volley`, `inferno`, `wings`, `dive`
+- Фаза 3 (ниже 33%): `fire`, `dive`, `volley`, `embers`, `fire`, `gust`, `inferno`, `wings`, `breath`
 
 ## Механика
 - `breath`: веер до 5 выстрелов на 46°.
+- `volley`: три быстрых залпа, каждый — небольшой веер искр, нацеленный на корабль (каждые 260 мс).
+- `gust`: кольцо искр, а через 400 мс порыв ветра сдвигает корабль в сторону, от босса.
 - `inferno`: босс ставит щит и через 700 мс выдыхает 32 пламени во все стороны (урон 15 каждое), как Инферно Дракона у корабля. Щит держится 2 секунды.
 - `wings`: кольцо до 10 выстрелов.
 - `fire`: поток огня по помеченному коридору. Перед ним предупреждение 1000 мс, поток длится 1100 мс (урон 130), затем босс уязвим 600 мс.
@@ -176,11 +184,13 @@
 
 ## Phases
 - Phase 1 (au-dessus de 66 % de PV): `breath`, `wings`, `breath`
-- Phase 2 (33 %–66 %): `breath`, `fire`, `inferno`, `wings`, `dive`
-- Phase 3 (en dessous de 33 %): `fire`, `dive`, `embers`, `fire`, `inferno`, `wings`, `breath`
+- Phase 2 (33 %–66 %): `breath`, `fire`, `volley`, `inferno`, `wings`, `dive`
+- Phase 3 (en dessous de 33 %): `fire`, `dive`, `volley`, `embers`, `fire`, `gust`, `inferno`, `wings`, `breath`
 
 ## Mécanique
 - `breath` : un éventail de 5 tirs maximum sur 46°.
+- `volley` : trois rafales rapides, chacune un petit éventail de braises visé vers le vaisseau (une toutes les 260 ms).
+- `gust` : un anneau de braises, puis après 400 ms une rafale pousse le vaisseau sur le côté, loin du boss.
 - `inferno` : le boss se protège, puis après 700 ms crache 32 flammes dans toutes les directions (15 dégâts chacune), comme l’Inferno du Dragon du vaisseau. Le bouclier dure 2 secondes.
 - `wings` : un anneau de 10 tirs maximum.
 - `fire` : un jet de feu dans un couloir marqué. Un avertissement de 1000 ms précède, le jet dure 1100 ms (130 dégâts), puis le boss est exposé pendant 600 ms.
@@ -216,11 +226,13 @@
 
 ## Fases
 - Fase 1 (por encima del 66 % de HP): `breath`, `wings`, `breath`
-- Fase 2 (33 %–66 %): `breath`, `fire`, `inferno`, `wings`, `dive`
-- Fase 3 (por debajo del 33 %): `fire`, `dive`, `embers`, `fire`, `inferno`, `wings`, `breath`
+- Fase 2 (33 %–66 %): `breath`, `fire`, `volley`, `inferno`, `wings`, `dive`
+- Fase 3 (por debajo del 33 %): `fire`, `dive`, `volley`, `embers`, `fire`, `gust`, `inferno`, `wings`, `breath`
 
 ## Mecánica
 - `breath`: un abanico de hasta 5 disparos en 46°.
+- `volley`: tres ráfagas rápidas, cada una un pequeño abanico de brasas apuntado a la nave (una cada 260 ms).
+- `gust`: un anillo de brasas, y tras 400 ms una ráfaga empuja la nave hacia un lado, lejos del jefe.
 - `inferno`: el jefe se protege y, tras 700 ms, lanza 32 llamas en todas direcciones (15 de daño cada una), como el Infierno del Dragón de la nave. El escudo dura 2 segundos.
 - `wings`: un anillo de hasta 10 disparos.
 - `fire`: un chorro de fuego por un carril marcado. Antes hay un aviso de 1000 ms, el chorro dura 1100 ms (130 de daño) y luego el jefe queda expuesto 600 ms.
