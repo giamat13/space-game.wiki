@@ -19,6 +19,9 @@
 - כשהשן נשברת אחרי 3 פגיעות, היא נעלמת מיד.
 - קירור: 30000 ms. שדרוגי הקירור הכלליים ([חנות ושדרוגים](Shop-and-Upgrades)) חלים גם עליה.
 
+## כדור
+- כדור לבן בצורת שן, עם קצה ורוד.
+
 ## הערות
 - מול בוס, ה-HP שלו גדל לפי עוצמת החללית (נזק × קצב ירי): לBABY DRAGON שנהב 7.2.
 
@@ -47,6 +50,9 @@
 - Tooth Shield (ability button): a tooth stands in front of the ship for 15 seconds (15000 ms). It takes the next 3 hits that would have hit the ship, and the ship takes no damage meanwhile. While the tooth stands, every shot deals ×1.5 damage.
 - When the tooth breaks after 3 hits, it disappears at once.
 - Cooldown: 30000 ms. The general cooldown upgrades ([Shop and Upgrades](Shop-and-Upgrades)) apply to it too.
+
+## Shot
+- A white tooth-shaped shot with a pink tip.
 
 ## Notes
 - Against a boss, its HP scales with the ship's power (damage × fire rate): 7.2 for BABY DRAGON Ivory.
@@ -77,6 +83,9 @@
 - عندما تنكسر السن بعد 3 ضربات تختفي فوراً.
 - التبريد: 30000 ms. ترقيات التبريد العامة ([المتجر والترقيات](Shop-and-Upgrades)) تنطبق عليها أيضاً.
 
+## الرصاصة
+- رصاصة بيضاء على شكل سن، بطرف وردي.
+
 ## ملاحظات
 - أمام الزعيم، تزداد صحته بحسب قوة السفينة (الضرر × معدل الإطلاق): 7.2 للعاج.
 
@@ -105,6 +114,9 @@
 - Зуб-щит (кнопка способности): зуб стоит перед кораблём 15 секунд (15000 ms). Он принимает на себя следующие 3 удара, которые попали бы в корабль; корабль в это время не получает урона. Пока зуб стоит, каждый выстрел наносит ×1.5 урона.
 - Когда зуб ломается после 3 ударов, он сразу исчезает.
 - Перезарядка: 30000 ms. Общие улучшения перезарядки ([Магазин и улучшения](Shop-and-Upgrades)) действуют и на неё.
+
+## Выстрел
+- Белая пуля в форме зуба с розовым кончиком.
 
 ## Заметки
 - Против босса его HP растёт с мощью корабля (урон × скорострельность): у Слоновой кости 7.2.
@@ -135,6 +147,9 @@
 - Quand la dent se brise après 3 coups, elle disparaît aussitôt.
 - Recharge : 30000 ms. Les améliorations de recharge générales ([Boutique et améliorations](Shop-and-Upgrades)) s’appliquent aussi.
 
+## Tir
+- Projectile blanc en forme de dent, avec une pointe rose.
+
 ## Remarques
 - Face à un boss, ses PV augmentent avec la puissance du vaisseau (dégâts × cadence) : 7,2 pour BABY DRAGON Ivoire.
 
@@ -163,6 +178,9 @@
 - Escudo-diente (botón de habilidad): un diente se planta delante de la nave durante 15 segundos (15000 ms). Recibe los siguientes 3 golpes que habrían alcanzado a la nave, y la nave no recibe daño mientras tanto. Mientras el diente está en pie, cada disparo hace ×1.5 de daño.
 - Cuando el diente se rompe tras 3 golpes, desaparece al instante.
 - Enfriamiento: 30000 ms. Las mejoras de enfriamiento generales ([Tienda y mejoras](Shop-and-Upgrades)) también le afectan.
+
+## Disparo
+- Bala blanca con forma de diente y punta rosa.
 
 ## Notas
 - Contra un jefe, su vida escala con el poder de la nave (daño × cadencia): 7.2 para BABY DRAGON Marfil.
