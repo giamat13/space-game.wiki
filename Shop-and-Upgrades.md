@@ -1,6 +1,6 @@
 # חנות ושדרוגים (Shop and Upgrades)
 
-המטבעות נוצרים במשחק ([Scoring](Scoring)) ונשמרים בענן. בחנות קונים שלושה סוגים: **HP לכל ספינה**, **שדרוגים חד-פעמיים** ו**מכפיל ניקוד** (ברמות). הלוגיקה ב-`js/data.js`.
+המטבעות נוצרים במשחק ([Scoring](Scoring)) ונשמרים בענן. בחנות קונים שלושה סוגים: **HP לכל ספינה**, **שדרוגים חד-פעמיים** ו**שדרוגים בסולמות** (ניקוד, קירור, משך). הלוגיקה ב-`js/data.js`.
 
 ## שדרוגי HP
 
@@ -16,25 +16,19 @@
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 נוצות במקום 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | נוצות ממוקדות (כחולות, רודפות) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | נזק נוצה 999 במקום 5 |
-| `vortex_cooldown_half` | 20,000 | — | כל הספינות: קירור היכולת ÷2 (שלב 1 מתוך 3 בסולם ה-Cooldown) |
-| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | כל הספינות: קירור היכולת ÷3 |
-| `cooldown_x4` | 70,000 | `cooldown_x3` | כל הספינות: קירור היכולת ÷4 |
-| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): כאוס 15 שניות במקום 10 |
-| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): כאוס 20 שניות |
-| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): כאוס 25 שניות |
-| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): חסינות 15 שניות במקום 10 |
-| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): חסינות 20 שניות |
-| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): חסינות 25 שניות |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): השפעה מתוארת בטקסט ב-`upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 מטבעות כל 10 הריגות ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### שדרוג ניקוד
+### שדרוגים בסולמות
 
-שדרוג אחד עם 5 רמות: ×2, ×4, ×6, ×8 ו-×10. מחירים ופרטים: [Scoring](Scoring).
+- **ניקוד** (לשונית כללי): ×2, ×4, ×6, ×8, ×10. מחירים: 50,000 · 150,000 · 400,000 · 800,000 · 1,500,000. פרטים: [Scoring](Scoring).
+- **קירור** (לשונית כללי, חל על כל הספינות): ÷2, ÷3, ÷4. מחירים: 150,000 · 400,000 · 900,000.
+- **משך** (בלשונית של כל ספינה, רק Joker ו-Baby Dragon): +5, +10, +15 שניות. מחירים: 15,000 · 30,000 · 50,000.
+- **מכירה**: מחזירים 75% מהמחיר של הרמה האחרונה.
 
 ## השבתה והפעלה
 
-- כל שדרוג שנקנה ניתן **להשבתה** בלי לאבד אותו. מושבת = לא פעיל במשחק.
+- כל שדרוג חד-פעמי שנקנה ניתן **להשבתה** בלי לאבד אותו. שדרוגים בסולמות אי אפשר להשבית, רק למכור. מושבת = לא פעיל במשחק.
 - **הסרה** מחזירה 75% מהמחיר.
 
 ## קישורים
@@ -45,7 +39,7 @@
 
 # Shop and Upgrades
 
-Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the shop you buy three kinds of upgrades: **HP per ship**, **one-time upgrades** and the **score multiplier** (in levels). The logic is in `js/data.js`.
+Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the shop you buy three kinds of upgrades: **HP per ship**, **one-time upgrades** and the **leveled upgrades** (score, cooldown, duration). The logic is in `js/data.js`.
 
 ## HP upgrades
 
@@ -61,25 +55,19 @@ Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 feathers instead of 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Homing feathers (blue, they chase) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Feather damage 999 instead of 5 |
-| `vortex_cooldown_half` | 20,000 | — | Every ship: ability cooldown ÷2 (step 1 of 3 on the Cooldown ladder) |
-| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | Every ship: ability cooldown ÷3 |
-| `cooldown_x4` | 70,000 | `cooldown_x3` | Every ship: ability cooldown ÷4 |
-| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): Chaos lasts 15 seconds instead of 10 |
-| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): Chaos lasts 20 seconds |
-| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): Chaos lasts 25 seconds |
-| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): invincibility lasts 15 seconds instead of 10 |
-| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): invincibility lasts 20 seconds |
-| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): invincibility lasts 25 seconds |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): effect described in the text of `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 coins every 10 kills ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### Score upgrade
+### Leveled upgrades
 
-One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Scoring](Scoring).
+- **Score** (General tab): ×2, ×4, ×6, ×8, ×10. Prices: 50,000 · 150,000 · 400,000 · 800,000 · 1,500,000. Details: [Scoring](Scoring).
+- **Cooldown** (General tab, applies to every ship): ÷2, ÷3, ÷4. Prices: 150,000 · 400,000 · 900,000.
+- **Duration** (the tab of each ship, only Joker and Baby Dragon): +5, +10, +15 s. Prices: 15,000 · 30,000 · 50,000.
+- **Selling**: you get back 75% of the price of the top level.
 
 ## Disable and enable
 
-- Every upgrade you buy can be **disabled** without losing it. Disabled = not active in the game.
+- Every one-time upgrade you buy can be **disabled** without losing it. Leveled upgrades cannot be disabled, only sold. Disabled = not active in the game.
 - **Removing** returns 75% of the price.
 
 ## Links
@@ -90,7 +78,7 @@ One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Sco
 
 # المتجر والترقيات (Shop and Upgrades)
 
-تُجمع العملات في اللعبة ([Scoring](Scoring)) وتُحفظ في السحابة. في المتجر تشتري ثلاثة أنواع من الترقيات: **صحة لكل سفينة** و**ترقيات لمرة واحدة** و**مضاعف النقاط** (بمستويات). المنطق موجود في `js/data.js`.
+تُجمع العملات في اللعبة ([Scoring](Scoring)) وتُحفظ في السحابة. في المتجر تشتري ثلاثة أنواع من الترقيات: **صحة لكل سفينة** و**ترقيات لمرة واحدة** و**ترقيات بمستويات** (النقاط والتبريد والمدة). المنطق موجود في `js/data.js`.
 
 ## ترقيات الصحة
 
@@ -106,25 +94,19 @@ One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Sco
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 ريشات بدل 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | ريشات موجهة (زرقاء، تطارد الهدف) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | ضرر الريشة 999 بدل 5 |
-| `vortex_cooldown_half` | 20,000 | — | كل السفن: تبريد القدرة ÷2 (المرحلة 1 من 3 في سلّم التبريد) |
-| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | كل السفن: تبريد القدرة ÷3 |
-| `cooldown_x4` | 70,000 | `cooldown_x3` | كل السفن: تبريد القدرة ÷4 |
-| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): الفوضى 15 ثانية بدل 10 |
-| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): الفوضى 20 ثانية |
-| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): الفوضى 25 ثانية |
-| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): الحصانة 15 ثانية بدل 10 |
-| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): الحصانة 20 ثانية |
-| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): الحصانة 25 ثانية |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): التأثير موصوف في نص `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 عملة كل 10 قتلات ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### ترقية النقاط
+### ترقيات بمستويات
 
-ترقية واحدة بخمسة مستويات: ×2 و×4 و×6 و×8 و×10. الأسعار والتفاصيل: [Scoring](Scoring).
+- **النقاط** (تبويب عام): ×2 و×4 و×6 و×8 و×10. الأسعار: 50,000 · 150,000 · 400,000 · 800,000 · 1,500,000. التفاصيل: [Scoring](Scoring).
+- **التبريد** (تبويب عام، ينطبق على كل السفن): ÷2 و÷3 و÷4. الأسعار: 150,000 · 400,000 · 900,000.
+- **المدة** (تبويب كل سفينة، فقط Joker وBaby Dragon): +5 و+10 و+15 ثانية. الأسعار: 15,000 · 30,000 · 50,000.
+- **البيع**: تسترد 75% من سعر المستوى الأعلى.
 
 ## التعطيل والتفعيل
 
-- يمكن **تعطيل** أي ترقية اشتريتها دون أن تفقدها. المعطّلة = غير فعّالة في اللعبة.
+- يمكن **تعطيل** أي ترقية لمرة واحدة اشتريتها دون أن تفقدها. الترقيات بمستويات لا تُعطَّل، بل تُباع فقط. المعطّلة = غير فعّالة في اللعبة.
 - **الإزالة** تسترد 75% من السعر.
 
 ## الروابط
@@ -135,7 +117,7 @@ One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Sco
 
 # Магазин и улучшения (Shop and Upgrades)
 
-Монеты зарабатываются в игре ([Scoring](Scoring)) и сохраняются в облаке. В магазине покупаются три типа улучшений: **HP для каждого корабля**, **разовые улучшения** и **множитель очков** (с уровнями). Логика находится в `js/data.js`.
+Монеты зарабатываются в игре ([Scoring](Scoring)) и сохраняются в облаке. В магазине покупаются три типа улучшений: **HP для каждого корабля**, **разовые улучшения** и **улучшения с уровнями** (очки, перезарядка, длительность). Логика находится в `js/data.js`.
 
 ## Улучшения HP
 
@@ -151,25 +133,19 @@ One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Sco
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 перьев вместо 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Самонаводящиеся перья (синие, преследуют цель) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Урон пера 999 вместо 5 |
-| `vortex_cooldown_half` | 20,000 | — | Все корабли: перезарядка способности ÷2 (этап 1 из 3 лестницы перезарядки) |
-| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | Все корабли: перезарядка ÷3 |
-| `cooldown_x4` | 70,000 | `cooldown_x3` | Все корабли: перезарядка ÷4 |
-| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): хаос 15 секунд вместо 10 |
-| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): хаос 20 секунд |
-| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): хаос 25 секунд |
-| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): неуязвимость 15 секунд вместо 10 |
-| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): неуязвимость 20 секунд |
-| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): неуязвимость 25 секунд |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): эффект описан в тексте `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 монет каждые 10 убийств ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### Улучшение очков
+### Улучшения с уровнями
 
-Одно улучшение с 5 уровнями: ×2, ×4, ×6, ×8 и ×10. Цены и подробности: [Scoring](Scoring).
+- **Очки** (вкладка «Общее»): ×2, ×4, ×6, ×8, ×10. Цены: 50 000 · 150 000 · 400 000 · 800 000 · 1 500 000. Подробности: [Scoring](Scoring).
+- **Перезарядка** (вкладка «Общее», действует на все корабли): ÷2, ÷3, ÷4. Цены: 150 000 · 400 000 · 900 000.
+- **Длительность** (вкладка каждого корабля, только Joker и Baby Dragon): +5, +10, +15 с. Цены: 15 000 · 30 000 · 50 000.
+- **Продажа**: возвращается 75% цены последнего уровня.
 
 ## Отключение и включение
 
-- Любое купленное улучшение можно **отключить**, не теряя его. Отключённое = не работает в игре.
+- Любое купленное разовое улучшение можно **отключить**, не теряя его. Улучшения с уровнями нельзя отключить, только продать. Отключённое = не работает в игре.
 - **Удаление** возвращает 75% цены.
 
 ## Ссылки
@@ -180,7 +156,7 @@ One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Sco
 
 # Boutique et améliorations (Shop and Upgrades)
 
-Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées dans le cloud. Dans la boutique, on achète trois types d'améliorations : **PV par vaisseau**, **améliorations uniques** et **multiplicateur de score** (par niveaux). La logique se trouve dans `js/data.js`.
+Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées dans le cloud. Dans la boutique, on achète trois types d'améliorations : **PV par vaisseau**, **améliorations uniques** et **améliorations par niveaux** (score, recharge, durée). La logique se trouve dans `js/data.js`.
 
 ## Améliorations de PV
 
@@ -196,25 +172,19 @@ Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées 
 | `phoenix_super_feathers` | 12 000 | — | [Phoenix](Ship-Phoenix) : 5 plumes au lieu de 3 |
 | `phoenix_homing_feathers` | 20 000 | `phoenix_super_feathers` | Plumes à tête chercheuse (bleues, elles poursuivent la cible) |
 | `phoenix_power_feathers` | 25 000 | `phoenix_homing_feathers` | Dégâts de plume 999 au lieu de 5 |
-| `vortex_cooldown_half` | 20 000 | — | Tous les vaisseaux : recharge de capacité ÷2 (étape 1 sur 3 de l’échelle de recharge) |
-| `cooldown_x3` | 40 000 | `vortex_cooldown_half` | Tous les vaisseaux : recharge ÷3 |
-| `cooldown_x4` | 70 000 | `cooldown_x3` | Tous les vaisseaux : recharge ÷4 |
-| `joker_duration_1` | 15 000 | — | [Joker](Ship-Joker) : chaos de 15 secondes au lieu de 10 |
-| `joker_duration_2` | 30 000 | `joker_duration_1` | [Joker](Ship-Joker) : chaos de 20 secondes |
-| `joker_duration_3` | 50 000 | `joker_duration_2` | [Joker](Ship-Joker) : chaos de 25 secondes |
-| `dragon_duration_1` | 15 000 | — | [Baby Dragon](Ship-Dragon) : invincibilité de 15 secondes au lieu de 10 |
-| `dragon_duration_2` | 30 000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon) : invincibilité de 20 secondes |
-| `dragon_duration_3` | 50 000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon) : invincibilité de 25 secondes |
 | `dragon_homing_ricochet` | 25 000 | — | [Baby Dragon](Ship-Dragon) : effet décrit dans le texte de `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50 000 | — | [Joker](Ship-Joker) : 100 pièces toutes les 10 destructions ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### Amélioration de score
+### Améliorations par niveaux
 
-Une amélioration à 5 niveaux : ×2, ×4, ×6, ×8 et ×10. Prix et détails : [Scoring](Scoring).
+- **Score** (onglet Général) : ×2, ×4, ×6, ×8, ×10. Prix : 50 000 · 150 000 · 400 000 · 800 000 · 1 500 000. Détails : [Scoring](Scoring).
+- **Recharge** (onglet Général, s’applique à tous les vaisseaux) : ÷2, ÷3, ÷4. Prix : 150 000 · 400 000 · 900 000.
+- **Durée** (onglet de chaque vaisseau, seulement Joker et Baby Dragon) : +5, +10, +15 s. Prix : 15 000 · 30 000 · 50 000.
+- **Revente** : vous récupérez 75 % du prix du dernier niveau.
 
 ## Désactiver et activer
 
-- Chaque amélioration achetée peut être **désactivée** sans être perdue. Désactivée = inactive dans le jeu.
+- Chaque amélioration unique achetée peut être **désactivée** sans être perdue. Les améliorations par niveaux ne peuvent pas être désactivées, seulement revendues. Désactivée = inactive dans le jeu.
 - **Retirer** une amélioration rapporte 75 % du prix.
 
 ## Liens
@@ -225,7 +195,7 @@ Une amélioration à 5 niveaux : ×2, ×4, ×6, ×8 et ×10. Prix et détails : 
 
 # Tienda y mejoras (Shop and Upgrades)
 
-Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube. En la tienda se compran tres tipos de mejoras: **HP por nave**, **mejoras de un solo uso** y **multiplicador de puntuación** (por niveles). La lógica está en `js/data.js`.
+Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube. En la tienda se compran tres tipos de mejoras: **HP por nave**, **mejoras de un solo uso** y **mejoras por niveles** (puntuación, enfriamiento, duración). La lógica está en `js/data.js`.
 
 ## Mejoras de HP
 
@@ -241,25 +211,19 @@ Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 plumas en lugar de 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Plumas teledirigidas (azules, persiguen objetivos) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Daño de pluma 999 en lugar de 5 |
-| `vortex_cooldown_half` | 20,000 | — | Todas las naves: enfriamiento de habilidad ÷2 (paso 1 de 3 de la escalera de enfriamiento) |
-| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | Todas las naves: enfriamiento ÷3 |
-| `cooldown_x4` | 70,000 | `cooldown_x3` | Todas las naves: enfriamiento ÷4 |
-| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): caos de 15 segundos en vez de 10 |
-| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): caos de 20 segundos |
-| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): caos de 25 segundos |
-| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): invencibilidad de 15 segundos en vez de 10 |
-| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): invencibilidad de 20 segundos |
-| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): invencibilidad de 25 segundos |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): efecto descrito en el texto de `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 monedas cada 10 destrucciones ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
-### Mejora de puntuación
+### Mejoras por niveles
 
-Una mejora con 5 niveles: ×2, ×4, ×6, ×8 y ×10. Precios y detalles: [Scoring](Scoring).
+- **Puntuación** (pestaña General): ×2, ×4, ×6, ×8, ×10. Precios: 50,000 · 150,000 · 400,000 · 800,000 · 1,500,000. Detalles: [Scoring](Scoring).
+- **Enfriamiento** (pestaña General, afecta a todas las naves): ÷2, ÷3, ÷4. Precios: 150,000 · 400,000 · 900,000.
+- **Duración** (pestaña de cada nave, solo Joker y Baby Dragon): +5, +10, +15 s. Precios: 15,000 · 30,000 · 50,000.
+- **Venta**: recuperas el 75 % del precio del último nivel.
 
 ## Desactivar y activar
 
-- Cada mejora comprada se puede **desactivar** sin perderla. Desactivada = no activa en el juego.
+- Cada mejora de un solo uso comprada se puede **desactivar** sin perderla. Las mejoras por niveles no se desactivan, solo se venden. Desactivada = no activa en el juego.
 - **Quitar** una mejora devuelve el 75 % del precio.
 
 ## Enlaces

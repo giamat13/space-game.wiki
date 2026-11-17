@@ -1,4 +1,4 @@
-# BABY DRAGON שנהב
+# שנהב
 
 > חללית לבנה-שנהב עם שן מגן. שן עומדת מול הספינה, סופגת פגיעות ומחזקת את הירי.
 
@@ -23,14 +23,14 @@
 - כדור לבן בצורת שן, עם קצה ורוד.
 
 ## הערות
-- מול בוס, ה-HP שלו גדל לפי עוצמת החללית (נזק × קצב ירי): לBABY DRAGON שנהב 7.2.
+- מול בוס, ה-HP שלו גדל לפי עוצמת החללית (נזק × קצב ירי): לשנהב 7.2.
 
 ## קישורים
 [ניבי התאומים](Boss-Twins) · [חנות ושדרוגים](Shop-and-Upgrades)
 
 ---
 
-# BABY DRAGON Ivory
+# Ivory
 
 > A pale ivory ship with a tooth shield. A tooth stands in front of the ship, takes the hits and boosts its shots.
 
@@ -55,14 +55,14 @@
 - A white tooth-shaped shot with a pink tip.
 
 ## Notes
-- Against a boss, its HP scales with the ship's power (damage × fire rate): 7.2 for BABY DRAGON Ivory.
+- Against a boss, its HP scales with the ship's power (damage × fire rate): 7.2 for Ivory.
 
 ## Links
 [Twin Fangs](Boss-Twins) · [Shop and Upgrades](Shop-and-Upgrades)
 
 ---
 
-# BABY DRAGON العاج
+# العاج
 
 > سفينة عاجية فاتحة بدرع من سن. سن تقف أمام السفينة تمتص الضربات وتعزز الطلقات.
 
@@ -94,7 +94,7 @@
 
 ---
 
-# BABY DRAGON Слоновая кость
+# Слоновая кость
 
 > Бледно-слоновый корабль с зубным щитом. Зуб стоит перед кораблём, принимает удары и усиливает выстрелы.
 
@@ -126,7 +126,7 @@
 
 ---
 
-# BABY DRAGON Ivoire
+# Ivoire
 
 > Un vaisseau ivoire doté d’un bouclier-dent. Une dent se dresse devant le vaisseau, encaisse les coups et renforce les tirs.
 
@@ -151,14 +151,14 @@
 - Projectile blanc en forme de dent, avec une pointe rose.
 
 ## Remarques
-- Face à un boss, ses PV augmentent avec la puissance du vaisseau (dégâts × cadence) : 7,2 pour BABY DRAGON Ivoire.
+- Face à un boss, ses PV augmentent avec la puissance du vaisseau (dégâts × cadence) : 7,2 pour Ivoire.
 
 ## Liens
 [Crocs Jumeaux](Boss-Twins) · [Boutique et améliorations](Shop-and-Upgrades)
 
 ---
 
-# BABY DRAGON Marfil
+# Marfil
 
 > Una nave de marfil con escudo de diente. Un diente se planta delante de la nave, recibe los golpes y potencia los disparos.
 
@@ -183,7 +183,7 @@
 - Bala blanca con forma de diente y punta rosa.
 
 ## Notas
-- Contra un jefe, su vida escala con el poder de la nave (daño × cadencia): 7.2 para BABY DRAGON Marfil.
+- Contra un jefe, su vida escala con el poder de la nave (daño × cadencia): 7.2 para Marfil.
 
 ## Enlaces
 [Colmillos Gemelos](Boss-Twins) · [Tienda y mejoras](Shop-and-Upgrades)

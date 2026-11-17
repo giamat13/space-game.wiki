@@ -11,10 +11,10 @@
 | שלבי אבן הדרך | 100 / 250 / 500 / 750 / 1000, ואז כל 250 שלבים |
 
 ## איך זה עובד
-- בוס הספינה Phoenix מגיע בשלב 3, בוס הספינה Vortex בשלב 5, בוס הספינה Joker בשלב 10, ניבי התאומים בשלב 15, ואחר כך בוס בכל 25 שלבים מ-50 (אין בוס רגיל בשלב 25).
+- בוס הספינה Phoenix מגיע בשלב 3, בוס הספינה Vortex בשלב 5, בוס הספינה Joker בשלב 10, ניבי התאומים בשלב 15, גור הדרקון (בוס הספינה Baby Dragon) בשלב 25, ואחר כך בוס רגיל בכל 25 שלבים מ-50.
 - בשלבים 100, 250, 500, 750 ו-1000 מופיע במקומו בוס אבן דרך, ולאחר 1000 גם כל 250 שלבים.
 - כשכל 25 הבוסים הרגילים עברו, הסבב מתחיל מחדש בגרסה מוגברת (דרגה 2 ומעלה): הבוס מקבל גוון שונה ולוקח טריקים מבוסים אחרים. למשל בשלב 700 חוזר שומר הגרוטאות מוגבר.
-- ניצחון ראשון על עוף החול המאפיר פותח את הספינה Phoenix, וניצחון ראשון על מערבולת הזעם פותח את Vortex, וניצחון ראשון על הליצן פותח את Joker. הדרקון נפתח בשלב 25.
+- ניצחון ראשון על עוף החול המאפיר פותח את הספינה Phoenix, וניצחון ראשון על מערבולת הזעם פותח את Vortex, וניצחון ראשון על הליצן פותח את Joker, וניצחון ראשון על ניבי התאומים פותח את שנהב, וניצחון ראשון על גור הדרקון בשלב 25 פותח את Baby Dragon.
 
 ## מספרים
 
@@ -25,7 +25,8 @@
 | 3 | [עוף החול המאפיר](Boss-Phoenix) |
 | 5 | [מערבולת הזעם](Boss-Vortex) |
 | 10 | [הליצן](Boss-Joker) |
-| 15 | [ניבי התאומים](Boss-Twins) · פרס: [BABY DRAGON שנהב](Ship-Ivory) |
+| 15 | [ניבי התאומים](Boss-Twins) · פרס: [שנהב](Ship-Ivory) |
+| 25 | [גור הדרקון](Boss-Dragon-Whelp) · פרס: [דרגון תינוק](Ship-Dragon) |
 | 50 | [מלך הקוביות](Boss-Cubeking) |
 | 75 | [מלכת הכוורת](Boss-Hive) |
 | 125 | [המבצר](Boss-Bulwark) |
@@ -49,6 +50,7 @@
 | 625 | [טיטאן הריבאונד](Boss-Rebound) |
 | 650 | [ג׳ין הסופה](Boss-Gale) |
 | 675 | [שומר הזמן](Boss-Chrono) |
+| 700 | [שומר הגרוטאות](Boss-Warden) · מוגבר |
 
 **בוסי אבן דרך**
 
@@ -78,10 +80,10 @@
 | Milestone levels | 100 / 250 / 500 / 750 / 1000, then every 250 levels |
 
 ## How it works
-- The Phoenix ship boss arrives at level 3, the Vortex ship boss at level 5, the Joker ship boss at level 10, Twin Fangs at level 15, then one boss every 25 levels from level 50 (no regular boss at level 25).
+- The Phoenix ship boss arrives at level 3, the Vortex ship boss at level 5, the Joker ship boss at level 10, Twin Fangs at level 15, the Dragon Whelp (Baby Dragon ship boss) at level 25, then one regular boss every 25 levels from level 50.
 - At levels 100, 250, 500, 750 and 1000 a milestone boss takes the slot, and after 1000 one appears every 250 levels.
 - When all 25 regular bosses have been fought, the cycle restarts in an ascended form (tier 2 and up): the boss gets a different hue and borrows tricks from other bosses. For example, at level 700 the Scrap Warden returns ascended.
-- The first win over the Ashen Phoenix unlocks the Phoenix ship, the first win over the Maelstrom unlocks the Vortex ship, and the first win over the Jester unlocks the Joker ship. The Dragon unlocks at level 25.
+- The first win over the Ashen Phoenix unlocks the Phoenix ship, the first win over the Maelstrom unlocks the Vortex ship, the first win over the Jester unlocks the Joker ship, the first win over Twin Fangs unlocks the Ivory ship, and the first win over the Dragon Whelp at level 25 unlocks the Baby Dragon ship.
 
 ## Numbers
 
@@ -92,7 +94,8 @@
 | 3 | [Ashen Phoenix](Boss-Phoenix) |
 | 5 | [Maelstrom](Boss-Vortex) |
 | 10 | [The Jester](Boss-Joker) |
-| 15 | [Twin Fangs](Boss-Twins) · reward: [BABY DRAGON Ivory](Ship-Ivory) |
+| 15 | [Twin Fangs](Boss-Twins) · reward: [Ivory](Ship-Ivory) |
+| 25 | [Dragon Whelp](Boss-Dragon-Whelp) · reward: [Baby Dragon](Ship-Dragon) |
 | 50 | [Cube King](Boss-Cubeking) |
 | 75 | [Hive Queen](Boss-Hive) |
 | 125 | [Bulwark](Boss-Bulwark) |
@@ -116,6 +119,7 @@
 | 625 | [Rebound Titan](Boss-Rebound) |
 | 650 | [Gale Djinn](Boss-Gale) |
 | 675 | [Time Warden](Boss-Chrono) |
+| 700 | [Scrap Warden](Boss-Warden) · ascended |
 
 **Milestone bosses**
 
@@ -145,10 +149,10 @@
 | مراحل المحطات | 100 / 250 / 500 / 750 / 1000, ثم كل 250 مرحلة |
 
 ## كيف تعمل
-- يظهر زعيم سفينة Phoenix عند المرحلة 3 وزعيم سفينة Vortex عند المرحلة 5 وزعيم سفينة Joker عند المرحلة 10، والنابان التوأمان عند المرحلة 15، ثم زعيم كل 25 مرحلة ابتداءً من المرحلة 50 (لا زعيم عادي عند المرحلة 25).
+- يظهر زعيم سفينة Phoenix عند المرحلة 3 وزعيم سفينة Vortex عند المرحلة 5 وزعيم سفينة Joker عند المرحلة 10، والنابان التوأمان عند المرحلة 15، وجرو التنين عند المرحلة 25، ثم زعيم عادي كل 25 مرحلة ابتداءً من المرحلة 50.
 - عند المراحل 100 و250 و500 و750 و1000 يحل زعيم محطة مكان الزعيم العادي، وبعد 1000 يظهر واحد كل 250 مرحلة.
 - بعد مواجهة الزعماء العاديين الـ25 كلهم تبدأ الدورة من جديد بنسخة مُعزَّزة (المستوى 2 فما فوق): يتغير لون الزعيم ويستعير حيلًا من زعماء آخرين. مثلًا عند المرحلة 700 يعود حارس الخردة بنسخته المعزَّزة.
-- الفوز الأول على العنقاء الرمادية يفتح سفينة Phoenix، والفوز الأول على الدوامة الهائجة يفتح سفينة Vortex، والفوز الأول على المهرج يفتح سفينة Joker. التنين يُفتح عند المرحلة 25.
+- الفوز الأول على العنقاء الرمادية يفتح سفينة Phoenix، والفوز الأول على الدوامة الهائجة يفتح سفينة Vortex، والفوز الأول على المهرج يفتح سفينة Joker، والفوز الأول على النابين التوأمين يفتح سفينة العاج، والفوز الأول على جرو التنين عند المرحلة 25 يفتح سفينة Baby Dragon.
 
 ## الأرقام
 
@@ -159,7 +163,8 @@
 | 3 | [العنقاء الرمادية](Boss-Phoenix) |
 | 5 | [الدوامة الهائجة](Boss-Vortex) |
 | 10 | [المهرج](Boss-Joker) |
-| 15 | [النابان التوأمان](Boss-Twins) · المكافأة: [BABY DRAGON العاج](Ship-Ivory) |
+| 15 | [النابان التوأمان](Boss-Twins) · المكافأة: [العاج](Ship-Ivory) |
+| 25 | [جرو التنين](Boss-Dragon-Whelp) · المكافأة: [التنين الصغير](Ship-Dragon) |
 | 50 | [ملك المكعبات](Boss-Cubeking) |
 | 75 | [ملكة الخلية](Boss-Hive) |
 | 125 | [الحصن](Boss-Bulwark) |
@@ -183,6 +188,7 @@
 | 625 | [عملاق الارتداد](Boss-Rebound) |
 | 650 | [جنّي العاصفة](Boss-Gale) |
 | 675 | [حارس الزمن](Boss-Chrono) |
+| 700 | [حارس الخردة](Boss-Warden) · مُعزَّز |
 
 **زعماء المحطات**
 
@@ -212,10 +218,10 @@
 | Уровни вех | 100 / 250 / 500 / 750 / 1000, затем каждые 250 уровней |
 
 ## Как работает
-- Босс корабля Phoenix приходит на уровне 3, босс корабля Vortex — на уровне 5, босс корабля Joker — на уровне 10, Клыки-Близнецы — на уровне 15, затем по одному боссу каждые 25 уровней начиная с 50 (на уровне 25 обычного босса нет).
+- Босс корабля Phoenix приходит на уровне 3, босс корабля Vortex — на уровне 5, босс корабля Joker — на уровне 10, Клыки-Близнецы — на уровне 15, «Детёныш дракона» — на уровне 25, затем по одному обычному боссу каждые 25 уровней начиная с 50.
 - На уровнях 100, 250, 500, 750 и 1000 вместо обычного босса выходит босс-веха, а после 1000 — каждые 250 уровней.
 - Когда пройдены все 25 обычных боссов, цикл начинается заново в возвышенной форме (ранг 2 и выше): босс меняет оттенок и заимствует приёмы других боссов. Например, на уровне 700 возвращается Страж Свалки в возвышенной форме.
-- Первая победа над Пепельным Фениксом открывает корабль Phoenix, над Мальстрёмом — корабль Vortex, а над Шутом — корабль Joker. Дракон открывается на уровне 25.
+- Первая победа над Пепельным Фениксом открывает корабль Phoenix, над Мальстрёмом — корабль Vortex, а над Шутом — корабль Joker, над Клыками-Близнецами — корабль «Слоновая кость», а над Детёнышем дракона на уровне 25 — корабль «Малыш-дракон».
 
 ## Числа
 
@@ -226,7 +232,8 @@
 | 3 | [Пепельный Феникс](Boss-Phoenix) |
 | 5 | [Мальстрём](Boss-Vortex) |
 | 10 | [Шут](Boss-Joker) |
-| 15 | [Клыки-Близнецы](Boss-Twins) · награда: [BABY DRAGON Слоновая кость](Ship-Ivory) |
+| 15 | [Клыки-Близнецы](Boss-Twins) · награда: [Слоновая кость](Ship-Ivory) |
+| 25 | [Детёныш дракона](Boss-Dragon-Whelp) · награда: [Малыш-дракон](Ship-Dragon) |
 | 50 | [Король Кубов](Boss-Cubeking) |
 | 75 | [Королева Улья](Boss-Hive) |
 | 125 | [Бастион](Boss-Bulwark) |
@@ -250,6 +257,7 @@
 | 625 | [Титан Отскока](Boss-Rebound) |
 | 650 | [Джинн Шторма](Boss-Gale) |
 | 675 | [Страж Времени](Boss-Chrono) |
+| 700 | [Страж Свалки](Boss-Warden) · улучшенный |
 
 **Боссы-вехи**
 
@@ -279,10 +287,10 @@
 | Niveaux des paliers | 100 / 250 / 500 / 750 / 1000, puis tous les 250 niveaux |
 
 ## Fonctionnement
-- Le boss du vaisseau Phoenix arrive au niveau 3, celui du vaisseau Vortex au niveau 5 et celui du vaisseau Joker au niveau 10, les Crocs Jumeaux au niveau 15, puis un boss tous les 25 niveaux à partir du niveau 50 (aucun boss régulier au niveau 25).
+- Le boss du vaisseau Phoenix arrive au niveau 3, celui du vaisseau Vortex au niveau 5 et celui du vaisseau Joker au niveau 10, les Crocs Jumeaux au niveau 15, le Dragonneau au niveau 25, puis un boss régulier tous les 25 niveaux à partir du niveau 50.
 - Aux niveaux 100, 250, 500, 750 et 1000, un boss de palier prend la place, et après 1000 il en vient un tous les 250 niveaux.
 - Une fois les 25 boss classiques affrontés, le cycle recommence sous une forme élevée (rang 2 et plus) : le boss change de teinte et emprunte des techniques à d’autres boss. Par exemple, au niveau 700, le Gardien de Ferraille revient élevé.
-- La première victoire sur le Phénix de Cendre débloque le vaisseau Phoenix, celle sur le Maelström le vaisseau Vortex, et celle sur Le Bouffon le vaisseau Joker. Le Dragon se débloque au niveau 25.
+- La première victoire sur le Phénix de Cendre débloque le vaisseau Phoenix, celle sur le Maelström le vaisseau Vortex, celle sur Le Bouffon le vaisseau Joker, celle sur les Crocs Jumeaux le vaisseau Ivoire, et celle sur le Dragonneau au niveau 25 le vaisseau Baby Dragon.
 
 ## Chiffres
 
@@ -293,7 +301,8 @@
 | 3 | [Phénix de Cendre](Boss-Phoenix) |
 | 5 | [Maelström](Boss-Vortex) |
 | 10 | [Le Bouffon](Boss-Joker) |
-| 15 | [Crocs Jumeaux](Boss-Twins) · récompense : [BABY DRAGON Ivoire](Ship-Ivory) |
+| 15 | [Crocs Jumeaux](Boss-Twins) · récompense : [Ivoire](Ship-Ivory) |
+| 25 | [Dragonneau](Boss-Dragon-Whelp) · récompense : [Bébé dragon](Ship-Dragon) |
 | 50 | [Roi des Cubes](Boss-Cubeking) |
 | 75 | [Reine de la Ruche](Boss-Hive) |
 | 125 | [Rempart](Boss-Bulwark) |
@@ -317,6 +326,7 @@
 | 625 | [Titan Rebond](Boss-Rebound) |
 | 650 | [Djinn des Vents](Boss-Gale) |
 | 675 | [Gardien du Temps](Boss-Chrono) |
+| 700 | [Gardien de Ferraille](Boss-Warden) · élevé |
 
 **Boss de palier**
 
@@ -346,10 +356,10 @@
 | Niveles de hito | 100 / 250 / 500 / 750 / 1000, después cada 250 niveles |
 
 ## Cómo funciona
-- El jefe de la nave Phoenix llega en el nivel 3, el de la nave Vortex en el nivel 5 y el de la nave Joker en el nivel 10, los Colmillos Gemelos en el nivel 15, y después uno cada 25 niveles desde el nivel 50 (no hay jefe normal en el nivel 25).
+- El jefe de la nave Phoenix llega en el nivel 3, el de la nave Vortex en el nivel 5 y el de la nave Joker en el nivel 10, los Colmillos Gemelos en el nivel 15, el Dragoncillo en el nivel 25, y después uno normal cada 25 niveles desde el nivel 50.
 - En los niveles 100, 250, 500, 750 y 1000 un jefe de hito ocupa el lugar, y después del 1000 aparece uno cada 250 niveles.
 - Cuando se han enfrentado los 25 jefes normales, el ciclo se reinicia en forma ascendida (rango 2 en adelante): el jefe cambia de tono y toma prestados trucos de otros jefes. Por ejemplo, en el nivel 700 vuelve el Guardián de Chatarra ascendido.
-- La primera victoria sobre el Fénix de Ceniza desbloquea la nave Phoenix, sobre el Maelstrom la nave Vortex, y sobre El Bufón la nave Joker. El Dragón se desbloquea en el nivel 25.
+- La primera victoria sobre el Fénix de Ceniza desbloquea la nave Phoenix, sobre el Maelstrom la nave Vortex, sobre El Bufón la nave Joker, sobre los Colmillos Gemelos la nave Marfil, y sobre el Dragoncillo en el nivel 25 la nave Dragón bebé.
 
 ## Números
 
@@ -360,7 +370,8 @@
 | 3 | [Fénix de Ceniza](Boss-Phoenix) |
 | 5 | [Maelstrom](Boss-Vortex) |
 | 10 | [El Bufón](Boss-Joker) |
-| 15 | [Colmillos Gemelos](Boss-Twins) · recompensa: [BABY DRAGON Marfil](Ship-Ivory) |
+| 15 | [Colmillos Gemelos](Boss-Twins) · recompensa: [Marfil](Ship-Ivory) |
+| 25 | [Dragoncillo](Boss-Dragon-Whelp) · recompensa: [Dragón bebé](Ship-Dragon) |
 | 50 | [Rey de los Cubos](Boss-Cubeking) |
 | 75 | [Reina de la Colmena](Boss-Hive) |
 | 125 | [Baluarte](Boss-Bulwark) |
@@ -384,6 +395,7 @@
 | 625 | [Titán Rebote](Boss-Rebound) |
 | 650 | [Genio del Vendaval](Boss-Gale) |
 | 675 | [Guardián del Tiempo](Boss-Chrono) |
+| 700 | [Guardián de Chatarra](Boss-Warden) · mejorado |
 
 **Jefes de hito**
 

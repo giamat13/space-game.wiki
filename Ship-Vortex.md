@@ -19,8 +19,8 @@
 ## יכולת
 - לייזר וורטקס: חרוט קדימה, נקודת הפתיחה ברוחב חצי 42 px, ומתרחב ב-0.22 px לכל px של גובה. נראה 380 ms.
 - הקרן הורגת אויבים, אסטרואידים וכדורי אויב שאינם ריקושט שבתוך החרוט. בבוס: 6% מה-HP המקסימלי אם החרוט נוגע בו.
-- קירור: 30000 ms. השדרוג `vortex_cooldown_half` (20000 מטבעות) מקטין אותו ל-15000 ms.
-- שדרוגי הקירור הכלליים (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) חלים גם על היכולת הזו ומחלקים את הקירור ב-2, ב-3 או ב-4. ראו [חנות ושדרוגים](Shop-and-Upgrades).
+- קירור: 30000 ms. שדרוג Cooldown (לשונית **כללי**) מחלק אותו ב-2, ב-3 או ב-4.
+- שדרוג הקירור (לשונית **כללי**, ×2 / ×3 / ×4) חל גם על היכולת הזו ומחלק את הקירור ב-2, ב-3 או ב-4. ראו [חנות ושדרוגים](Shop-and-Upgrades).
 
 ## הערות
 - מול בוס, ה-HP שלו גדל לפי עוצמת החללית (נזק × קצב ירי): לוורטקס 3.2.
@@ -52,8 +52,8 @@
 ## Ability
 - Vortex Laser: a forward cone, half-width 42 px at the ship, widening 0.22 px per px of height. Visible for 380 ms.
 - It kills enemies, asteroids and non-ricochet enemy bullets inside the cone. On a boss: 6% of max HP if the cone touches it.
-- Cooldown: 30000 ms. The upgrade `vortex_cooldown_half` (20000 coins) cuts it to 15000 ms.
-- The general cooldown upgrades (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) apply to this ability too and divide its cooldown by 2, 3 or 4. See [Shop and Upgrades](Shop-and-Upgrades).
+- Cooldown: 30000 ms. The Cooldown upgrade (General tab) divides it by 2, 3 or 4.
+- The Cooldown upgrade (General tab, ×2 / ×3 / ×4) applies to this ability too and divides its cooldown by 2, 3 or 4. See [Shop and Upgrades](Shop-and-Upgrades).
 
 ## Notes
 - Against a boss, its HP scales with the ship's power (damage × fire rate): 3.2 for Vortex.
@@ -85,8 +85,8 @@
 ## القدرة
 - ليزر الدوامة: مخروط للأمام، نصف عرضه 42 px عند السفينة ويتسع 0.22 px لكل px من الارتفاع. يظهر 380 ms.
 - يقتل الأعداء والكويكبات ورصاص الأعداء غير الارتدادي داخل المخروط. على الزعيم: 6% من أقصى صحته إذا لامسه المخروط.
-- التبريد: 30000 ms. الترقية `vortex_cooldown_half` (20000 عملة) تخفضه إلى 15000 ms.
-- ترقيات التبريد العامة (`vortex_cooldown_half` ×2، `cooldown_x3` ×3، `cooldown_x4` ×4) تنطبق على هذه القدرة أيضاً وتقسم زمن التبريد على 2 أو 3 أو 4. انظر [المتجر والترقيات](Shop-and-Upgrades).
+- التبريد: 30000 ms. ترقية التبريد (تبويب «عام») تقسمه على 2 أو 3 أو 4.
+- ترقية التبريد (تبويب «عام»، ×2 / ×3 / ×4) تنطبق على هذه القدرة أيضاً وتقسم زمن التبريد على 2 أو 3 أو 4. انظر [المتجر والترقيات](Shop-and-Upgrades).
 
 ## ملاحظات
 - أمام الزعيم، تزداد صحته بحسب قوة السفينة (الضرر × معدل الإطلاق): 3.2 للدوامة.
@@ -118,8 +118,8 @@
 ## Способность
 - Лазер Вортекса: конус вперёд, полуширина 42 px у корабля, расширяется на 0.22 px на каждый px высоты. Виден 380 ms.
 - Убивает врагов, астероиды и неотскакивающие вражеские пули внутри конуса. По боссу: 6% от макс. HP, если конус его касается.
-- Перезарядка: 30000 ms. Улучшение `vortex_cooldown_half` (20000 монет) сокращает её до 15000 ms.
-- Общие улучшения перезарядки (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) действуют и на эту способность и делят перезарядку на 2, 3 или 4. См. [Магазин и улучшения](Shop-and-Upgrades).
+- Перезарядка: 30000 ms. Улучшение перезарядки (вкладка «Общее») делит её на 2, 3 или 4.
+- Улучшение перезарядки (вкладка «Общее», ×2 / ×3 / ×4) действует и на эту способность и делит перезарядку на 2, 3 или 4. См. [Магазин и улучшения](Shop-and-Upgrades).
 
 ## Заметки
 - Против босса его HP растёт с мощью корабля (урон × скорострельность): у Вортекса 3.2.
@@ -151,8 +151,8 @@
 ## Capacité
 - Laser Vortex : un cône vers l'avant, demi-largeur de 42 px au vaisseau, qui s'élargit de 0.22 px par px de hauteur. Visible 380 ms.
 - Il tue les ennemis, les astéroïdes et les tirs ennemis non rebondissants dans le cône. Sur un boss : 6 % de ses PV max si le cône le touche.
-- Recharge : 30000 ms. L'amélioration `vortex_cooldown_half` (20000 pièces) la ramène à 15000 ms.
-- Les améliorations de recharge générales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) s’appliquent aussi à cette capacité et divisent sa recharge par 2, 3 ou 4. Voir [Boutique et améliorations](Shop-and-Upgrades).
+- Recharge : 30000 ms. L'amélioration de recharge (onglet « Général ») la divise par 2, 3 ou 4.
+- L'amélioration de recharge (onglet « Général », ×2 / ×3 / ×4) s'applique aussi à cette capacité et divise sa recharge par 2, 3 ou 4. Voir [Boutique et améliorations](Shop-and-Upgrades).
 
 ## Remarques
 - Face à un boss, ses PV augmentent avec la puissance du vaisseau (dégâts × cadence) : 3.2 pour le Vortex.
@@ -184,8 +184,8 @@
 ## Habilidad
 - Láser Vórtice: un cono hacia delante, semianchura de 42 px en la nave, que se ensancha 0.22 px por px de altura. Visible 380 ms.
 - Mata enemigos, asteroides y balas enemigas no rebotantes dentro del cono. En un jefe: 6 % de su vida máx. si el cono lo toca.
-- Enfriamiento: 30000 ms. La mejora `vortex_cooldown_half` (20000 monedas) lo reduce a 15000 ms.
-- Las mejoras de enfriamiento generales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) también se aplican a esta habilidad y dividen su enfriamiento entre 2, 3 o 4. Ver [Tienda y mejoras](Shop-and-Upgrades).
+- Enfriamiento: 30000 ms. La mejora de enfriamiento (pestaña «General») lo divide entre 2, 3 o 4.
+- La mejora de enfriamiento (pestaña «General», ×2 / ×3 / ×4) también se aplica a esta habilidad y divide su enfriamiento entre 2, 3 o 4. Ver [Tienda y mejoras](Shop-and-Upgrades).
 
 ## Notas
 - Contra un jefe, su vida escala con el poder de la nave (daño × cadencia): 3.2 para el Vórtice.

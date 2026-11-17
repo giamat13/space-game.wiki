@@ -13,7 +13,7 @@
 - [Bosses](Bosses)
 - [Enemies](Enemies)
 - [Ship Classic](Ship-Classic)
-- [BABY DRAGON Ivory](Ship-Ivory)
+- [Ivory](Ship-Ivory)
 - [Baby Dragon](Ship-Dragon)
 
 - [Settings](Settings)
