@@ -72,7 +72,7 @@
 | 3 | [Phoenix](Boss-Phoenix) | בוס ספינה |
 | 5 | [Vortex](Boss-Vortex) | בוס ספינה |
 | 10 | [Joker](Boss-Joker) | בוס ספינה |
-| 15 | [Twins](Boss-Twins) | רגיל · פרס: [שנהב](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | בוס ספינה |
 | 25 | [גור הדרקון](Boss-Dragon-Whelp) | בוס ספינה |
 | 50 | [Cubeking](Boss-Cubeking) | רגיל |
 | 75 | [Hive](Boss-Hive) | רגיל |
@@ -214,7 +214,7 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | 3 | [Phoenix](Boss-Phoenix) | Ship boss |
 | 5 | [Vortex](Boss-Vortex) | Ship boss |
 | 10 | [Joker](Boss-Joker) | Ship boss |
-| 15 | [Twins](Boss-Twins) | Regular · reward: [Ivory](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | Ship boss |
 | 25 | [Dragon Whelp](Boss-Dragon-Whelp) | Ship boss |
 | 50 | [Cubeking](Boss-Cubeking) | Regular |
 | 75 | [Hive](Boss-Hive) | Regular |
@@ -356,7 +356,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | 3 | [Phoenix](Boss-Phoenix) | زعيم سفينة |
 | 5 | [Vortex](Boss-Vortex) | زعيم سفينة |
 | 10 | [Joker](Boss-Joker) | زعيم سفينة |
-| 15 | [Twins](Boss-Twins) | عادي · المكافأة: [العاج](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | زعيم سفينة |
 | 25 | [جرو التنين](Boss-Dragon-Whelp) | زعيم سفينة |
 | 50 | [Cubeking](Boss-Cubeking) | عادي |
 | 75 | [Hive](Boss-Hive) | عادي |
@@ -498,7 +498,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | 3 | [Phoenix](Boss-Phoenix) | Босс корабля |
 | 5 | [Vortex](Boss-Vortex) | Босс корабля |
 | 10 | [Joker](Boss-Joker) | Босс корабля |
-| 15 | [Twins](Boss-Twins) | Обычный · награда: [Слоновая кость](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | Босс корабля |
 | 25 | [Детёныш дракона](Boss-Dragon-Whelp) | Босс корабля |
 | 50 | [Cubeking](Boss-Cubeking) | Обычный |
 | 75 | [Hive](Boss-Hive) | Обычный |
@@ -640,7 +640,7 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | 3 | [Phoenix](Boss-Phoenix) | Boss de vaisseau |
 | 5 | [Vortex](Boss-Vortex) | Boss de vaisseau |
 | 10 | [Joker](Boss-Joker) | Boss de vaisseau |
-| 15 | [Twins](Boss-Twins) | Régulier · récompense : [Ivoire](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | Boss de vaisseau |
 | 25 | [Dragonneau](Boss-Dragon-Whelp) | Boss de vaisseau |
 | 50 | [Cubeking](Boss-Cubeking) | Régulier |
 | 75 | [Hive](Boss-Hive) | Régulier |
@@ -782,7 +782,7 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | 3 | [Phoenix](Boss-Phoenix) | Jefe de nave |
 | 5 | [Vortex](Boss-Vortex) | Jefe de nave |
 | 10 | [Joker](Boss-Joker) | Jefe de nave |
-| 15 | [Twins](Boss-Twins) | Normal · recompensa: [Marfil](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | Jefe de nave |
 | 25 | [Dragoncillo](Boss-Dragon-Whelp) | Jefe de nave |
 | 50 | [Cubeking](Boss-Cubeking) | Normal |
 | 75 | [Hive](Boss-Hive) | Normal |
