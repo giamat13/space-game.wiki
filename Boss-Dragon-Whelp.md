@@ -9,26 +9,27 @@
 | מופיע לראשונה בשלב | 25 |
 | צבע | `#ffaa33` |
 | גודל | 165 × 165 px |
-| מכפיל HP | ×0.8 |
-| הפסקה בסיסית בין התקפות | 1800 ms |
+| מכפיל HP | ×1.1 |
+| הפסקה בסיסית בין התקפות | 1300 ms |
 | ניקוד בונוס בניצחון | 3000 |
 | פרס: ספינה שנפתחת בניצחון הראשון | Baby Dragon |
 
 ## פאזות
 - פאזה 1 (מעל 66% HP): `breath`, `wings`, `breath`
 - פאזה 2 (33%–66%): `breath`, `fire`, `wings`, `dive`
-- פאזה 3 (מתחת ל-33%): `fire`, `dive`, `embers`, `wings`, `breath`
+- פאזה 3 (מתחת ל-33%): `fire`, `dive`, `embers`, `fire`, `wings`, `breath`
 
 ## מכניקה
-- `breath`: מטח של עד 3 יריות בפיזור של 38°.
-- `wings`: טבעת של עד 6 יריות.
-- `fire`: זרם אש בנתיב מסומן. לפני כן יש התראה של 1800 ms, והזרם נמשך 700 ms. אחריו הבוס חשוף 1400 ms.
-- `dive`: הבוס צולל לעבר הספינה (נזק 65), ואחר כך הוא חשוף 1500 ms.
-- `embers`: הבוס מפיל קשקשים בוערים: 6 גחלים נופלות בזמן שהוא חשוף (1800 ms).
+- `breath`: מטח של עד 5 יריות בפיזור של 46°.
+- `wings`: טבעת של עד 8 יריות.
+- `fire`: זרם אש בנתיב מסומן. לפני כן יש התראה של 1300 ms, והזרם נמשך 900 ms (110 נזק). אחריו הבוס חשוף 800 ms.
+- `dive`: הבוס צולל לעבר הספינה (נזק 80), ואחר כך הוא חשוף 1000 ms.
+- `embers`: הבוס מפיל קשקשים בוערים: 8 גחלים נופלות בזמן שהוא חשוף (1200 ms).
 
 ## איך מנצחים
-- אחרי כל נשיפה יש רגע חשוף. תירה אז.
+- אחרי כל נשיפה יש רגע חשוף, אבל הוא קצר. תירה מיד.
 - הזרם נשלח לנתיב מסומן: זוז החוצה לפני שהוא נורה.
+- בפאזה 3 הזרם חוזר מהר. אל תישאר במסלול שלו.
 - הניצחון הראשון פותח את הספינה Baby Dragon.
 
 ## קישורים
@@ -47,26 +48,27 @@
 | First appears at level | 25 |
 | Colour | `#ffaa33` |
 | Size | 165 × 165 px |
-| HP factor | ×0.8 |
-| Base pause between attacks | 1800 ms |
+| HP factor | ×1.1 |
+| Base pause between attacks | 1300 ms |
 | Bonus score on defeat | 3000 |
 | Reward: ship unlocked on first kill | Baby Dragon |
 
 ## Phases
 - Phase 1 (above 66% HP): `breath`, `wings`, `breath`
 - Phase 2 (33%–66%): `breath`, `fire`, `wings`, `dive`
-- Phase 3 (below 33%): `fire`, `dive`, `embers`, `wings`, `breath`
+- Phase 3 (below 33%): `fire`, `dive`, `embers`, `fire`, `wings`, `breath`
 
 ## Mechanic
-- `breath`: a spread of up to 3 shots over 38°.
-- `wings`: a ring of up to 6 shots.
-- `fire`: a stream of fire down a marked lane. A 1800 ms warning comes first, the stream lasts 700 ms, then the boss is exposed for 1400 ms.
-- `dive`: the boss dives at the ship (65 damage), then is exposed for 1500 ms.
-- `embers`: the boss sheds burning scales: 6 embers fall while it is exposed (1800 ms).
+- `breath`: a spread of up to 5 shots over 46°.
+- `wings`: a ring of up to 8 shots.
+- `fire`: a stream of fire down a marked lane. A 1300 ms warning comes first, the stream lasts 900 ms (110 damage), then the boss is exposed for 800 ms.
+- `dive`: the boss dives at the ship (80 damage), then is exposed for 1000 ms.
+- `embers`: the boss sheds burning scales: 8 embers fall while it is exposed (1200 ms).
 
 ## How to beat it
-- After each breath there is a moment of exposure. Fire then.
+- After each breath there is a moment of exposure, but it is short. Fire at once.
 - The fire stream goes to a marked lane: move out of it before it fires.
+- In phase 3 the fire stream comes back quickly. Do not stay in its path.
 - The first kill unlocks the Baby Dragon ship.
 
 ## Links
@@ -85,26 +87,27 @@
 | أول ظهور عند المرحلة | 25 |
 | اللون | `#ffaa33` |
 | الحجم | 165 × 165 px |
-| معامل الصحة | ×0.8 |
-| الوقفة الأساسية بين الهجمات | 1800 ms |
+| معامل الصحة | ×1.1 |
+| الوقفة الأساسية بين الهجمات | 1300 ms |
 | نقاط الفوز بالزعيم | 3000 |
 | المكافأة: سفينة تُفتح عند أول هزيمة | Baby Dragon |
 
 ## الأطوار
 - الطور 1 (فوق 66% من الصحة): `breath`, `wings`, `breath`
 - الطور 2 (33%–66%): `breath`, `fire`, `wings`, `dive`
-- الطور 3 (تحت 33%): `fire`, `dive`, `embers`, `wings`, `breath`
+- الطور 3 (تحت 33%): `fire`, `dive`, `embers`, `fire`, `wings`, `breath`
 
 ## الآلية
-- `breath`: رشقة من 3 طلقات كحد أقصى بانتشار 38°.
-- `wings`: حلقة من 6 طلقات كحد أقصى.
-- `fire`: تيار نار على ممر محدد. يسبقه تحذير مدته 1800 ms، ويستمر التيار 700 ms، ثم يصبح الزعيم مكشوفًا لمدة 1400 ms.
-- `dive`: يندفع الزعيم نحو السفينة (ضرر 65)، ثم يصبح مكشوفًا لمدة 1500 ms.
-- `embers`: يُسقط الزعيم حراشف مشتعلة: تسقط 6 جمرات أثناء انكشافه (1800 ms).
+- `breath`: رشقة من 5 طلقات كحد أقصى بانتشار 46°.
+- `wings`: حلقة من 8 طلقات كحد أقصى.
+- `fire`: تيار نار على ممر محدد. يسبقه تحذير مدته 1300 ms، ويستمر التيار 900 ms (ضرر 110)، ثم يصبح الزعيم مكشوفًا لمدة 800 ms.
+- `dive`: يندفع الزعيم نحو السفينة (ضرر 80)، ثم يصبح مكشوفًا لمدة 1000 ms.
+- `embers`: يُسقط الزعيم حراشف مشتعلة: تسقط 8 جمرات أثناء انكشافه (1200 ms).
 
 ## كيف تهزمه
-- بعد كل زفرة توجد لحظة انكشاف. أطلق حينها.
+- بعد كل زفرة توجد لحظة انكشاف، لكنها قصيرة. أطلق فورًا.
 - يُوجَّه تيار النار إلى ممر محدد: اخرج منه قبل أن يُطلق.
+- في الطور 3 يعود تيار النار بسرعة. لا تبقَ في مساره.
 - الهزيمة الأولى تفتح سفينة Baby Dragon.
 
 ## روابط
@@ -123,26 +126,27 @@
 | Первое появление (уровень) | 25 |
 | Цвет | `#ffaa33` |
 | Размер | 165 × 165 px |
-| Множитель HP | ×0.8 |
-| Базовая пауза между атаками | 1800 ms |
+| Множитель HP | ×1.1 |
+| Базовая пауза между атаками | 1300 ms |
 | Очки за победу над боссом | 3000 |
 | Награда: корабль при первой победе | Baby Dragon |
 
 ## Фазы
 - Фаза 1 (выше 66% HP): `breath`, `wings`, `breath`
 - Фаза 2 (33%–66%): `breath`, `fire`, `wings`, `dive`
-- Фаза 3 (ниже 33%): `fire`, `dive`, `embers`, `wings`, `breath`
+- Фаза 3 (ниже 33%): `fire`, `dive`, `embers`, `fire`, `wings`, `breath`
 
 ## Механика
-- `breath`: веер до 3 выстрелов на 38°.
-- `wings`: кольцо до 6 выстрелов.
-- `fire`: поток огня по помеченному коридору. Перед ним предупреждение 1800 мс, поток длится 700 мс, затем босс уязвим 1400 мс.
-- `dive`: босс пикирует на корабль (урон 65), затем уязвим 1500 мс.
-- `embers`: босс сбрасывает горящие чешуйки: пока он уязвим, падают 6 искр (1800 мс).
+- `breath`: веер до 5 выстрелов на 46°.
+- `wings`: кольцо до 8 выстрелов.
+- `fire`: поток огня по помеченному коридору. Перед ним предупреждение 1300 мс, поток длится 900 мс (урон 110), затем босс уязвим 800 мс.
+- `dive`: босс пикирует на корабль (урон 80), затем уязвим 1000 мс.
+- `embers`: босс сбрасывает горящие чешуйки: пока он уязвим, падают 8 искр (1200 мс).
 
 ## Как победить
-- После каждого выдоха есть момент уязвимости. Стреляй тогда.
+- После каждого выдоха есть момент уязвимости, но он короткий. Стреляй сразу.
 - Поток огня идёт по помеченному коридору: выйди из него до выстрела.
+- В фазе 3 поток огня возвращается быстро. Не оставайся на его пути.
 - Первая победа открывает корабль Baby Dragon.
 
 ## Ссылки
@@ -161,26 +165,27 @@
 | Premier combat (niveau) | 25 |
 | Couleur | `#ffaa33` |
 | Taille | 165 × 165 px |
-| Multiplicateur de PV | ×0.8 |
-| Pause de base entre attaques | 1800 ms |
+| Multiplicateur de PV | ×1.1 |
+| Pause de base entre attaques | 1300 ms |
 | Points de victoire | 3000 |
 | Récompense : vaisseau débloqué au premier succès | Baby Dragon |
 
 ## Phases
 - Phase 1 (au-dessus de 66 % de PV): `breath`, `wings`, `breath`
 - Phase 2 (33 %–66 %): `breath`, `fire`, `wings`, `dive`
-- Phase 3 (en dessous de 33 %): `fire`, `dive`, `embers`, `wings`, `breath`
+- Phase 3 (en dessous de 33 %): `fire`, `dive`, `embers`, `fire`, `wings`, `breath`
 
 ## Mécanique
-- `breath` : un éventail de 3 tirs maximum sur 38°.
-- `wings` : un anneau de 6 tirs maximum.
-- `fire` : un jet de feu dans un couloir marqué. Un avertissement de 1800 ms précède, le jet dure 700 ms, puis le boss est exposé pendant 1400 ms.
-- `dive` : le boss plonge sur le vaisseau (65 dégâts), puis est exposé pendant 1500 ms.
-- `embers` : le boss perd des écailles en feu : 6 braises tombent pendant qu’il est exposé (1800 ms).
+- `breath` : un éventail de 5 tirs maximum sur 46°.
+- `wings` : un anneau de 8 tirs maximum.
+- `fire` : un jet de feu dans un couloir marqué. Un avertissement de 1300 ms précède, le jet dure 900 ms (110 dégâts), puis le boss est exposé pendant 800 ms.
+- `dive` : le boss plonge sur le vaisseau (80 dégâts), puis est exposé pendant 1000 ms.
+- `embers` : le boss perd des écailles en feu : 8 braises tombent pendant qu’il est exposé (1200 ms).
 
 ## Comment le vaincre
-- Après chaque souffle, il y a un instant d’exposition. Tire à ce moment.
+- Après chaque souffle, il y a un instant d’exposition, mais il est court. Tire tout de suite.
 - Le jet de feu vise un couloir marqué : sors-en avant qu’il ne tire.
+- En phase 3, le jet de feu revient vite. Ne reste pas sur sa trajectoire.
 - La première victoire débloque le vaisseau Baby Dragon.
 
 ## Liens
@@ -199,26 +204,27 @@
 | Primer combate (nivel) | 25 |
 | Color | `#ffaa33` |
 | Tamaño | 165 × 165 px |
-| Factor de HP | ×0.8 |
-| Pausa base entre ataques | 1800 ms |
+| Factor de HP | ×1.1 |
+| Pausa base entre ataques | 1300 ms |
 | Puntos por la victoria | 3000 |
 | Recompensa: nave desbloqueada en la primera victoria | Baby Dragon |
 
 ## Fases
 - Fase 1 (por encima del 66 % de HP): `breath`, `wings`, `breath`
 - Fase 2 (33 %–66 %): `breath`, `fire`, `wings`, `dive`
-- Fase 3 (por debajo del 33 %): `fire`, `dive`, `embers`, `wings`, `breath`
+- Fase 3 (por debajo del 33 %): `fire`, `dive`, `embers`, `fire`, `wings`, `breath`
 
 ## Mecánica
-- `breath`: un abanico de hasta 3 disparos en 38°.
-- `wings`: un anillo de hasta 6 disparos.
-- `fire`: un chorro de fuego por un carril marcado. Antes hay un aviso de 1800 ms, el chorro dura 700 ms y luego el jefe queda expuesto 1400 ms.
-- `dive`: el jefe se lanza contra la nave (65 de daño) y después queda expuesto 1500 ms.
-- `embers`: el jefe suelta escamas ardientes: caen 6 brasas mientras está expuesto (1800 ms).
+- `breath`: un abanico de hasta 5 disparos en 46°.
+- `wings`: un anillo de hasta 8 disparos.
+- `fire`: un chorro de fuego por un carril marcado. Antes hay un aviso de 1300 ms, el chorro dura 900 ms (110 de daño) y luego el jefe queda expuesto 800 ms.
+- `dive`: el jefe se lanza contra la nave (80 de daño) y después queda expuesto 1000 ms.
+- `embers`: el jefe suelta escamas ardientes: caen 8 brasas mientras está expuesto (1200 ms).
 
 ## Cómo vencerlo
-- Tras cada aliento hay un instante expuesto. Dispara entonces.
+- Tras cada aliento hay un instante expuesto, pero es corto. Dispara enseguida.
 - El chorro de fuego apunta a un carril marcado: sal de él antes de que dispare.
+- En la fase 3 el chorro vuelve rápido. No te quedes en su trayectoria.
 - La primera victoria desbloquea la nave Baby Dragon.
 
 ## Enlaces
