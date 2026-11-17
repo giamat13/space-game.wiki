@@ -13,7 +13,7 @@
 ## איך זה עובד
 כשהבוס מת, השחקן מקבל ניקוד בונוס ומטבעות. `n` הוא מספר המפגש עם בוס, שמתחיל מ-0 (שלושת בוסי הספינות בשלבים 3, 5 ו-10 הם 0, ניבי התאומים הוא 1), ובחישוב המטבעות הוא נעצר ב-60. הניצחון הראשון על כל בוס מוסיף בונוס מטבעות. הרשימה של בוסים שכבר נוצחו נשמרת בדפדפן. אחרי הקרב ה-HP מתמלא במלואו, התחמושת מתמלאת, וה-HP המרבי עולה בשריון ([Mech-Boss-Plating](Mech-Boss-Plating)).
 הניקוד מהבוס לא נחשב לעליית שלב ([Level-Up](Level-Up)). במשחק דיבאג (`startLvl`) לא מקבלים מטבעות, לא נרשם ניצחון ראשון ולא נפתחות חלליות.
-ניצחון ראשון על `phoenix` פותח את החללית Phoenix, וניצחון ראשון על `vortex` פותח את Vortex, וניצחון ראשון על `joker` פותח את Joker.
+ניצחון ראשון על `phoenix` פותח את החללית Phoenix, וניצחון ראשון על `vortex` פותח את Vortex, וניצחון ראשון על `joker` פותח את Joker, וניצחון ראשון על `baby_dragon` פותח את Dragon.
 
 ## מספרים
 - ניקוד: `(500 + 100 × שלב) × דרגה` לבוס רגיל, פי 3 לבוס מיילסטון. לדוגמה: עוף החול (שלב 3) 800, מערבולת הזעם (שלב 5) 1000, הליצן (שלב 10) 1500, ניבי התאומים (שלב 15) 2000.
@@ -23,7 +23,7 @@
 
 ## איך מתמודדים
 - הפרסים ניתנים רק בהריגה, ולכן כדאי לסיים את הקרב ולא רק לשרוד אותו.
-- הניצחון הראשון הוא הכי משתלם בכל בוס, וגם הוא היחיד שפותח את Phoenix / Vortex / Joker (דרך `phoenix` / `vortex` / `joker`).
+- הניצחון הראשון הוא הכי משתלם בכל בוס, וגם הוא היחיד שפותח את Phoenix / Vortex / Joker / Dragon (דרך `phoenix` / `vortex` / `joker` / `baby_dragon`).
 
 ## קישורים
 [Bosses](Bosses) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Boss-Twins](Boss-Twins)
@@ -45,7 +45,7 @@
 ## How it works
 When the boss dies, the player gets bonus score and coins. `n` is the boss encounter number, starting at 0 (the three ship bosses at levels 3, 5 and 10 are 0, Twin Fangs is 1), and it stops counting at 60 in the coin formula. The first kill of each boss adds a coin bonus. The list of bosses already beaten is stored in the browser. After the fight HP is refilled completely, ammo is refilled, and max HP goes up by the plating ([Mech-Boss-Plating](Mech-Boss-Plating)).
 The boss score does not count toward the next level-up ([Level-Up](Level-Up)). In a debug game (`startLvl`) no coins are given, no first kill is recorded and no ships are unlocked.
-The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex` unlocks the Vortex ship, and the first kill of `joker` unlocks the Joker ship.
+The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex` unlocks the Vortex ship, the first kill of `joker` unlocks the Joker ship, and the first kill of `baby_dragon` unlocks the Dragon ship.
 
 ## Numbers
 - Score: `(500 + 100 × level) × tier` for a normal boss, three times that for a milestone boss. Examples: Ashen Phoenix (level 3) 800, Maelstrom (level 5) 1000, The Jester (level 10) 1500, Twin Fangs (level 15) 2000.
@@ -55,7 +55,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 
 ## How to deal with it
 - Rewards are paid only on the kill, so finish the fight instead of just surviving it.
-- The first kill of each boss pays the most, and it is the only one that unlocks Phoenix / Vortex / Joker (through `phoenix` / `vortex` / `joker`).
+- The first kill of each boss pays the most, and it is the only one that unlocks Phoenix / Vortex / Joker / Dragon (through `phoenix` / `vortex` / `joker` / `baby_dragon`).
 
 ## Links
 [Bosses](Bosses) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Boss-Twins](Boss-Twins)
@@ -77,7 +77,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 ## كيف تعمل
 عند موت الزعيم يحصل اللاعب على نقاط مكافأة وعملات. `n` هو رقم مواجهة الزعيم ويبدأ من 0 (زعماء السفن الثلاثة عند المراحل 3 و5 و10 هم 0، والنابان التوأمان 1)، ويتوقف عند 60 في معادلة العملات. أول قتل لكل زعيم يضيف مكافأة عملات. قائمة الزعماء الذين هُزموا تُحفظ في المتصفح. بعد المعركة تمتلئ الصحة بالكامل وتمتلئ الذخيرة، وترتفع الصحة القصوى بمقدار الدرع ([Mech-Boss-Plating](Mech-Boss-Plating)).
 نقاط الزعيم لا تُحتسب للانتقال إلى المرحلة التالية ([Level-Up](Level-Up)). في لعبة التصحيح (`startLvl`) لا تُمنح عملات ولا يُسجَّل أول قتل ولا تُفتح سفن.
-أول قتل لـ`phoenix` يفتح سفينة Phoenix، وأول قتل لـ`vortex` يفتح سفينة Vortex، وأول قتل لـ`joker` يفتح سفينة Joker.
+أول قتل لـ`phoenix` يفتح سفينة Phoenix، وأول قتل لـ`vortex` يفتح سفينة Vortex، وأول قتل لـ`joker` يفتح سفينة Joker، وأول قتل لـ`baby_dragon` يفتح سفينة Dragon.
 
 ## الأرقام
 - النقاط: `(500 + 100 × المرحلة) × المستوى` للزعيم العادي، وثلاثة أضعاف ذلك لزعيم المعلم. أمثلة: العنقاء الرمادية (المرحلة 3) 800، الدوامة الهائجة (المرحلة 5) 1000، المهرج (المرحلة 10) 1500، النابان التوأمان (المرحلة 15) 2000.
@@ -87,7 +87,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 
 ## كيف تتعامل معها
 - الجوائز تُمنح عند القتل فقط، لذا أنهِ المعركة ولا تكتفِ بالنجاة.
-- أول قتل لكل زعيم هو الأكثر ربحاً، وهو الوحيد الذي يفتح Phoenix / Vortex / Joker (عبر `phoenix` / `vortex` / `joker`).
+- أول قتل لكل زعيم هو الأكثر ربحاً، وهو الوحيد الذي يفتح Phoenix / Vortex / Joker / Dragon (عبر `phoenix` / `vortex` / `joker` / `baby_dragon`).
 
 ## روابط
 [الزعماء](Bosses) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Boss-Twins](Boss-Twins)
@@ -109,7 +109,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 ## Как работает
 Когда босс погибает, игрок получает бонусные очки и монеты. `n` — номер встречи с боссом, начиная с 0 (три босса-корабля на уровнях 3, 5 и 10 — это 0, Клыки-Близнецы — 1); в формуле монет он ограничен значением 60. Первая победа над каждым боссом добавляет бонус монет. Список побеждённых боссов хранится в браузере. После боя HP полностью восстанавливается, боезапас пополняется, а максимальный HP растёт на величину обшивки ([Mech-Boss-Plating](Mech-Boss-Plating)).
 Очки за босса не идут в счёт повышения уровня ([Level-Up](Level-Up)). В отладочной игре (`startLvl`) монеты не выдаются, первая победа не записывается и корабли не открываются.
-Первая победа над `phoenix` открывает корабль Phoenix, над `vortex` — корабль Vortex, а над `joker` — корабль Joker.
+Первая победа над `phoenix` открывает корабль Phoenix, над `vortex` — корабль Vortex, а над `joker` — корабль Joker, над `baby_dragon` — корабль Dragon.
 
 ## Числа
 - Очки: `(500 + 100 × уровень) × ранг` за обычного босса, втрое больше за босса-рубежа. Примеры: Пепельный Феникс (уровень 3) 800, Мальстрём (уровень 5) 1000, Шут (уровень 10) 1500, Клыки-Близнецы (уровень 15) 2000.
@@ -119,7 +119,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 
 ## Как с этим справиться
 - Награды выдаются только за убийство, поэтому нужно добить босса, а не просто выжить.
-- Первая победа над каждым боссом самая выгодная, и только она открывает Phoenix / Vortex / Joker (через `phoenix` / `vortex` / `joker`).
+- Первая победа над каждым боссом самая выгодная, и только она открывает Phoenix / Vortex / Joker / Dragon (через `phoenix` / `vortex` / `joker` / `baby_dragon`).
 
 ## Ссылки
 [Боссы](Bosses) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Boss-Twins](Boss-Twins)
@@ -141,7 +141,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 ## Fonctionnement
 À la mort du boss, le joueur reçoit un score bonus et des pièces. `n` est le numéro de la rencontre avec un boss, à partir de 0 (les trois boss de vaisseau aux niveaux 3, 5 et 10 valent 0, les Crocs Jumeaux 1), et il est plafonné à 60 dans la formule des pièces. La première victoire sur chaque boss ajoute un bonus de pièces. La liste des boss déjà vaincus est conservée dans le navigateur. Après le combat, les PV sont entièrement restaurés, les munitions sont rechargées, et les PV max augmentent du blindage ([Mech-Boss-Plating](Mech-Boss-Plating)).
 Le score du boss ne compte pas pour le passage au niveau suivant ([Level-Up](Level-Up)). Dans une partie de débogage (`startLvl`), aucune pièce n’est donnée, aucune première victoire n’est enregistrée et aucun vaisseau n’est débloqué.
-La première victoire sur `phoenix` débloque le vaisseau Phoenix, sur `vortex` le vaisseau Vortex, et sur `joker` le vaisseau Joker.
+La première victoire sur `phoenix` débloque le vaisseau Phoenix, sur `vortex` le vaisseau Vortex, sur `joker` le vaisseau Joker, et sur `baby_dragon` le vaisseau Dragon.
 
 ## Chiffres
 - Score : `(500 + 100 × niveau) × rang` pour un boss normal, trois fois plus pour un boss de jalon. Exemples : Phénix de Cendre (niveau 3) 800, Maelström (niveau 5) 1000, Le Bouffon (niveau 10) 1500, Crocs Jumeaux (niveau 15) 2000.
@@ -151,7 +151,7 @@ La première victoire sur `phoenix` débloque le vaisseau Phoenix, sur `vortex` 
 
 ## Comment s'en sortir
 - Les récompenses ne sont versées qu’à la mort du boss : il faut finir le combat, pas seulement survivre.
-- La première victoire sur chaque boss rapporte le plus, et c’est la seule qui débloque Phoenix / Vortex / Joker (via `phoenix` / `vortex` / `joker`).
+- La première victoire sur chaque boss rapporte le plus, et c’est la seule qui débloque Phoenix / Vortex / Joker / Dragon (via `phoenix` / `vortex` / `joker` / `baby_dragon`).
 
 ## Liens
 [Boss](Bosses) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Boss-Twins](Boss-Twins)
@@ -173,7 +173,7 @@ La première victoire sur `phoenix` débloque le vaisseau Phoenix, sur `vortex` 
 ## Cómo funciona
 Cuando el jefe muere, el jugador recibe puntos extra y monedas. `n` es el número de encuentro con un jefe, empezando en 0 (los tres jefes de nave en los niveles 3, 5 y 10 valen 0, los Colmillos Gemelos 1), y en la fórmula de monedas se detiene en 60. La primera victoria sobre cada jefe añade un bonus de monedas. La lista de jefes ya derrotados se guarda en el navegador. Tras el combate el HP se rellena por completo, la munición se rellena y el HP máximo sube con el blindaje ([Mech-Boss-Plating](Mech-Boss-Plating)).
 Los puntos del jefe no cuentan para subir de nivel ([Level-Up](Level-Up)). En una partida de depuración (`startLvl`) no se dan monedas, no se registra la primera victoria y no se desbloquean naves.
-La primera victoria sobre `phoenix` desbloquea la nave Phoenix, sobre `vortex` la nave Vortex, y sobre `joker` la nave Joker.
+La primera victoria sobre `phoenix` desbloquea la nave Phoenix, sobre `vortex` la nave Vortex, sobre `joker` la nave Joker, y sobre `baby_dragon` la nave Dragon.
 
 ## Números
 - Puntos: `(500 + 100 × nivel) × rango` por un jefe normal, el triple por un jefe de hito. Ejemplos: Fénix de Ceniza (nivel 3) 800, Maelstrom (nivel 5) 1000, El Bufón (nivel 10) 1500, Colmillos Gemelos (nivel 15) 2000.
@@ -183,7 +183,7 @@ La primera victoria sobre `phoenix` desbloquea la nave Phoenix, sobre `vortex` l
 
 ## Cómo afrontarlo
 - Las recompensas solo se pagan al matar al jefe, así que hay que terminar el combate y no solo sobrevivir.
-- La primera victoria sobre cada jefe es la que más da, y es la única que desbloquea Phoenix / Vortex / Joker (con `phoenix` / `vortex` / `joker`).
+- La primera victoria sobre cada jefe es la que más da, y es la única que desbloquea Phoenix / Vortex / Joker / Dragon (con `phoenix` / `vortex` / `joker` / `baby_dragon`).
 
 ## Enlaces
 [Jefes](Bosses) · [Mech-Boss-Plating](Mech-Boss-Plating) · [Scoring](Scoring) · [Level-Up](Level-Up) · [Boss-Twins](Boss-Twins)
