@@ -14,7 +14,7 @@
 ## איך זה עובד
 - התחברות טוענת את ההתקדמות מהענן למכשיר, בקריאה אחת.
 - התקדמות שנצברה לפני ההתחברות מתווספת לחשבון.
-- שיא מקומי שנשמר בלי חיבור (או לפני החיבור) נשלח ללוח התוצאות של החשבון בהתחברות, אם הוא טוב מהשיא בענן. הוא לא נכנס ל-`runs` ולא נספר כמשחק.
+- בכל כניסה למשחק עם חשבון נסרקים השיאים האישיים במכשיר (טבלאות השיאים המקומיות והיסטוריית המשחקים). אם שיא אישי טוב מהרשומה של החשבון בלוח התוצאות (כללי או של החללית), הוא מתווסף ללוח. הוא לא נכנס ל-`runs` ולא נספר כמשחק.
 - התנתקות מנקה מהמכשיר את ההתקדמות של החשבון ומרעננת את המשחק. ההתקדמות נשארת בענן.
 - אם חשבון אחר מתחבר באותו מכשיר, ההתקדמות של החשבון הקודם נמחקת מהמכשיר לפני הסנכרון.
 
@@ -46,7 +46,6 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — מזהה החשבון שההתקדמות במכשיר שייכת לו
 - כל הרשימה נמחקת בהתנתקות ואחרי מחיקת החשבון. `cloudOutbox_v2` לא נמחק.
-- `localBestsSent_v1` — אילו שיאים מקומיים כבר נשלחו לכל חשבון. לא נמחק בהתנתקות.
 - היסטוריית המשחקים נשמרת גם בענן (`users/{uid}/history/{זמן}`), בלי ה-Replay שנשאר במכשיר. בהתחברות ההיסטוריה מהענן והמקומית מתמזגות, ו-50 המשחקים האחרונים נשמרים בשני המקומות. משחקי בדיקה (`startLvl`) לא נשלחים.
 - כניסת החשבון (מפתחות `firebase:`) נשמרת תמיד ב-localStorage האמיתי ולא עוברת דרך `firebase-ls-proxy.js`, כדי שהשחקן לא ינותק בלי שלחץ על התנתקות.
 
@@ -80,7 +79,7 @@
 ## How it works
 - Signing in loads your cloud progress onto this device in one read.
 - Progress earned before signing in is added to the account.
-- A best run kept on this device without signing in (or before signing in) is sent to the account's leaderboards at sign-in, if it beats the cloud record. It does not go into `runs` and is not counted as a game.
+- Every time the game is opened signed in, the personal bests on the device (the local best tables and the game history) are checked. If a personal best beats the account's entry on a leaderboard (overall or the ship's), it is added to that leaderboard. It does not go into `runs` and is not counted as a game.
 - Signing out clears the account's progress from this device and reloads the game. Your progress stays in the cloud.
 - If another account signs in on the same device, the previous account's progress is cleared from the device before the sync.
 
@@ -112,7 +111,6 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — the account ID that owns the progress on this device
 - Everything in this list is cleared on sign-out and after account deletion. `cloudOutbox_v2` is not cleared.
-- `localBestsSent_v1` — which local best runs were already sent to each account. Not cleared on sign-out.
 - Game history is also kept in the cloud (`users/{uid}/history/{time}`), without the Replay, which stays on the device. On sign-in the cloud history and the local one are merged, and the latest 50 games are kept in both places. Test games (`startLvl`) are not sent.
 - The sign-in (keys starting with `firebase:`) is always kept in the real localStorage and does not go through `firebase-ls-proxy.js`, so a player is not signed out without pressing Logout.
 
@@ -146,7 +144,7 @@
 ## كيف تعمل
 - يحمّل تسجيل الدخول تقدّمك السحابي إلى هذا الجهاز بقراءة واحدة.
 - يُضاف التقدّم الذي حققته قبل تسجيل الدخول إلى الحساب.
-- يُرسل أفضل سجل محلي حُفظ بدون تسجيل الدخول (أو قبله) إلى لوحات الصدارة للحساب عند تسجيل الدخول، إذا تفوّق على الرقم في السحابة. لا يدخل `runs` ولا يُحسب كلعبة.
+- في كل دخول إلى اللعبة بحساب، تُفحص الأرقام الشخصية على الجهاز (جداول الأرقام المحلية وسجل الألعاب). إذا تفوّق رقم شخصي على سجل الحساب في لوحة الصدارة (العامة أو الخاصة بالمركبة)، يُضاف إليها. لا يدخل `runs` ولا يُحسب كلعبة.
 - يؤدي تسجيل الخروج إلى مسح تقدّم الحساب من هذا الجهاز وإعادة تحميل اللعبة. يبقى تقدّمك في السحابة.
 - إذا سجّل حساب آخر الدخول على الجهاز نفسه، يُمسح تقدّم الحساب السابق من الجهاز قبل المزامنة.
 
@@ -178,7 +176,6 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — معرّف الحساب الذي يملك التقدّم على هذا الجهاز
 - كل ما في هذه القائمة يُمسح عند تسجيل الخروج وبعد حذف الحساب. لا يُمسح `cloudOutbox_v2`.
-- `localBestsSent_v1` — الأرقام المحلية التي أُرسلت لكل حساب. لا يُمسح عند تسجيل الخروج.
 - سجل الألعاب يُحفظ أيضاً في السحابة (`users/{uid}/history/{الوقت}`)، بدون الـ Replay الذي يبقى على الجهاز. عند تسجيل الدخول يُدمج سجل السحابة مع السجل المحلي، وتُحفظ آخر 50 لعبة في المكانين. ألعاب الاختبار (`startLvl`) لا تُرسل.
 - تسجيل الدخول (المفاتيح التي تبدأ بـ `firebase:`) يُحفظ دائماً في localStorage الحقيقي ولا يمر عبر `firebase-ls-proxy.js`، حتى لا يخرج اللاعب من حسابه دون أن يضغط على تسجيل الخروج.
 
@@ -212,7 +209,7 @@
 ## Как это работает
 - Вход загружает облачный прогресс на это устройство одним чтением.
 - Прогресс, накопленный до входа, добавляется к аккаунту.
-- Лучший результат, сохранённый на устройстве без входа (или до входа), отправляется в таблицы рекордов аккаунта при входе, если он лучше рекорда в облаке. Он не попадает в `runs` и не считается игрой.
+- При каждом входе в игру с аккаунтом проверяются личные рекорды на устройстве (локальные таблицы рекордов и история игр). Если личный рекорд лучше записи аккаунта в таблице рекордов (общей или корабля), он добавляется в неё. Он не попадает в `runs` и не считается игрой.
 - Выход очищает прогресс аккаунта на этом устройстве и перезагружает игру. Прогресс остаётся в облаке.
 - Если на этом же устройстве входит другой аккаунт, прогресс предыдущего аккаунта очищается с устройства до синхронизации.
 
@@ -244,7 +241,6 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — ID аккаунта, которому принадлежит прогресс на этом устройстве
 - Всё перечисленное очищается при выходе и после удаления аккаунта. `cloudOutbox_v2` не очищается.
-- `localBestsSent_v1` — какие локальные лучшие результаты уже отправлены каждому аккаунту. При выходе не очищается.
 - История игр хранится и в облаке (`users/{uid}/history/{время}`), без Replay, который остаётся на устройстве. При входе облачная и локальная история объединяются, и последние 50 игр хранятся в обоих местах. Тестовые игры (`startLvl`) не отправляются.
 - Вход в аккаунт (ключи, начинающиеся с `firebase:`) всегда хранится в настоящем localStorage и не проходит через `firebase-ls-proxy.js`, чтобы игрок не выходил из аккаунта без нажатия «Выйти».
 
@@ -278,7 +274,7 @@
 ## Fonctionnement
 - La connexion charge votre progression du cloud sur cet appareil en une seule lecture.
 - La progression faite avant la connexion est ajoutée au compte.
-- Un meilleur score gardé sur l'appareil sans connexion (ou avant la connexion) est envoyé aux classements du compte à la connexion, s'il bat le record du cloud. Il n'entre pas dans `runs` et n'est pas compté comme une partie.
+- À chaque ouverture du jeu connecté, les meilleurs scores personnels de l'appareil (tableaux locaux et historique des parties) sont vérifiés. Si un meilleur score personnel bat l'entrée du compte dans un classement (général ou du vaisseau), il y est ajouté. Il n'entre pas dans `runs` et n'est pas compté comme une partie.
 - La déconnexion efface de cet appareil la progression du compte et recharge le jeu. La progression reste dans le cloud.
 - Si un autre compte se connecte sur le même appareil, la progression du compte précédent est effacée de l'appareil avant la synchronisation.
 
@@ -310,7 +306,6 @@
 - localStorage : `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — l'identifiant du compte propriétaire de la progression sur cet appareil
 - Tout ce qui précède est effacé à la déconnexion et après la suppression du compte. `cloudOutbox_v2` n'est pas effacé.
-- `localBestsSent_v1` — les meilleurs scores locaux déjà envoyés à chaque compte. Non effacé à la déconnexion.
 - L'historique des parties est aussi gardé dans le cloud (`users/{uid}/history/{heure}`), sans le Replay, qui reste sur l'appareil. À la connexion, l'historique du cloud et l'historique local sont fusionnés, et les 50 dernières parties sont gardées aux deux endroits. Les parties de test (`startLvl`) ne sont pas envoyées.
 - La connexion (clés commençant par `firebase:`) est toujours gardée dans le vrai localStorage et ne passe pas par `firebase-ls-proxy.js`, pour qu'un joueur ne soit pas déconnecté sans avoir appuyé sur Déconnexion.
 
@@ -344,7 +339,7 @@
 ## Cómo funciona
 - Iniciar sesión carga tu progreso de la nube en este dispositivo con una sola lectura.
 - El progreso obtenido antes de iniciar sesión se añade a la cuenta.
-- Una mejor puntuación guardada en el dispositivo sin iniciar sesión (o antes de hacerlo) se envía a las clasificaciones de la cuenta al iniciar sesión, si supera el récord de la nube. No entra en `runs` y no cuenta como partida.
+- Cada vez que se abre el juego con la sesión iniciada, se revisan las mejores puntuaciones personales del dispositivo (tablas locales e historial de partidas). Si una supera la entrada de la cuenta en una clasificación (general o de la nave), se añade a ella. No entra en `runs` y no cuenta como partida.
 - Cerrar sesión borra de este dispositivo el progreso de la cuenta y recarga el juego. El progreso se mantiene en la nube.
 - Si otra cuenta inicia sesión en el mismo dispositivo, el progreso de la cuenta anterior se borra del dispositivo antes de sincronizar.
 
@@ -376,7 +371,6 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1`: el ID de la cuenta dueña del progreso en este dispositivo
 - Todo lo anterior se borra al cerrar sesión y tras eliminar la cuenta. `cloudOutbox_v2` no se borra.
-- `localBestsSent_v1`: qué mejores puntuaciones locales ya se enviaron a cada cuenta. No se borra al cerrar sesión.
 - El historial de partidas también se guarda en la nube (`users/{uid}/history/{hora}`), sin el Replay, que queda en el dispositivo. Al iniciar sesión se combinan el historial de la nube y el local, y las últimas 50 partidas se guardan en los dos lugares. Las partidas de prueba (`startLvl`) no se envían.
 - El inicio de sesión (claves que empiezan con `firebase:`) se guarda siempre en el localStorage real y no pasa por `firebase-ls-proxy.js`, para que un jugador no salga de su cuenta sin pulsar Cerrar sesión.
 
