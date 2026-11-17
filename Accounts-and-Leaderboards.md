@@ -39,15 +39,20 @@
 
 ## Replay
 - כל משחק מוקלט (תמונה כל 200 מילישניות). אחרי 1800 תמונות נמחקת כל תמונה שנייה והמרווח מוכפל, כך שגם משחק ארוך נשמר עד הסוף.
-- כל Replay נשמר בנפרד (`gameReplay_v1_<זמן>`), עד 900KB. נשמרים ה-Replays החדשים ביותר עד 3.5MB בסך הכול.
+- כל Replay נשמר בנפרד ב-IndexedDB (מסד `spaceGameReplays`, מפתח `gameReplay_v1_<זמן>`), עד 3MB. נשמרים ה-Replays החדשים ביותר עד 60MB בסך הכול. Replays ישנים מ-localStorage עוברים לשם לבד.
+- טבלאות השיאים המקומיות (`leaderboard_*`) נשמרות ב-localStorage ולא בקוקיז, כי קוקי מוגבל ל-4KB והטבלאות נמחקו כשגדלו.
 
 ## מה נשמר במכשיר
-- קוקיז: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`, `leaderboard_*`
-- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
+- קוקיז: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`
+- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `leaderboard_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — מזהה החשבון שההתקדמות במכשיר שייכת לו
 - כל הרשימה נמחקת בהתנתקות ואחרי מחיקת החשבון. `cloudOutbox_v2` לא נמחק.
 - היסטוריית המשחקים נשמרת גם בענן (`users/{uid}/history/{זמן}`), בלי ה-Replay שנשאר במכשיר. בהתחברות ההיסטוריה מהענן והמקומית מתמזגות, ו-50 המשחקים האחרונים נשמרים בשני המקומות. משחקי בדיקה (`startLvl`) לא נשלחים.
 - כניסת החשבון (מפתחות `firebase:`) נשמרת תמיד ב-localStorage האמיתי ולא עוברת דרך `firebase-ls-proxy.js`, כדי שהשחקן לא ינותק בלי שלחץ על התנתקות.
+- שאר המפתחות נקראים קודם מה-localStorage של המכשיר. העותק של `firebase-ls-proxy.js` משמש רק כשאין ערך במכשיר, כדי שעותק ישן מהענן של WARP לא ידרוס משחקים חדשים.
+- בסוף משחק כל שלב נשמר בנפרד: היסטוריה (קודם), לוח תוצאות, זמני Speedrun, הישגים. כישלון של שלב אחד לא עוצר את השאר.
+- בכל כניסה עם חשבון נבדקים גם זמני ה-Speedrun (הריגת בוסים, שלבים, נקודות): זמן מקומי מהיר מהזמן בענן נשלח.
+- כתיבה שהשרת דוחה לתמיד (שגיאת 4xx, או 50 ניסיונות) נמחקת מהתור, כדי שלא תחסום את השמירות שאחריה.
 
 ## מחיקת חשבון
 - פותחים את מסך הפרופיל ולוחצים על **מחק חשבון ונתונים**, מאשרים ומתחברים מחדש.
@@ -104,15 +109,20 @@
 
 ## Replay
 - Every game is recorded (one snapshot every 200 ms). After 1800 snapshots every other one is dropped and the interval doubles, so a long game is kept to the end.
-- Each replay is stored on its own (`gameReplay_v1_<time>`), up to 900KB. The newest replays are kept, up to 3.5MB in total.
+- Each replay is stored on its own in IndexedDB (database `spaceGameReplays`, key `gameReplay_v1_<time>`), up to 3MB. The newest replays are kept, up to 60MB in total. Old replays in localStorage move there by themselves.
+- The local best tables (`leaderboard_*`) are kept in localStorage, not cookies: a cookie holds at most 4KB and the tables were dropped when they grew.
 
 ## What stays on the device
-- Cookies: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`, `leaderboard_*`
-- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
+- Cookies: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`
+- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `leaderboard_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — the account ID that owns the progress on this device
 - Everything in this list is cleared on sign-out and after account deletion. `cloudOutbox_v2` is not cleared.
 - Game history is also kept in the cloud (`users/{uid}/history/{time}`), without the Replay, which stays on the device. On sign-in the cloud history and the local one are merged, and the latest 50 games are kept in both places. Test games (`startLvl`) are not sent.
 - The sign-in (keys starting with `firebase:`) is always kept in the real localStorage and does not go through `firebase-ls-proxy.js`, so a player is not signed out without pressing Logout.
+- Other keys are read from the device's localStorage first. The copy kept by `firebase-ls-proxy.js` is used only when the device has no value, so an older copy from the WARP cloud cannot overwrite new games.
+- At game over each step is saved on its own: history (first), leaderboard, Speedrun times, achievements. One failing step does not stop the others.
+- Every sign-in also checks the Speedrun times (boss kills, levels, points): a local time faster than the cloud's is sent.
+- A write the server refuses for good (a 4xx error, or 50 tries) is dropped from the queue, so it cannot block the saves after it.
 
 ## Deleting the account
 - Open the profile screen, press **Delete account and data**, confirm and sign in again.
@@ -169,15 +179,20 @@
 
 ## Replay
 - تُسجَّل كل لعبة (لقطة كل 200 ملي ثانية). بعد 1800 لقطة تُحذف لقطة من كل اثنتين ويتضاعف الفاصل، فتُحفظ اللعبة الطويلة حتى نهايتها.
-- يُحفظ كل Replay وحده (`gameReplay_v1_<الوقت>`)، حتى 900KB. تُحفظ أحدث الإعادات حتى 3.5MB إجمالًا.
+- يُحفظ كل Replay وحده في IndexedDB (قاعدة `spaceGameReplays`، المفتاح `gameReplay_v1_<الوقت>`)، حتى 3MB. تُحفظ أحدث الإعادات حتى 60MB إجمالًا. الإعادات القديمة في localStorage تنتقل إليها تلقائيًا.
+- جداول الأرقام المحلية (`leaderboard_*`) تُحفظ في localStorage وليس في الكوكيز، لأن الكوكي يتسع لـ 4KB فقط وكانت الجداول تُفقد عندما تكبر.
 
 ## ما يُحفظ على الجهاز
-- ملفات الكوكيز: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`, `leaderboard_*`
-- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
+- ملفات الكوكيز: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`
+- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `leaderboard_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — معرّف الحساب الذي يملك التقدّم على هذا الجهاز
 - كل ما في هذه القائمة يُمسح عند تسجيل الخروج وبعد حذف الحساب. لا يُمسح `cloudOutbox_v2`.
 - سجل الألعاب يُحفظ أيضاً في السحابة (`users/{uid}/history/{الوقت}`)، بدون الـ Replay الذي يبقى على الجهاز. عند تسجيل الدخول يُدمج سجل السحابة مع السجل المحلي، وتُحفظ آخر 50 لعبة في المكانين. ألعاب الاختبار (`startLvl`) لا تُرسل.
 - تسجيل الدخول (المفاتيح التي تبدأ بـ `firebase:`) يُحفظ دائماً في localStorage الحقيقي ولا يمر عبر `firebase-ls-proxy.js`، حتى لا يخرج اللاعب من حسابه دون أن يضغط على تسجيل الخروج.
+- تُقرأ بقية المفاتيح أولًا من localStorage الجهاز. تُستخدم نسخة `firebase-ls-proxy.js` فقط عندما لا توجد قيمة على الجهاز، حتى لا تكتب نسخة أقدم من سحابة WARP فوق ألعاب جديدة.
+- عند نهاية اللعبة تُحفظ كل خطوة وحدها: السجل (أولًا)، لوحة الصدارة، أوقات Speedrun، الإنجازات. فشل خطوة لا يوقف البقية.
+- في كل تسجيل دخول تُفحص أيضًا أوقات Speedrun (قتل الزعماء، المراحل، النقاط): يُرسل الوقت المحلي الأسرع من وقت السحابة.
+- الكتابة التي يرفضها الخادم نهائيًا (خطأ 4xx، أو 50 محاولة) تُحذف من الطابور حتى لا تمنع الحفظ بعدها.
 
 ## حذف الحساب
 - افتح شاشة الملف الشخصي، واضغط **حذف الحساب والبيانات**، وأكّد ثم سجّل الدخول مجددًا.
@@ -234,15 +249,20 @@
 
 ## Replay
 - Каждая игра записывается (снимок каждые 200 мс). После 1800 снимков удаляется каждый второй, а интервал удваивается, поэтому длинная игра сохраняется до конца.
-- Каждый Replay хранится отдельно (`gameReplay_v1_<время>`), до 900KB. Хранятся самые новые повторы, всего до 3.5MB.
+- Каждый Replay хранится отдельно в IndexedDB (база `spaceGameReplays`, ключ `gameReplay_v1_<время>`), до 3MB. Хранятся самые новые повторы, всего до 60MB. Старые повторы из localStorage переносятся туда сами.
+- Локальные таблицы рекордов (`leaderboard_*`) хранятся в localStorage, а не в cookie: cookie вмещает только 4KB, и таблицы терялись, когда вырастали.
 
 ## Что хранится на устройстве
-- Cookie: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`, `leaderboard_*`
-- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
+- Cookie: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`
+- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `leaderboard_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — ID аккаунта, которому принадлежит прогресс на этом устройстве
 - Всё перечисленное очищается при выходе и после удаления аккаунта. `cloudOutbox_v2` не очищается.
 - История игр хранится и в облаке (`users/{uid}/history/{время}`), без Replay, который остаётся на устройстве. При входе облачная и локальная история объединяются, и последние 50 игр хранятся в обоих местах. Тестовые игры (`startLvl`) не отправляются.
 - Вход в аккаунт (ключи, начинающиеся с `firebase:`) всегда хранится в настоящем localStorage и не проходит через `firebase-ls-proxy.js`, чтобы игрок не выходил из аккаунта без нажатия «Выйти».
+- Остальные ключи сначала читаются из localStorage устройства. Копия `firebase-ls-proxy.js` используется только если на устройстве значения нет, чтобы старая копия из облака WARP не затирала новые игры.
+- В конце игры каждый шаг сохраняется отдельно: история (первой), таблица рекордов, времена Speedrun, достижения. Ошибка одного шага не останавливает остальные.
+- При каждом входе проверяются и времена Speedrun (убийство боссов, уровни, очки): локальное время быстрее облачного отправляется.
+- Запись, которую сервер отклоняет навсегда (ошибка 4xx или 50 попыток), удаляется из очереди, чтобы не блокировать следующие сохранения.
 
 ## Удаление аккаунта
 - Откройте экран профиля, нажмите **Удалить аккаунт и данные**, подтвердите и войдите снова.
@@ -299,15 +319,20 @@
 
 ## Replay
 - Chaque partie est enregistrée (une image toutes les 200 ms). Après 1800 images, une sur deux est supprimée et l'intervalle double, donc une longue partie est gardée jusqu'au bout.
-- Chaque Replay est stocké à part (`gameReplay_v1_<heure>`), jusqu'à 900KB. Les replays les plus récents sont gardés, jusqu'à 3.5MB au total.
+- Chaque Replay est stocké à part dans IndexedDB (base `spaceGameReplays`, clé `gameReplay_v1_<heure>`), jusqu'à 3MB. Les replays les plus récents sont gardés, jusqu'à 60MB au total. Les anciens replays de localStorage y sont déplacés automatiquement.
+- Les tableaux locaux des meilleurs scores (`leaderboard_*`) sont dans localStorage, pas dans des cookies : un cookie contient au plus 4KB et les tableaux étaient perdus en grandissant.
 
 ## Ce qui reste sur l'appareil
-- Cookies : `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`, `leaderboard_*`
-- localStorage : `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
+- Cookies : `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`
+- localStorage : `achievements_v1`, `gameHistory`, `gameHistory_v2`, `leaderboard_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — l'identifiant du compte propriétaire de la progression sur cet appareil
 - Tout ce qui précède est effacé à la déconnexion et après la suppression du compte. `cloudOutbox_v2` n'est pas effacé.
 - L'historique des parties est aussi gardé dans le cloud (`users/{uid}/history/{heure}`), sans le Replay, qui reste sur l'appareil. À la connexion, l'historique du cloud et l'historique local sont fusionnés, et les 50 dernières parties sont gardées aux deux endroits. Les parties de test (`startLvl`) ne sont pas envoyées.
 - La connexion (clés commençant par `firebase:`) est toujours gardée dans le vrai localStorage et ne passe pas par `firebase-ls-proxy.js`, pour qu'un joueur ne soit pas déconnecté sans avoir appuyé sur Déconnexion.
+- Les autres clés sont lues d'abord dans le localStorage de l'appareil. La copie de `firebase-ls-proxy.js` ne sert que si l'appareil n'a pas de valeur, pour qu'une copie plus ancienne du cloud WARP n'écrase pas de nouvelles parties.
+- En fin de partie, chaque étape est sauvegardée à part : historique (d'abord), classement, temps Speedrun, succès. L'échec d'une étape n'arrête pas les autres.
+- À chaque connexion, les temps Speedrun (boss tués, niveaux, points) sont aussi vérifiés : un temps local plus rapide que celui du cloud est envoyé.
+- Une écriture refusée pour de bon par le serveur (erreur 4xx, ou 50 essais) est retirée de la file, pour ne pas bloquer les sauvegardes suivantes.
 
 ## Supprimer le compte
 - Ouvrez l'écran du profil, appuyez sur **Supprimer le compte et les données**, confirmez et reconnectez-vous.
@@ -364,15 +389,20 @@
 
 ## Replay
 - Cada partida se graba (una captura cada 200 ms). Tras 1800 capturas se borra una de cada dos y el intervalo se duplica, así que una partida larga se guarda hasta el final.
-- Cada Replay se guarda aparte (`gameReplay_v1_<hora>`), hasta 900KB. Se conservan las repeticiones más nuevas, hasta 3.5MB en total.
+- Cada Replay se guarda aparte en IndexedDB (base `spaceGameReplays`, clave `gameReplay_v1_<hora>`), hasta 3MB. Se conservan las repeticiones más nuevas, hasta 60MB en total. Las repeticiones antiguas de localStorage se mueven allí solas.
+- Las tablas locales de mejores puntuaciones (`leaderboard_*`) se guardan en localStorage, no en cookies: una cookie admite como máximo 4KB y las tablas se perdían al crecer.
 
 ## Qué se guarda en el dispositivo
-- Cookies: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`, `leaderboard_*`
-- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
+- Cookies: `playerCoins`, `ownedUpgrades`, `disabledUpgrades`, `hpLevels`, `unlockedSkins`, `maxLevel`, `keyBindings`, `gameRules`, `deviceMode`, `customSpeedrunGoals`
+- localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `leaderboard_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1`: el ID de la cuenta dueña del progreso en este dispositivo
 - Todo lo anterior se borra al cerrar sesión y tras eliminar la cuenta. `cloudOutbox_v2` no se borra.
 - El historial de partidas también se guarda en la nube (`users/{uid}/history/{hora}`), sin el Replay, que queda en el dispositivo. Al iniciar sesión se combinan el historial de la nube y el local, y las últimas 50 partidas se guardan en los dos lugares. Las partidas de prueba (`startLvl`) no se envían.
 - El inicio de sesión (claves que empiezan con `firebase:`) se guarda siempre en el localStorage real y no pasa por `firebase-ls-proxy.js`, para que un jugador no salga de su cuenta sin pulsar Cerrar sesión.
+- Las demás claves se leen primero del localStorage del dispositivo. La copia de `firebase-ls-proxy.js` solo se usa si el dispositivo no tiene valor, para que una copia más antigua de la nube de WARP no sobrescriba partidas nuevas.
+- Al terminar la partida cada paso se guarda por separado: historial (primero), clasificación, tiempos Speedrun, logros. El fallo de un paso no detiene los demás.
+- En cada inicio de sesión también se revisan los tiempos Speedrun (jefes derrotados, niveles, puntos): un tiempo local más rápido que el de la nube se envía.
+- Una escritura que el servidor rechaza para siempre (error 4xx, o 50 intentos) se quita de la cola, para que no bloquee los guardados siguientes.
 
 ## Eliminar la cuenta
 - Abre la pantalla de perfil, pulsa **Eliminar cuenta y datos**, confirma y vuelve a iniciar sesión.
