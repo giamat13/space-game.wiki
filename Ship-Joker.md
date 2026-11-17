@@ -11,10 +11,10 @@
 | נזק כדור | ×3.0 |
 | HP מקסימלי | 600 |
 | צבע | `#ff4500` |
-| פתיחה | שלב 10 |
+| פתיחה | ניצחון על הליצן בשלב 10 |
 
 ## איך פותחים
-- מגיעים לשלב 10 במשחק (`unlockLevel: 10`).
+- מביסים בפעם הראשונה את [הליצן](Boss-Joker), שמופיע בשלב 10. הספינה ניתנת כפרס (`unlockBoss: joker`).
 
 ## יכולת
 - כאוס ג'וקר: מחוץ לבוס, מצב כאוס של 10 שניות שבו כל האויבים הופכים לכאוטיים (75% נקודות בהמרה).
@@ -43,10 +43,10 @@
 | Bullet damage | ×3.0 |
 | Max HP | 600 |
 | Colour | `#ff4500` |
-| Unlock | level 10 |
+| Unlock | defeat the Jester at level 10 |
 
 ## How to unlock
-- Reach level 10 in a game (`unlockLevel: 10`).
+- Defeat the [Jester](Boss-Joker) boss, who appears at level 10, for the first time. The ship is given as a reward (`unlockBoss: joker`).
 
 ## Ability
 - Joker Chaos: outside a boss, a 10-second chaos mode where every enemy turns chaotic (75% points on conversion).
@@ -75,10 +75,10 @@
 | ضرر الرصاصة | ×3.0 |
 | أقصى صحة | 600 |
 | اللون | `#ff4500` |
-| الفتح | المرحلة 10 |
+| الفتح | هزيمة المهرج في المرحلة 10 |
 
 ## كيف تفتحها
-- بلوغ المرحلة 10 في اللعبة (`unlockLevel: 10`).
+- هزيمة زعيم [المهرج](Boss-Joker) الذي يظهر عند المرحلة 10 لأول مرة. تُمنح السفينة كجائزة (`unlockBoss: joker`).
 
 ## القدرة
 - فوضى الجوكر: خارج الزعيم، وضع فوضى لمدة 10 ثوانٍ يصبح فيه كل الأعداء فوضويين (75% من النقاط عند التحويل).
@@ -107,10 +107,10 @@
 | Урон пули | ×3.0 |
 | Макс. HP | 600 |
 | Цвет | `#ff4500` |
-| Открытие | уровень 10 |
+| Открытие | победа над Шутом на уровне 10 |
 
 ## Как открыть
-- Дойти до уровня 10 в игре (`unlockLevel: 10`).
+- Впервые победить босса [Шут](Boss-Joker), который появляется на уровне 10. Корабль выдаётся наградой (`unlockBoss: joker`).
 
 ## Способность
 - Хаос Джокера: вне босса, 10 секунд режима хаоса, когда все враги становятся хаотичными (75% очков при превращении).
@@ -139,10 +139,10 @@
 | Dégâts du projectile | ×3.0 |
 | PV max | 600 |
 | Couleur | `#ff4500` |
-| Déblocage | niveau 10 |
+| Déblocage | vaincre le Bouffon au niveau 10 |
 
 ## Comment le débloquer
-- Atteindre le niveau 10 en partie (`unlockLevel: 10`).
+- Vaincre pour la première fois le boss [Le Bouffon](Boss-Joker), qui apparaît au niveau 10. Le vaisseau est donné en récompense (`unlockBoss: joker`).
 
 ## Capacité
 - Chaos du Joker : hors boss, un mode chaos de 10 secondes où tous les ennemis deviennent chaotiques (75 % des points à la conversion).
@@ -171,10 +171,10 @@
 | Daño de la bala | ×3.0 |
 | Vida máx. | 600 |
 | Color | `#ff4500` |
-| Desbloqueo | nivel 10 |
+| Desbloqueo | vencer al Bufón en el nivel 10 |
 
 ## Cómo desbloquearla
-- Llegar al nivel 10 en una partida (`unlockLevel: 10`).
+- Derrotar por primera vez al jefe [El Bufón](Boss-Joker), que aparece en el nivel 10. La nave se entrega como recompensa (`unlockBoss: joker`).
 
 ## Habilidad
 - Caos del Comodín: fuera de un jefe, un modo caos de 10 segundos en el que todos los enemigos se vuelven caóticos (75 % de los puntos al convertirse).

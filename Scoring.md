@@ -30,7 +30,7 @@
 ## ניקוד אחר
 
 - **בורגר שנהרג בירי**: 75 נקודות ([Mech-Burgers-and-Fat](Mech-Burgers-and-Fat)).
-- **בוס שנהרג**: 5000 נקודות (×3 לבוס מיילסטון). מופיע בנפרד ממונה העליית שלב ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
+- **בוס שנהרג**: `(500 + 100 × שלב) × דרגה` נקודות (×3 לבוס מיילסטון). מופיע בנפרד ממונה העליית שלב ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: מי שהופך לכאוטי מקבל 75% מהנקודות מיד ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
 ## מכפיל ניקוד (שדרוג בחנות)
@@ -89,7 +89,7 @@ An enemy's points are multiplied by the **active score multiplier** (see below).
 ## Other points
 
 - **Burger shot down**: 75 points ([Mech-Burgers-and-Fat](Mech-Burgers-and-Fat)).
-- **Boss defeated**: 5000 points (×3 for a milestone boss). Counted separately from the level-up ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
+- **Boss defeated**: `(500 + 100 × level) × tier` points (×3 for a milestone boss). Counted separately from the level-up ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: whoever becomes chaotic gets 75% of the points at once ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
 ## Score multiplier (shop upgrade)
@@ -148,7 +148,7 @@ The score multiplier is one shop upgrade with 5 levels, like the HP upgrade. Eac
 ## نقاط أخرى
 
 - **برغر أُسقط بالرصاص**: 75 نقطة ([Mech-Burgers-and-Fat](Mech-Burgers-and-Fat)).
-- **زعيم مهزوم**: 5000 نقطة (×3 للزعيم المرحلي). تُحتسب منفصلة عن رفع المستوى ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
+- **زعيم مهزوم**: `(500 + 100 × المرحلة) × المستوى` نقطة (×3 للزعيم المرحلي). تُحتسب منفصلة عن رفع المستوى ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: من يصبح فوضويًا يحصل فورًا على 75% من النقاط ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
 ## مضاعف النقاط (ترقية في المتجر)
@@ -207,7 +207,7 @@ The score multiplier is one shop upgrade with 5 levels, like the HP upgrade. Eac
 ## Другие очки
 
 - **Бургер, сбитый выстрелом**: 75 очков ([Mech-Burgers-and-Fat](Mech-Burgers-and-Fat)).
-- **Побеждённый босс**: 5000 очков (×3 за босса-вехи). Считается отдельно от повышения уровня ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
+- **Побеждённый босс**: `(500 + 100 × уровень) × ранг` очков (×3 за босса-вехи). Считается отдельно от повышения уровня ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: кто становится хаотичным, сразу получает 75% очков ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
 ## Множитель очков (улучшение магазина)
@@ -266,7 +266,7 @@ Les points d'un ennemi sont multipliés par le **multiplicateur de score actif**
 ## Autres points
 
 - **Burger abattu** : 75 points ([Mech-Burgers-and-Fat](Mech-Burgers-and-Fat)).
-- **Boss vaincu** : 5000 points (×3 pour un boss-jalon). Compté à part du passage de niveau ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
+- **Boss vaincu** : `(500 + 100 × niveau) × rang` points (×3 pour un boss-jalon). Compté à part du passage de niveau ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos** : celui qui devient chaotique reçoit immédiatement 75 % des points ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
 ## Multiplicateur de score (amélioration de la boutique)
@@ -325,7 +325,7 @@ Los puntos de un enemigo se multiplican por el **multiplicador de puntuación ac
 ## Otros puntos
 
 - **Hamburguesa derribada**: 75 puntos ([Mech-Burgers-and-Fat](Mech-Burgers-and-Fat)).
-- **Jefe derrotado**: 5000 puntos (×3 para un jefe hito). Se cuenta aparte de la subida de nivel ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
+- **Jefe derrotado**: `(500 + 100 × nivel) × rango` puntos (×3 para un jefe hito). Se cuenta aparte de la subida de nivel ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 - **Joker Chaos**: quien se vuelve caótico recibe el 75 % de los puntos al instante ([Ability-Joker-Chaos](Ability-Joker-Chaos)).
 
 ## Multiplicador de puntuación (mejora de la tienda)

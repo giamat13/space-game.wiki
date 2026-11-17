@@ -34,8 +34,8 @@
 | [Tanker](Ship-Tanker) | מההתחלה | — |
 | [Phoenix](Ship-Phoenix) | להגיע לשלב 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | להגיע לשלב 5 | [Vortex Laser](Ability-Vortex-Laser) |
-| [Joker](Ship-Joker) | להגיע לשלב 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Dragon](Ship-Dragon) | לנצח את [Twins](Boss-Twins) בשלב 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Joker](Ship-Joker) | לנצח את [הליצן](Boss-Joker) בשלב 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | להגיע לשלב 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="he-enemies"></a>
 
@@ -68,8 +68,10 @@
 
 | שלב | בוס | סוג |
 |---|---|---|
-| 10 | [Warden](Boss-Warden) | רגיל |
-| 25 | [Twins](Boss-Twins) | רגיל |
+| 3 | [Phoenix](Boss-Phoenix) | בוס ספינה |
+| 5 | [Vortex](Boss-Vortex) | בוס ספינה |
+| 10 | [Joker](Boss-Joker) | בוס ספינה |
+| 15 | [Twins](Boss-Twins) | רגיל |
 | 50 | [Cubeking](Boss-Cubeking) | רגיל |
 | 75 | [Hive](Boss-Hive) | רגיל |
 | 100 | [Dreadnought](Boss-Dreadnought) | אבן דרך |
@@ -171,8 +173,8 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Tanker](Ship-Tanker) | From the start | — |
 | [Phoenix](Ship-Phoenix) | Reach level 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | Reach level 5 | [Vortex Laser](Ability-Vortex-Laser) |
-| [Joker](Ship-Joker) | Reach level 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Dragon](Ship-Dragon) | Beat [Twins](Boss-Twins) at level 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Joker](Ship-Joker) | Beat [The Jester](Boss-Joker) at level 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | Reach level 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="en-enemies"></a>
 
@@ -205,8 +207,10 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 
 | Level | Boss | Type |
 |---|---|---|
-| 10 | [Warden](Boss-Warden) | Regular |
-| 25 | [Twins](Boss-Twins) | Regular |
+| 3 | [Phoenix](Boss-Phoenix) | Ship boss |
+| 5 | [Vortex](Boss-Vortex) | Ship boss |
+| 10 | [Joker](Boss-Joker) | Ship boss |
+| 15 | [Twins](Boss-Twins) | Regular |
 | 50 | [Cubeking](Boss-Cubeking) | Regular |
 | 75 | [Hive](Boss-Hive) | Regular |
 | 100 | [Dreadnought](Boss-Dreadnought) | Milestone |
@@ -308,8 +312,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Tanker](Ship-Tanker) | من البداية | — |
 | [Phoenix](Ship-Phoenix) | الوصول إلى المرحلة 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | الوصول إلى المرحلة 5 | [Vortex Laser](Ability-Vortex-Laser) |
-| [Joker](Ship-Joker) | الوصول إلى المرحلة 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Dragon](Ship-Dragon) | هزيمة [Twins](Boss-Twins) في المرحلة 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Joker](Ship-Joker) | هزيمة [المهرج](Boss-Joker) في المرحلة 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | الوصول إلى المرحلة 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="ar-enemies"></a>
 
@@ -342,8 +346,10 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 
 | المرحلة | الزعيم | النوع |
 |---|---|---|
-| 10 | [Warden](Boss-Warden) | عادي |
-| 25 | [Twins](Boss-Twins) | عادي |
+| 3 | [Phoenix](Boss-Phoenix) | زعيم سفينة |
+| 5 | [Vortex](Boss-Vortex) | زعيم سفينة |
+| 10 | [Joker](Boss-Joker) | زعيم سفينة |
+| 15 | [Twins](Boss-Twins) | عادي |
 | 50 | [Cubeking](Boss-Cubeking) | عادي |
 | 75 | [Hive](Boss-Hive) | عادي |
 | 100 | [Dreadnought](Boss-Dreadnought) | مرحلي |
@@ -445,8 +451,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Tanker](Ship-Tanker) | С начала | — |
 | [Phoenix](Ship-Phoenix) | Дойти до уровня 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | Дойти до уровня 5 | [Vortex Laser](Ability-Vortex-Laser) |
-| [Joker](Ship-Joker) | Дойти до уровня 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Dragon](Ship-Dragon) | Победить [Twins](Boss-Twins) на уровне 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Joker](Ship-Joker) | Победить [Шута](Boss-Joker) на уровне 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | Дойти до уровня 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="ru-enemies"></a>
 
@@ -479,8 +485,10 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 
 | Уровень | Босс | Тип |
 |---|---|---|
-| 10 | [Warden](Boss-Warden) | Обычный |
-| 25 | [Twins](Boss-Twins) | Обычный |
+| 3 | [Phoenix](Boss-Phoenix) | Босс корабля |
+| 5 | [Vortex](Boss-Vortex) | Босс корабля |
+| 10 | [Joker](Boss-Joker) | Босс корабля |
+| 15 | [Twins](Boss-Twins) | Обычный |
 | 50 | [Cubeking](Boss-Cubeking) | Обычный |
 | 75 | [Hive](Boss-Hive) | Обычный |
 | 100 | [Dreadnought](Boss-Dreadnought) | Веха |
@@ -582,8 +590,8 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | [Tanker](Ship-Tanker) | Dès le début | — |
 | [Phoenix](Ship-Phoenix) | Atteindre le niveau 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | Atteindre le niveau 5 | [Vortex Laser](Ability-Vortex-Laser) |
-| [Joker](Ship-Joker) | Atteindre le niveau 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Dragon](Ship-Dragon) | Vaincre [Twins](Boss-Twins) au niveau 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Joker](Ship-Joker) | Vaincre [Le Bouffon](Boss-Joker) au niveau 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | Atteindre le niveau 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="fr-enemies"></a>
 
@@ -616,8 +624,10 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 
 | Niveau | Boss | Type |
 |---|---|---|
-| 10 | [Warden](Boss-Warden) | Régulier |
-| 25 | [Twins](Boss-Twins) | Régulier |
+| 3 | [Phoenix](Boss-Phoenix) | Boss de vaisseau |
+| 5 | [Vortex](Boss-Vortex) | Boss de vaisseau |
+| 10 | [Joker](Boss-Joker) | Boss de vaisseau |
+| 15 | [Twins](Boss-Twins) | Régulier |
 | 50 | [Cubeking](Boss-Cubeking) | Régulier |
 | 75 | [Hive](Boss-Hive) | Régulier |
 | 100 | [Dreadnought](Boss-Dreadnought) | Jalon |
@@ -719,8 +729,8 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | [Tanker](Ship-Tanker) | Desde el inicio | — |
 | [Phoenix](Ship-Phoenix) | Llegar al nivel 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | Llegar al nivel 5 | [Vortex Laser](Ability-Vortex-Laser) |
-| [Joker](Ship-Joker) | Llegar al nivel 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Dragon](Ship-Dragon) | Derrotar a [Twins](Boss-Twins) en el nivel 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Joker](Ship-Joker) | Derrotar a [El Bufón](Boss-Joker) en el nivel 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | Llegar al nivel 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="es-enemies"></a>
 
@@ -753,8 +763,10 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 
 | Nivel | Jefe | Tipo |
 |---|---|---|
-| 10 | [Warden](Boss-Warden) | Normal |
-| 25 | [Twins](Boss-Twins) | Normal |
+| 3 | [Phoenix](Boss-Phoenix) | Jefe de nave |
+| 5 | [Vortex](Boss-Vortex) | Jefe de nave |
+| 10 | [Joker](Boss-Joker) | Jefe de nave |
+| 15 | [Twins](Boss-Twins) | Normal |
 | 50 | [Cubeking](Boss-Cubeking) | Normal |
 | 75 | [Hive](Boss-Hive) | Normal |
 | 100 | [Dreadnought](Boss-Dreadnought) | Hito |
