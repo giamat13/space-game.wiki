@@ -19,35 +19,89 @@
 | [Pickups](Pickups) | מה אוספים ומה זה נותן |
 | [Shop and Upgrades](Shop-and-Upgrades) | חנות, שדרוגים וספינות |
 
-## 📚 קטגוריות
+## 🛸 ספינות לפי סדר פתיחה
 
-**🛸 ספינות:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
+| ספינה | איך נפתחת | יכולת מיוחדת |
+|---|---|---|
+| [Classic](Ship-Classic) | מההתחלה | — |
+| [Interceptor](Ship-Interceptor) | מההתחלה | — |
+| [Tanker](Ship-Tanker) | מההתחלה | — |
+| [Phoenix](Ship-Phoenix) | להגיע לשלב 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
+| [Vortex](Ship-Vortex) | להגיע לשלב 5 | [Vortex Laser](Ability-Vortex-Laser) |
+| [Joker](Ship-Joker) | להגיע לשלב 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | לנצח את [Twins](Boss-Twins) בשלב 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
-**⚡ יכולות מיוחדות:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
+## 👾 יריבים לפי שלב
 
-<details><summary><b>👾 אויבים</b> (21) — [Enemies](Enemies)</summary>
+| שלב | יריב |
+|---|---|
+| 1 | [Red](Enemy-Red) · [Orange](Enemy-Orange) · [Green](Enemy-Green) · [Blue](Enemy-Blue) |
+| 30 | [Wasp](Enemy-Wasp) |
+| 60 | [Splitter](Enemy-Splitter) |
+| 90 | [Warden](Enemy-Warden) |
+| 120 | [Sniper](Enemy-Sniper) |
+| 150 | [Diver](Enemy-Diver) |
+| 190 | [Medic](Enemy-Medic) |
+| 230 | [Layer](Enemy-Layer) |
+| 280 | [Phase](Enemy-Phase) |
+| 340 | [Carrier](Enemy-Carrier) |
+| 400 | [Orbiter](Enemy-Orbiter) |
+| 480 | [Leech](Enemy-Leech) |
+| 500 ומעלה | [Elite](Enemy-Elite) — כל יריב חדש יכול להופיע כ-Elite |
+| 600 | [Juggernaut](Enemy-Juggernaut) |
+| 720 | [Swarm](Enemy-Swarm) |
+| 850 | [Wraith](Enemy-Wraith) |
 
-[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+[Shard](Enemy-Shard) נוצר מ-Splitter, ו-[Fighter](Enemy-Fighter) נוצר מ-Carrier. פירוט מלא: [Enemies](Enemies).
 
-</details>
+## 👹 בוסים לפי שלב
 
-<details><summary><b>👹 בוסים</b> (30) — [Bosses](Bosses)</summary>
+| שלב | בוס | סוג |
+|---|---|---|
+| 10 | [Warden](Boss-Warden) | רגיל |
+| 25 | [Twins](Boss-Twins) | רגיל |
+| 50 | [Cubeking](Boss-Cubeking) | רגיל |
+| 75 | [Hive](Boss-Hive) | רגיל |
+| 100 | [Dreadnought](Boss-Dreadnought) | אבן דרך |
+| 125 | [Bulwark](Boss-Bulwark) | רגיל |
+| 150 | [Magnetar](Boss-Magnetar) | רגיל |
+| 175 | [Serpent](Boss-Serpent) | רגיל |
+| 200 | [Bombardier](Boss-Bombardier) | רגיל |
+| 225 | [Storm](Boss-Storm) | רגיל |
+| 250 | [Hydra](Boss-Hydra) | אבן דרך |
+| 275 | [Phantom](Boss-Phantom) | רגיל |
+| 300 | [Frost](Boss-Frost) | רגיל |
+| 325 | [Suneater](Boss-Suneater) | רגיל |
+| 350 | [Prism](Boss-Prism) | רגיל |
+| 375 | [Mitosis](Boss-Mitosis) | רגיל |
+| 400 | [Bastion](Boss-Bastion) | רגיל |
+| 425 | [Leech](Boss-Leech) | רגיל |
+| 450 | [Null](Boss-Null) | רגיל |
+| 475 | [Rampart](Boss-Rampart) | רגיל |
+| 500 | [Architect](Boss-Architect) | אבן דרך |
+| 525 | [Nightshade](Boss-Nightshade) | רגיל |
+| 550 | [Crusher](Boss-Crusher) | רגיל |
+| 575 | [Echo](Boss-Echo) | רגיל |
+| 600 | [Shardkeeper](Boss-Shardkeeper) | רגיל |
+| 625 | [Rebound](Boss-Rebound) | רגיל |
+| 650 | [Gale](Boss-Gale) | רגיל |
+| 675 | [Chrono](Boss-Chrono) | רגיל |
+| 750 | [Eclipse](Boss-Eclipse) | אבן דרך |
+| 1000 | [Emperor](Boss-Emperor) | אבן דרך |
 
-[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+אחרי שלב 1000 בוס אבן דרך מופיע כל 250 שלבים. אחרי 25 הבוסים הרגילים הסבב מתחיל מחדש בגרסה מוגברת. פירוט מלא: [Bosses](Bosses).
 
-</details>
+## 🧩 מכניקות לפי נושא
 
-<details><summary><b>🧩 מכניקות</b> (20)</summary>
+**👹 בוסים:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
 
-[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+**🪨 זירה:** [Asteroids](Mech-Asteroids) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness)
 
-</details>
+**💰 אוספים, ריפוי ומטבעות:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
-<details><summary><b>🧬 מוטציות של בוסים</b> (10)</summary>
+## 🧬 מוטציות של בוסים
 
-[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
-
-</details>
+טריקים שבוסים מדורגים לוקחים. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
 
 ## ⚙️ חשבון, מצבים ופיתוח
 
@@ -84,35 +138,89 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Pickups](Pickups) | What you collect and what it does |
 | [Shop and Upgrades](Shop-and-Upgrades) | Shop, upgrades and ships |
 
-## 📚 Categories
+## 🛸 Ships in unlock order
 
-**🛸 Ships:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
+| Ship | How to unlock | Special ability |
+|---|---|---|
+| [Classic](Ship-Classic) | From the start | — |
+| [Interceptor](Ship-Interceptor) | From the start | — |
+| [Tanker](Ship-Tanker) | From the start | — |
+| [Phoenix](Ship-Phoenix) | Reach level 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
+| [Vortex](Ship-Vortex) | Reach level 5 | [Vortex Laser](Ability-Vortex-Laser) |
+| [Joker](Ship-Joker) | Reach level 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | Beat [Twins](Boss-Twins) at level 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
-**⚡ Special abilities:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
+## 👾 Enemies by level
 
-<details><summary><b>👾 Enemies</b> (21) — [Enemies](Enemies)</summary>
+| Level | Enemy |
+|---|---|
+| 1 | [Red](Enemy-Red) · [Orange](Enemy-Orange) · [Green](Enemy-Green) · [Blue](Enemy-Blue) |
+| 30 | [Wasp](Enemy-Wasp) |
+| 60 | [Splitter](Enemy-Splitter) |
+| 90 | [Warden](Enemy-Warden) |
+| 120 | [Sniper](Enemy-Sniper) |
+| 150 | [Diver](Enemy-Diver) |
+| 190 | [Medic](Enemy-Medic) |
+| 230 | [Layer](Enemy-Layer) |
+| 280 | [Phase](Enemy-Phase) |
+| 340 | [Carrier](Enemy-Carrier) |
+| 400 | [Orbiter](Enemy-Orbiter) |
+| 480 | [Leech](Enemy-Leech) |
+| 500 and up | [Elite](Enemy-Elite) — any new enemy can appear as an Elite |
+| 600 | [Juggernaut](Enemy-Juggernaut) |
+| 720 | [Swarm](Enemy-Swarm) |
+| 850 | [Wraith](Enemy-Wraith) |
 
-[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+[Shard](Enemy-Shard) comes from Splitter, and [Fighter](Enemy-Fighter) comes from Carrier. Full list: [Enemies](Enemies).
 
-</details>
+## 👹 Bosses by level
 
-<details><summary><b>👹 Bosses</b> (30) — [Bosses](Bosses)</summary>
+| Level | Boss | Type |
+|---|---|---|
+| 10 | [Warden](Boss-Warden) | Regular |
+| 25 | [Twins](Boss-Twins) | Regular |
+| 50 | [Cubeking](Boss-Cubeking) | Regular |
+| 75 | [Hive](Boss-Hive) | Regular |
+| 100 | [Dreadnought](Boss-Dreadnought) | Milestone |
+| 125 | [Bulwark](Boss-Bulwark) | Regular |
+| 150 | [Magnetar](Boss-Magnetar) | Regular |
+| 175 | [Serpent](Boss-Serpent) | Regular |
+| 200 | [Bombardier](Boss-Bombardier) | Regular |
+| 225 | [Storm](Boss-Storm) | Regular |
+| 250 | [Hydra](Boss-Hydra) | Milestone |
+| 275 | [Phantom](Boss-Phantom) | Regular |
+| 300 | [Frost](Boss-Frost) | Regular |
+| 325 | [Suneater](Boss-Suneater) | Regular |
+| 350 | [Prism](Boss-Prism) | Regular |
+| 375 | [Mitosis](Boss-Mitosis) | Regular |
+| 400 | [Bastion](Boss-Bastion) | Regular |
+| 425 | [Leech](Boss-Leech) | Regular |
+| 450 | [Null](Boss-Null) | Regular |
+| 475 | [Rampart](Boss-Rampart) | Regular |
+| 500 | [Architect](Boss-Architect) | Milestone |
+| 525 | [Nightshade](Boss-Nightshade) | Regular |
+| 550 | [Crusher](Boss-Crusher) | Regular |
+| 575 | [Echo](Boss-Echo) | Regular |
+| 600 | [Shardkeeper](Boss-Shardkeeper) | Regular |
+| 625 | [Rebound](Boss-Rebound) | Regular |
+| 650 | [Gale](Boss-Gale) | Regular |
+| 675 | [Chrono](Boss-Chrono) | Regular |
+| 750 | [Eclipse](Boss-Eclipse) | Milestone |
+| 1000 | [Emperor](Boss-Emperor) | Milestone |
 
-[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+After level 1000, a milestone boss appears every 250 levels. After the 25 regular bosses, the cycle restarts in an ascended form. Full list: [Bosses](Bosses).
 
-</details>
+## 🧩 Mechanics by topic
 
-<details><summary><b>🧩 Mechanics</b> (20)</summary>
+**👹 Bosses:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
 
-[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+**🪨 Arena:** [Asteroids](Mech-Asteroids) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness)
 
-</details>
+**💰 Pickups, healing and coins:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
-<details><summary><b>🧬 Boss mutations</b> (10)</summary>
+## 🧬 Boss mutations
 
-[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
-
-</details>
+Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
 
 ## ⚙️ Account, modes and development
 
@@ -149,35 +257,89 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Pickups](Pickups) | ما تجمعه وفائدته |
 | [Shop and Upgrades](Shop-and-Upgrades) | المتجر والترقيات والسفن |
 
-## 📚 الفئات
+## 🛸 السفن حسب ترتيب فتحها
 
-**🛸 السفن:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
+| السفينة | كيف تُفتح | القدرة الخاصة |
+|---|---|---|
+| [Classic](Ship-Classic) | من البداية | — |
+| [Interceptor](Ship-Interceptor) | من البداية | — |
+| [Tanker](Ship-Tanker) | من البداية | — |
+| [Phoenix](Ship-Phoenix) | الوصول إلى المرحلة 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
+| [Vortex](Ship-Vortex) | الوصول إلى المرحلة 5 | [Vortex Laser](Ability-Vortex-Laser) |
+| [Joker](Ship-Joker) | الوصول إلى المرحلة 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | هزيمة [Twins](Boss-Twins) في المرحلة 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
-**⚡ القدرات الخاصة:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
+## 👾 الأعداء حسب المرحلة
 
-<details><summary><b>👾 الأعداء</b> (21) — [Enemies](Enemies)</summary>
+| المرحلة | العدو |
+|---|---|
+| 1 | [Red](Enemy-Red) · [Orange](Enemy-Orange) · [Green](Enemy-Green) · [Blue](Enemy-Blue) |
+| 30 | [Wasp](Enemy-Wasp) |
+| 60 | [Splitter](Enemy-Splitter) |
+| 90 | [Warden](Enemy-Warden) |
+| 120 | [Sniper](Enemy-Sniper) |
+| 150 | [Diver](Enemy-Diver) |
+| 190 | [Medic](Enemy-Medic) |
+| 230 | [Layer](Enemy-Layer) |
+| 280 | [Phase](Enemy-Phase) |
+| 340 | [Carrier](Enemy-Carrier) |
+| 400 | [Orbiter](Enemy-Orbiter) |
+| 480 | [Leech](Enemy-Leech) |
+| 500 فما فوق | [Elite](Enemy-Elite) — يمكن أن يظهر أي عدو جديد كنسخة Elite |
+| 600 | [Juggernaut](Enemy-Juggernaut) |
+| 720 | [Swarm](Enemy-Swarm) |
+| 850 | [Wraith](Enemy-Wraith) |
 
-[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+يظهر [Shard](Enemy-Shard) من Splitter، ويظهر [Fighter](Enemy-Fighter) من Carrier. القائمة الكاملة: [Enemies](Enemies).
 
-</details>
+## 👹 الزعماء حسب المرحلة
 
-<details><summary><b>👹 الزعماء</b> (30) — [Bosses](Bosses)</summary>
+| المرحلة | الزعيم | النوع |
+|---|---|---|
+| 10 | [Warden](Boss-Warden) | عادي |
+| 25 | [Twins](Boss-Twins) | عادي |
+| 50 | [Cubeking](Boss-Cubeking) | عادي |
+| 75 | [Hive](Boss-Hive) | عادي |
+| 100 | [Dreadnought](Boss-Dreadnought) | مرحلي |
+| 125 | [Bulwark](Boss-Bulwark) | عادي |
+| 150 | [Magnetar](Boss-Magnetar) | عادي |
+| 175 | [Serpent](Boss-Serpent) | عادي |
+| 200 | [Bombardier](Boss-Bombardier) | عادي |
+| 225 | [Storm](Boss-Storm) | عادي |
+| 250 | [Hydra](Boss-Hydra) | مرحلي |
+| 275 | [Phantom](Boss-Phantom) | عادي |
+| 300 | [Frost](Boss-Frost) | عادي |
+| 325 | [Suneater](Boss-Suneater) | عادي |
+| 350 | [Prism](Boss-Prism) | عادي |
+| 375 | [Mitosis](Boss-Mitosis) | عادي |
+| 400 | [Bastion](Boss-Bastion) | عادي |
+| 425 | [Leech](Boss-Leech) | عادي |
+| 450 | [Null](Boss-Null) | عادي |
+| 475 | [Rampart](Boss-Rampart) | عادي |
+| 500 | [Architect](Boss-Architect) | مرحلي |
+| 525 | [Nightshade](Boss-Nightshade) | عادي |
+| 550 | [Crusher](Boss-Crusher) | عادي |
+| 575 | [Echo](Boss-Echo) | عادي |
+| 600 | [Shardkeeper](Boss-Shardkeeper) | عادي |
+| 625 | [Rebound](Boss-Rebound) | عادي |
+| 650 | [Gale](Boss-Gale) | عادي |
+| 675 | [Chrono](Boss-Chrono) | عادي |
+| 750 | [Eclipse](Boss-Eclipse) | مرحلي |
+| 1000 | [Emperor](Boss-Emperor) | مرحلي |
 
-[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+بعد المرحلة 1000 يظهر زعيم مرحلي كل 250 مرحلة. بعد الزعماء العاديين الـ25 تبدأ الدورة من جديد في نسخة مُطوّرة. القائمة الكاملة: [Bosses](Bosses).
 
-</details>
+## 🧩 الميكانيكا حسب الموضوع
 
-<details><summary><b>🧩 الميكانيكا</b> (20)</summary>
+**👹 الزعماء:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
 
-[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+**🪨 الساحة:** [Asteroids](Mech-Asteroids) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness)
 
-</details>
+**💰 الالتقاط والشفاء والعملات:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
-<details><summary><b>🧬 طفرات الزعماء</b> (10)</summary>
+## 🧬 طفرات الزعماء
 
-[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
-
-</details>
+الحيل التي يستعيرها الزعماء المرتقون. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
 
 ## ⚙️ الحساب والأوضاع والتطوير
 
@@ -214,35 +376,89 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Pickups](Pickups) | Что собирать и зачем |
 | [Shop and Upgrades](Shop-and-Upgrades) | Магазин, улучшения и корабли |
 
-## 📚 Категории
+## 🛸 Корабли в порядке открытия
 
-**🛸 Корабли:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
+| Корабль | Как открыть | Особая способность |
+|---|---|---|
+| [Classic](Ship-Classic) | С начала | — |
+| [Interceptor](Ship-Interceptor) | С начала | — |
+| [Tanker](Ship-Tanker) | С начала | — |
+| [Phoenix](Ship-Phoenix) | Дойти до уровня 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
+| [Vortex](Ship-Vortex) | Дойти до уровня 5 | [Vortex Laser](Ability-Vortex-Laser) |
+| [Joker](Ship-Joker) | Дойти до уровня 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | Победить [Twins](Boss-Twins) на уровне 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
-**⚡ Особые способности:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
+## 👾 Враги по уровню
 
-<details><summary><b>👾 Враги</b> (21) — [Enemies](Enemies)</summary>
+| Уровень | Враг |
+|---|---|
+| 1 | [Red](Enemy-Red) · [Orange](Enemy-Orange) · [Green](Enemy-Green) · [Blue](Enemy-Blue) |
+| 30 | [Wasp](Enemy-Wasp) |
+| 60 | [Splitter](Enemy-Splitter) |
+| 90 | [Warden](Enemy-Warden) |
+| 120 | [Sniper](Enemy-Sniper) |
+| 150 | [Diver](Enemy-Diver) |
+| 190 | [Medic](Enemy-Medic) |
+| 230 | [Layer](Enemy-Layer) |
+| 280 | [Phase](Enemy-Phase) |
+| 340 | [Carrier](Enemy-Carrier) |
+| 400 | [Orbiter](Enemy-Orbiter) |
+| 480 | [Leech](Enemy-Leech) |
+| 500 и выше | [Elite](Enemy-Elite) — любой новый враг может появиться как Elite |
+| 600 | [Juggernaut](Enemy-Juggernaut) |
+| 720 | [Swarm](Enemy-Swarm) |
+| 850 | [Wraith](Enemy-Wraith) |
 
-[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+[Shard](Enemy-Shard) появляется из Splitter, [Fighter](Enemy-Fighter) — из Carrier. Полный список: [Enemies](Enemies).
 
-</details>
+## 👹 Боссы по уровню
 
-<details><summary><b>👹 Боссы</b> (30) — [Bosses](Bosses)</summary>
+| Уровень | Босс | Тип |
+|---|---|---|
+| 10 | [Warden](Boss-Warden) | Обычный |
+| 25 | [Twins](Boss-Twins) | Обычный |
+| 50 | [Cubeking](Boss-Cubeking) | Обычный |
+| 75 | [Hive](Boss-Hive) | Обычный |
+| 100 | [Dreadnought](Boss-Dreadnought) | Веха |
+| 125 | [Bulwark](Boss-Bulwark) | Обычный |
+| 150 | [Magnetar](Boss-Magnetar) | Обычный |
+| 175 | [Serpent](Boss-Serpent) | Обычный |
+| 200 | [Bombardier](Boss-Bombardier) | Обычный |
+| 225 | [Storm](Boss-Storm) | Обычный |
+| 250 | [Hydra](Boss-Hydra) | Веха |
+| 275 | [Phantom](Boss-Phantom) | Обычный |
+| 300 | [Frost](Boss-Frost) | Обычный |
+| 325 | [Suneater](Boss-Suneater) | Обычный |
+| 350 | [Prism](Boss-Prism) | Обычный |
+| 375 | [Mitosis](Boss-Mitosis) | Обычный |
+| 400 | [Bastion](Boss-Bastion) | Обычный |
+| 425 | [Leech](Boss-Leech) | Обычный |
+| 450 | [Null](Boss-Null) | Обычный |
+| 475 | [Rampart](Boss-Rampart) | Обычный |
+| 500 | [Architect](Boss-Architect) | Веха |
+| 525 | [Nightshade](Boss-Nightshade) | Обычный |
+| 550 | [Crusher](Boss-Crusher) | Обычный |
+| 575 | [Echo](Boss-Echo) | Обычный |
+| 600 | [Shardkeeper](Boss-Shardkeeper) | Обычный |
+| 625 | [Rebound](Boss-Rebound) | Обычный |
+| 650 | [Gale](Boss-Gale) | Обычный |
+| 675 | [Chrono](Boss-Chrono) | Обычный |
+| 750 | [Eclipse](Boss-Eclipse) | Веха |
+| 1000 | [Emperor](Boss-Emperor) | Веха |
 
-[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+После уровня 1000 босс-веха появляется каждые 250 уровней. После 25 обычных боссов цикл начинается заново в улучшенной версии. Полный список: [Bosses](Bosses).
 
-</details>
+## 🧩 Механики по теме
 
-<details><summary><b>🧩 Механики</b> (20)</summary>
+**👹 Боссы:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
 
-[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+**🪨 Арена:** [Asteroids](Mech-Asteroids) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness)
 
-</details>
+**💰 Подборы, лечение и монеты:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
-<details><summary><b>🧬 Мутации боссов</b> (10)</summary>
+## 🧬 Мутации боссов
 
-[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
-
-</details>
+Приёмы, которые заимствуют боссы после повышения ранга. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
 
 ## ⚙️ Аккаунт, режимы и разработка
 
@@ -279,35 +495,89 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | [Pickups](Pickups) | Ce que vous ramassez et à quoi ça sert |
 | [Shop and Upgrades](Shop-and-Upgrades) | Boutique, améliorations et vaisseaux |
 
-## 📚 Catégories
+## 🛸 Vaisseaux dans l'ordre de déblocage
 
-**🛸 Vaisseaux:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
+| Vaisseau | Comment le débloquer | Capacité spéciale |
+|---|---|---|
+| [Classic](Ship-Classic) | Dès le début | — |
+| [Interceptor](Ship-Interceptor) | Dès le début | — |
+| [Tanker](Ship-Tanker) | Dès le début | — |
+| [Phoenix](Ship-Phoenix) | Atteindre le niveau 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
+| [Vortex](Ship-Vortex) | Atteindre le niveau 5 | [Vortex Laser](Ability-Vortex-Laser) |
+| [Joker](Ship-Joker) | Atteindre le niveau 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | Vaincre [Twins](Boss-Twins) au niveau 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
-**⚡ Capacités spéciales:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
+## 👾 Ennemis par niveau
 
-<details><summary><b>👾 Ennemis</b> (21) — [Enemies](Enemies)</summary>
+| Niveau | Ennemi |
+|---|---|
+| 1 | [Red](Enemy-Red) · [Orange](Enemy-Orange) · [Green](Enemy-Green) · [Blue](Enemy-Blue) |
+| 30 | [Wasp](Enemy-Wasp) |
+| 60 | [Splitter](Enemy-Splitter) |
+| 90 | [Warden](Enemy-Warden) |
+| 120 | [Sniper](Enemy-Sniper) |
+| 150 | [Diver](Enemy-Diver) |
+| 190 | [Medic](Enemy-Medic) |
+| 230 | [Layer](Enemy-Layer) |
+| 280 | [Phase](Enemy-Phase) |
+| 340 | [Carrier](Enemy-Carrier) |
+| 400 | [Orbiter](Enemy-Orbiter) |
+| 480 | [Leech](Enemy-Leech) |
+| 500 et plus | [Elite](Enemy-Elite) — tout nouvel ennemi peut apparaître en Elite |
+| 600 | [Juggernaut](Enemy-Juggernaut) |
+| 720 | [Swarm](Enemy-Swarm) |
+| 850 | [Wraith](Enemy-Wraith) |
 
-[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+[Shard](Enemy-Shard) vient de Splitter, et [Fighter](Enemy-Fighter) de Carrier. Liste complète : [Enemies](Enemies).
 
-</details>
+## 👹 Boss par niveau
 
-<details><summary><b>👹 Boss</b> (30) — [Bosses](Bosses)</summary>
+| Niveau | Boss | Type |
+|---|---|---|
+| 10 | [Warden](Boss-Warden) | Régulier |
+| 25 | [Twins](Boss-Twins) | Régulier |
+| 50 | [Cubeking](Boss-Cubeking) | Régulier |
+| 75 | [Hive](Boss-Hive) | Régulier |
+| 100 | [Dreadnought](Boss-Dreadnought) | Jalon |
+| 125 | [Bulwark](Boss-Bulwark) | Régulier |
+| 150 | [Magnetar](Boss-Magnetar) | Régulier |
+| 175 | [Serpent](Boss-Serpent) | Régulier |
+| 200 | [Bombardier](Boss-Bombardier) | Régulier |
+| 225 | [Storm](Boss-Storm) | Régulier |
+| 250 | [Hydra](Boss-Hydra) | Jalon |
+| 275 | [Phantom](Boss-Phantom) | Régulier |
+| 300 | [Frost](Boss-Frost) | Régulier |
+| 325 | [Suneater](Boss-Suneater) | Régulier |
+| 350 | [Prism](Boss-Prism) | Régulier |
+| 375 | [Mitosis](Boss-Mitosis) | Régulier |
+| 400 | [Bastion](Boss-Bastion) | Régulier |
+| 425 | [Leech](Boss-Leech) | Régulier |
+| 450 | [Null](Boss-Null) | Régulier |
+| 475 | [Rampart](Boss-Rampart) | Régulier |
+| 500 | [Architect](Boss-Architect) | Jalon |
+| 525 | [Nightshade](Boss-Nightshade) | Régulier |
+| 550 | [Crusher](Boss-Crusher) | Régulier |
+| 575 | [Echo](Boss-Echo) | Régulier |
+| 600 | [Shardkeeper](Boss-Shardkeeper) | Régulier |
+| 625 | [Rebound](Boss-Rebound) | Régulier |
+| 650 | [Gale](Boss-Gale) | Régulier |
+| 675 | [Chrono](Boss-Chrono) | Régulier |
+| 750 | [Eclipse](Boss-Eclipse) | Jalon |
+| 1000 | [Emperor](Boss-Emperor) | Jalon |
 
-[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+Après le niveau 1000, un boss-jalon apparaît tous les 250 niveaux. Après les 25 boss réguliers, le cycle recommence en version améliorée. Liste complète : [Bosses](Bosses).
 
-</details>
+## 🧩 Mécaniques par thème
 
-<details><summary><b>🧩 Mécaniques</b> (20)</summary>
+**👹 Boss :** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
 
-[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+**🪨 Arène :** [Asteroids](Mech-Asteroids) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness)
 
-</details>
+**💰 Ramassages, soins et pièces :** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
-<details><summary><b>🧬 Mutations des boss</b> (10)</summary>
+## 🧬 Mutations des boss
 
-[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
-
-</details>
+Les astuces que les boss améliorés empruntent. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
 
 ## ⚙️ Compte, modes et développement
 
@@ -344,35 +614,89 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | [Pickups](Pickups) | Qué recoges y para qué sirve |
 | [Shop and Upgrades](Shop-and-Upgrades) | Tienda, mejoras y naves |
 
-## 📚 Categorías
+## 🛸 Naves en orden de desbloqueo
 
-**🛸 Naves:** [Classic](Ship-Classic) · [Dragon](Ship-Dragon) · [Interceptor](Ship-Interceptor) · [Joker](Ship-Joker) · [Phoenix](Ship-Phoenix) · [Tanker](Ship-Tanker) · [Vortex](Ship-Vortex)
+| Nave | Cómo se desbloquea | Habilidad especial |
+|---|---|---|
+| [Classic](Ship-Classic) | Desde el inicio | — |
+| [Interceptor](Ship-Interceptor) | Desde el inicio | — |
+| [Tanker](Ship-Tanker) | Desde el inicio | — |
+| [Phoenix](Ship-Phoenix) | Llegar al nivel 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
+| [Vortex](Ship-Vortex) | Llegar al nivel 5 | [Vortex Laser](Ability-Vortex-Laser) |
+| [Joker](Ship-Joker) | Llegar al nivel 10 | [Joker Chaos](Ability-Joker-Chaos) |
+| [Dragon](Ship-Dragon) | Derrotar a [Twins](Boss-Twins) en el nivel 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
-**⚡ Habilidades especiales:** [Dragon Inferno](Ability-Dragon-Inferno) · [Joker Chaos](Ability-Joker-Chaos) · [Phoenix Feathers](Ability-Phoenix-Feathers) · [Vortex Laser](Ability-Vortex-Laser)
+## 👾 Enemigos por nivel
 
-<details><summary><b>👾 Enemigos</b> (21) — [Enemies](Enemies)</summary>
+| Nivel | Enemigo |
+|---|---|
+| 1 | [Red](Enemy-Red) · [Orange](Enemy-Orange) · [Green](Enemy-Green) · [Blue](Enemy-Blue) |
+| 30 | [Wasp](Enemy-Wasp) |
+| 60 | [Splitter](Enemy-Splitter) |
+| 90 | [Warden](Enemy-Warden) |
+| 120 | [Sniper](Enemy-Sniper) |
+| 150 | [Diver](Enemy-Diver) |
+| 190 | [Medic](Enemy-Medic) |
+| 230 | [Layer](Enemy-Layer) |
+| 280 | [Phase](Enemy-Phase) |
+| 340 | [Carrier](Enemy-Carrier) |
+| 400 | [Orbiter](Enemy-Orbiter) |
+| 480 | [Leech](Enemy-Leech) |
+| 500 o más | [Elite](Enemy-Elite) — cualquier enemigo nuevo puede aparecer como Elite |
+| 600 | [Juggernaut](Enemy-Juggernaut) |
+| 720 | [Swarm](Enemy-Swarm) |
+| 850 | [Wraith](Enemy-Wraith) |
 
-[Blue](Enemy-Blue) · [Carrier](Enemy-Carrier) · [Diver](Enemy-Diver) · [Elite](Enemy-Elite) · [Fighter](Enemy-Fighter) · [Green](Enemy-Green) · [Juggernaut](Enemy-Juggernaut) · [Layer](Enemy-Layer) · [Leech](Enemy-Leech) · [Medic](Enemy-Medic) · [Orange](Enemy-Orange) · [Orbiter](Enemy-Orbiter) · [Phase](Enemy-Phase) · [Red](Enemy-Red) · [Shard](Enemy-Shard) · [Sniper](Enemy-Sniper) · [Splitter](Enemy-Splitter) · [Swarm](Enemy-Swarm) · [Warden](Enemy-Warden) · [Wasp](Enemy-Wasp) · [Wraith](Enemy-Wraith)
+[Shard](Enemy-Shard) sale de Splitter y [Fighter](Enemy-Fighter) de Carrier. Lista completa: [Enemies](Enemies).
 
-</details>
+## 👹 Jefes por nivel
 
-<details><summary><b>👹 Jefes</b> (30) — [Bosses](Bosses)</summary>
+| Nivel | Jefe | Tipo |
+|---|---|---|
+| 10 | [Warden](Boss-Warden) | Normal |
+| 25 | [Twins](Boss-Twins) | Normal |
+| 50 | [Cubeking](Boss-Cubeking) | Normal |
+| 75 | [Hive](Boss-Hive) | Normal |
+| 100 | [Dreadnought](Boss-Dreadnought) | Hito |
+| 125 | [Bulwark](Boss-Bulwark) | Normal |
+| 150 | [Magnetar](Boss-Magnetar) | Normal |
+| 175 | [Serpent](Boss-Serpent) | Normal |
+| 200 | [Bombardier](Boss-Bombardier) | Normal |
+| 225 | [Storm](Boss-Storm) | Normal |
+| 250 | [Hydra](Boss-Hydra) | Hito |
+| 275 | [Phantom](Boss-Phantom) | Normal |
+| 300 | [Frost](Boss-Frost) | Normal |
+| 325 | [Suneater](Boss-Suneater) | Normal |
+| 350 | [Prism](Boss-Prism) | Normal |
+| 375 | [Mitosis](Boss-Mitosis) | Normal |
+| 400 | [Bastion](Boss-Bastion) | Normal |
+| 425 | [Leech](Boss-Leech) | Normal |
+| 450 | [Null](Boss-Null) | Normal |
+| 475 | [Rampart](Boss-Rampart) | Normal |
+| 500 | [Architect](Boss-Architect) | Hito |
+| 525 | [Nightshade](Boss-Nightshade) | Normal |
+| 550 | [Crusher](Boss-Crusher) | Normal |
+| 575 | [Echo](Boss-Echo) | Normal |
+| 600 | [Shardkeeper](Boss-Shardkeeper) | Normal |
+| 625 | [Rebound](Boss-Rebound) | Normal |
+| 650 | [Gale](Boss-Gale) | Normal |
+| 675 | [Chrono](Boss-Chrono) | Normal |
+| 750 | [Eclipse](Boss-Eclipse) | Hito |
+| 1000 | [Emperor](Boss-Emperor) | Hito |
 
-[Architect](Boss-Architect) · [Bastion](Boss-Bastion) · [Bombardier](Boss-Bombardier) · [Bulwark](Boss-Bulwark) · [Chrono](Boss-Chrono) · [Crusher](Boss-Crusher) · [Cubeking](Boss-Cubeking) · [Dreadnought](Boss-Dreadnought) · [Echo](Boss-Echo) · [Eclipse](Boss-Eclipse) · [Emperor](Boss-Emperor) · [Frost](Boss-Frost) · [Gale](Boss-Gale) · [Hive](Boss-Hive) · [Hydra](Boss-Hydra) · [Leech](Boss-Leech) · [Magnetar](Boss-Magnetar) · [Mitosis](Boss-Mitosis) · [Nightshade](Boss-Nightshade) · [Null](Boss-Null) · [Phantom](Boss-Phantom) · [Prism](Boss-Prism) · [Rampart](Boss-Rampart) · [Rebound](Boss-Rebound) · [Serpent](Boss-Serpent) · [Shardkeeper](Boss-Shardkeeper) · [Storm](Boss-Storm) · [Suneater](Boss-Suneater) · [Twins](Boss-Twins) · [Warden](Boss-Warden)
+Después del nivel 1000, un jefe-hito aparece cada 250 niveles. Tras los 25 jefes normales, el ciclo empieza de nuevo en versión mejorada. Lista completa: [Bosses](Bosses).
 
-</details>
+## 🧩 Mecánicas por tema
 
-<details><summary><b>🧩 Mecánicas</b> (20)</summary>
+**👹 Jefes:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
 
-[Asteroids](Mech-Asteroids) · [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Burgers and Fat](Mech-Burgers-and-Fat) · [Clones](Mech-Clones) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness) · [Dive](Mech-Dive) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
+**🪨 Arena:** [Asteroids](Mech-Asteroids) · [Corridor Walls](Mech-Corridor-Walls) · [Darkness](Mech-Darkness)
 
-</details>
+**💰 Recogidas, curación y monedas:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
-<details><summary><b>🧬 Mutaciones de jefes</b> (10)</summary>
+## 🧬 Mutaciones de jefes
 
-[Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
-
-</details>
+Trucos que toman los jefes mejorados. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
 
 ## ⚙️ Cuenta, modos y desarrollo
 
@@ -385,4 +709,3 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 - [Developer Debug](Developer-Debug) — Herramientas de depuración
 - [Deployment](Deployment) — Despliegue
 - [Contributing](Contributing) — Cómo contribuir
-
