@@ -16,7 +16,15 @@
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 נוצות במקום 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | נוצות ממוקדות (כחולות, רודפות) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | נזק נוצה 999 במקום 5 |
-| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): קירור יכולת 15 שניות במקום 30 |
+| `vortex_cooldown_half` | 20,000 | — | כל הספינות: קירור היכולת ÷2 (שלב 1 מתוך 3 בסולם ה-Cooldown) |
+| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | כל הספינות: קירור היכולת ÷3 |
+| `cooldown_x4` | 70,000 | `cooldown_x3` | כל הספינות: קירור היכולת ÷4 |
+| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): כאוס 15 שניות במקום 10 |
+| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): כאוס 20 שניות |
+| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): כאוס 25 שניות |
+| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): חסינות 15 שניות במקום 10 |
+| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): חסינות 20 שניות |
+| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): חסינות 25 שניות |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): השפעה מתוארת בטקסט ב-`upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 מטבעות כל 10 הריגות ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
@@ -53,7 +61,15 @@ Coins are earned in the game ([Scoring](Scoring)) and saved in the cloud. In the
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 feathers instead of 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Homing feathers (blue, they chase) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Feather damage 999 instead of 5 |
-| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): ability cooldown 15 seconds instead of 30 |
+| `vortex_cooldown_half` | 20,000 | — | Every ship: ability cooldown ÷2 (step 1 of 3 on the Cooldown ladder) |
+| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | Every ship: ability cooldown ÷3 |
+| `cooldown_x4` | 70,000 | `cooldown_x3` | Every ship: ability cooldown ÷4 |
+| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): Chaos lasts 15 seconds instead of 10 |
+| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): Chaos lasts 20 seconds |
+| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): Chaos lasts 25 seconds |
+| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): invincibility lasts 15 seconds instead of 10 |
+| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): invincibility lasts 20 seconds |
+| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): invincibility lasts 25 seconds |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): effect described in the text of `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 coins every 10 kills ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
@@ -90,7 +106,15 @@ One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Sco
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 ريشات بدل 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | ريشات موجهة (زرقاء، تطارد الهدف) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | ضرر الريشة 999 بدل 5 |
-| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): تبريد القدرة 15 ثانية بدل 30 |
+| `vortex_cooldown_half` | 20,000 | — | كل السفن: تبريد القدرة ÷2 (المرحلة 1 من 3 في سلّم التبريد) |
+| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | كل السفن: تبريد القدرة ÷3 |
+| `cooldown_x4` | 70,000 | `cooldown_x3` | كل السفن: تبريد القدرة ÷4 |
+| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): الفوضى 15 ثانية بدل 10 |
+| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): الفوضى 20 ثانية |
+| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): الفوضى 25 ثانية |
+| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): الحصانة 15 ثانية بدل 10 |
+| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): الحصانة 20 ثانية |
+| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): الحصانة 25 ثانية |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): التأثير موصوف في نص `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 عملة كل 10 قتلات ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
@@ -127,7 +151,15 @@ One upgrade with 5 levels: ×2, ×4, ×6, ×8 and ×10. Prices and details: [Sco
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 перьев вместо 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Самонаводящиеся перья (синие, преследуют цель) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Урон пера 999 вместо 5 |
-| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): перезарядка способности 15 секунд вместо 30 |
+| `vortex_cooldown_half` | 20,000 | — | Все корабли: перезарядка способности ÷2 (этап 1 из 3 лестницы перезарядки) |
+| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | Все корабли: перезарядка ÷3 |
+| `cooldown_x4` | 70,000 | `cooldown_x3` | Все корабли: перезарядка ÷4 |
+| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): хаос 15 секунд вместо 10 |
+| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): хаос 20 секунд |
+| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): хаос 25 секунд |
+| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): неуязвимость 15 секунд вместо 10 |
+| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): неуязвимость 20 секунд |
+| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): неуязвимость 25 секунд |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): эффект описан в тексте `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 монет каждые 10 убийств ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
@@ -164,7 +196,15 @@ Les pièces s'obtiennent dans le jeu ([Scoring](Scoring)) et sont sauvegardées 
 | `phoenix_super_feathers` | 12 000 | — | [Phoenix](Ship-Phoenix) : 5 plumes au lieu de 3 |
 | `phoenix_homing_feathers` | 20 000 | `phoenix_super_feathers` | Plumes à tête chercheuse (bleues, elles poursuivent la cible) |
 | `phoenix_power_feathers` | 25 000 | `phoenix_homing_feathers` | Dégâts de plume 999 au lieu de 5 |
-| `vortex_cooldown_half` | 20 000 | — | [Vortex](Ship-Vortex) : recharge de capacité de 15 secondes au lieu de 30 |
+| `vortex_cooldown_half` | 20 000 | — | Tous les vaisseaux : recharge de capacité ÷2 (étape 1 sur 3 de l’échelle de recharge) |
+| `cooldown_x3` | 40 000 | `vortex_cooldown_half` | Tous les vaisseaux : recharge ÷3 |
+| `cooldown_x4` | 70 000 | `cooldown_x3` | Tous les vaisseaux : recharge ÷4 |
+| `joker_duration_1` | 15 000 | — | [Joker](Ship-Joker) : chaos de 15 secondes au lieu de 10 |
+| `joker_duration_2` | 30 000 | `joker_duration_1` | [Joker](Ship-Joker) : chaos de 20 secondes |
+| `joker_duration_3` | 50 000 | `joker_duration_2` | [Joker](Ship-Joker) : chaos de 25 secondes |
+| `dragon_duration_1` | 15 000 | — | [Baby Dragon](Ship-Dragon) : invincibilité de 15 secondes au lieu de 10 |
+| `dragon_duration_2` | 30 000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon) : invincibilité de 20 secondes |
+| `dragon_duration_3` | 50 000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon) : invincibilité de 25 secondes |
 | `dragon_homing_ricochet` | 25 000 | — | [Baby Dragon](Ship-Dragon) : effet décrit dans le texte de `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50 000 | — | [Joker](Ship-Joker) : 100 pièces toutes les 10 destructions ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 
@@ -201,7 +241,15 @@ Las monedas se obtienen en el juego ([Scoring](Scoring)) y se guardan en la nube
 | `phoenix_super_feathers` | 12,000 | — | [Phoenix](Ship-Phoenix): 5 plumas en lugar de 3 |
 | `phoenix_homing_feathers` | 20,000 | `phoenix_super_feathers` | Plumas teledirigidas (azules, persiguen objetivos) |
 | `phoenix_power_feathers` | 25,000 | `phoenix_homing_feathers` | Daño de pluma 999 en lugar de 5 |
-| `vortex_cooldown_half` | 20,000 | — | [Vortex](Ship-Vortex): enfriamiento de habilidad de 15 segundos en lugar de 30 |
+| `vortex_cooldown_half` | 20,000 | — | Todas las naves: enfriamiento de habilidad ÷2 (paso 1 de 3 de la escalera de enfriamiento) |
+| `cooldown_x3` | 40,000 | `vortex_cooldown_half` | Todas las naves: enfriamiento ÷3 |
+| `cooldown_x4` | 70,000 | `cooldown_x3` | Todas las naves: enfriamiento ÷4 |
+| `joker_duration_1` | 15,000 | — | [Joker](Ship-Joker): caos de 15 segundos en vez de 10 |
+| `joker_duration_2` | 30,000 | `joker_duration_1` | [Joker](Ship-Joker): caos de 20 segundos |
+| `joker_duration_3` | 50,000 | `joker_duration_2` | [Joker](Ship-Joker): caos de 25 segundos |
+| `dragon_duration_1` | 15,000 | — | [Baby Dragon](Ship-Dragon): invencibilidad de 15 segundos en vez de 10 |
+| `dragon_duration_2` | 30,000 | `dragon_duration_1` | [Baby Dragon](Ship-Dragon): invencibilidad de 20 segundos |
+| `dragon_duration_3` | 50,000 | `dragon_duration_2` | [Baby Dragon](Ship-Dragon): invencibilidad de 25 segundos |
 | `dragon_homing_ricochet` | 25,000 | — | [Baby Dragon](Ship-Dragon): efecto descrito en el texto de `upgDragonHomingDesc` |
 | `joker_kill_coins` | 50,000 | — | [Joker](Ship-Joker): 100 monedas cada 10 destrucciones ([Mech-Joker-Kill-Coins](Mech-Joker-Kill-Coins)) |
 

@@ -20,6 +20,8 @@
 
 ## מספרים
 - זמן טעינה: 30000 ms.
+- משך כאוס: 10 שניות בסיס. שדרוגי `joker_duration_1..3` (15,000 / 30,000 / 50,000 מטבעות) מוסיפים 5 שניות לכל רמה: 15, 20, 25 שניות.
+- שדרוגי הקירור הכלליים (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) חלים גם על היכולת הזו ומחלקים את הקירור ב-2, ב-3 או ב-4. ראו [חנות ושדרוגים](Shop-and-Upgrades).
 - משך אפקט וגם משך המשרתים: 10000 ms.
 - נזק לבוס: 0.04 מה-HP המרבי, ובנוסף ירי המשרתים.
 - `joker_kill_coins` עולה 50000 מטבעות.
@@ -55,6 +57,8 @@
 
 ## Numbers
 - Cooldown: 30000 ms.
+- Chaos duration: 10 s base. Upgrades `joker_duration_1..3` (15,000 / 30,000 / 50,000 coins) add 5 s per level: 15, 20, 25 s.
+- The general cooldown upgrades (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) apply to this ability too and divide its cooldown by 2, 3 or 4. See [Shop and Upgrades](Shop-and-Upgrades).
 - Effect duration and servant duration: 10000 ms.
 - Boss damage: 0.04 of max HP, plus the servants' shots.
 - `joker_kill_coins` costs 50000 coins.
@@ -90,6 +94,8 @@
 
 ## الأرقام
 - زمن الشحن: 30000 ms.
+- مدة الفوضى: 10 ثوانٍ أساساً. ترقيات `joker_duration_1..3` (15,000 / 30,000 / 50,000 عملة) تضيف 5 ثوانٍ لكل مستوى: 15 و20 و25 ثانية.
+- ترقيات التبريد العامة (`vortex_cooldown_half` ×2، `cooldown_x3` ×3، `cooldown_x4` ×4) تنطبق على هذه القدرة أيضاً وتقسم زمن التبريد على 2 أو 3 أو 4. انظر [المتجر والترقيات](Shop-and-Upgrades).
 - مدة التأثير ومدة الخدم: 10000 ms.
 - الضرر على الزعيم: 0.04 من الصحة القصوى، إضافةً إلى طلقات الخدم.
 - `joker_kill_coins` تكلّف 50000 عملة.
@@ -125,6 +131,8 @@
 
 ## Числа
 - Перезарядка: 30000 ms.
+- Длительность хаоса: базово 10 с. Улучшения `joker_duration_1..3` (15 000 / 30 000 / 50 000 монет) добавляют 5 с за уровень: 15, 20, 25 с.
+- Общие улучшения перезарядки (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) действуют и на эту способность и делят перезарядку на 2, 3 или 4. См. [Магазин и улучшения](Shop-and-Upgrades).
 - Длительность эффекта и слуг: 10000 ms.
 - Урон боссу: 0.04 от максимального HP плюс выстрелы слуг.
 - `joker_kill_coins` стоит 50000 монет.
@@ -160,6 +168,8 @@
 
 ## Chiffres
 - Temps de recharge : 30000 ms.
+- Durée du chaos : 10 s de base. Les améliorations `joker_duration_1..3` (15 000 / 30 000 / 50 000 pièces) ajoutent 5 s par niveau : 15, 20, 25 s.
+- Les améliorations de recharge générales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) s’appliquent aussi à cette capacité et divisent sa recharge par 2, 3 ou 4. Voir [Boutique et améliorations](Shop-and-Upgrades).
 - Durée de l’effet et des serviteurs : 10000 ms.
 - Dégâts au boss : 0.04 des PV max, plus les tirs des serviteurs.
 - `joker_kill_coins` coûte 50000 pièces.
@@ -195,6 +205,8 @@
 
 ## Números
 - Enfriamiento: 30000 ms.
+- Duración del caos: 10 s base. Las mejoras `joker_duration_1..3` (15,000 / 30,000 / 50,000 monedas) añaden 5 s por nivel: 15, 20 y 25 s.
+- Las mejoras de enfriamiento generales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) también se aplican a esta habilidad y dividen su enfriamiento entre 2, 3 o 4. Ver [Tienda y mejoras](Shop-and-Upgrades).
 - Duración del efecto y de los sirvientes: 10000 ms.
 - Daño al jefe: 0.04 del HP máximo, más los disparos de los sirvientes.
 - `joker_kill_coins` cuesta 50000 monedas.

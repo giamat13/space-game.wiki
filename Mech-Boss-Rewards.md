@@ -5,7 +5,8 @@
 | פרט | ערך |
 |---|---|
 | ניקוד בונוס | `(500 + 100 × שלב) × דרגה` (×3 לבוס מיילסטון) |
-| מטבעות | `(2000 + 400 × min(n, 60)) × מכפיל` |
+| מטבעות | `(2000 + 400 × min(n, 60)) × מכפיל × מקדם HP` |
+| מקדם HP | לכל בוס לפי מקדם ה-HP שלו (`joker` 0.5, `phoenix` 0.85, `vortex` 0.65, `baby_dragon` 1.6, `twins` 1). מוכפל בכל סכום המטבעות, כולל בונוס הניצחון הראשון |
 | בונוס ניצחון ראשון | `2500 × מכפיל` מטבעות |
 | מכפיל | 1 לבוס רגיל, 3 לבוס מיילסטון |
 | שריון | +25 HP מרבי (+60 למיילסטון) |
@@ -17,7 +18,7 @@
 
 ## מספרים
 - ניקוד: `(500 + 100 × שלב) × דרגה` לבוס רגיל, פי 3 לבוס מיילסטון. לדוגמה: עוף החול (שלב 3) 800, מערבולת הזעם (שלב 5) 1000, הליצן (שלב 10) 1500, ניבי התאומים (שלב 15) 2000.
-- מטבעות לבוס רגיל: מ-2000 (n = 0) עד 26000 (n ≥ 60), ובמיילסטון פי 3 מזה.
+- מטבעות לבוס רגיל (מקדם HP 1): מ-2000 (n = 0) עד 26000 (n ≥ 60), ובמיילסטון פי 3 מזה.
 - בונוס ניצחון ראשון: 2500 מטבעות לבוס רגיל, 7500 לבוס מיילסטון.
 - שריון: +25 לבוס רגיל, +60 לבוס מיילסטון.
 
@@ -37,7 +38,8 @@
 | Item | Value |
 |---|---|
 | Bonus score | `(500 + 100 × level) × tier` (×3 for a milestone boss) |
-| Coins | `(2000 + 400 × min(n, 60)) × multiplier` |
+| Coins | `(2000 + 400 × min(n, 60)) × multiplier × HP factor` |
+| HP factor | Per boss, from its own HP factor (`joker` 0.5, `phoenix` 0.85, `vortex` 0.65, `baby_dragon` 1.6, `twins` 1). It multiplies the whole coin total, first-kill bonus included |
 | First-kill bonus | `2500 × multiplier` coins |
 | Multiplier | 1 for a normal boss, 3 for a milestone boss |
 | Plating | +25 max HP (+60 for a milestone) |
@@ -49,7 +51,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 
 ## Numbers
 - Score: `(500 + 100 × level) × tier` for a normal boss, three times that for a milestone boss. Examples: Ashen Phoenix (level 3) 800, Maelstrom (level 5) 1000, The Jester (level 10) 1500, Twin Fangs (level 15) 2000.
-- Coins for a normal boss: from 2000 (n = 0) up to 26000 (n ≥ 60); a milestone gives three times that.
+- Coins for a normal boss (HP factor 1): from 2000 (n = 0) up to 26000 (n ≥ 60); a milestone gives three times that.
 - First-kill bonus: 2500 coins for a normal boss, 7500 for a milestone boss.
 - Plating: +25 for a normal boss, +60 for a milestone boss.
 
@@ -69,7 +71,8 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 | البند | القيمة |
 |---|---|
 | نقاط المكافأة | `(500 + 100 × المرحلة) × المستوى` (×3 لزعيم المعلم) |
-| العملات | `(2000 + 400 × min(n, 60)) × المعامل` |
+| العملات | `(2000 + 400 × min(n, 60)) × المعامل × معامل الصحة` |
+| معامل الصحة | لكل زعيم حسب معامل صحته (`joker` 0.5، `phoenix` 0.85، `vortex` 0.65، `baby_dragon` 1.6، `twins` 1). يُضرب في إجمالي العملات كله، بما فيه مكافأة أول قتل |
 | مكافأة أول قتل | `2500 × المعامل` عملة |
 | المعامل | 1 للزعيم العادي، 3 لزعيم المعلم |
 | الدرع | +25 صحة قصوى (+60 للمعلم) |
@@ -81,7 +84,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 
 ## الأرقام
 - النقاط: `(500 + 100 × المرحلة) × المستوى` للزعيم العادي، وثلاثة أضعاف ذلك لزعيم المعلم. أمثلة: العنقاء الرمادية (المرحلة 3) 800، الدوامة الهائجة (المرحلة 5) 1000، المهرج (المرحلة 10) 1500، النابان التوأمان (المرحلة 15) 2000.
-- عملات الزعيم العادي: من 2000 (n = 0) إلى 26000 (n ≥ 60)، ولزعيم المعلم ثلاثة أضعاف ذلك.
+- عملات الزعيم العادي (معامل الصحة 1): من 2000 (n = 0) إلى 26000 (n ≥ 60)، ولزعيم المعلم ثلاثة أضعاف ذلك.
 - مكافأة أول قتل: 2500 عملة للزعيم العادي، 7500 لزعيم المعلم.
 - الدرع: +25 للزعيم العادي، +60 لزعيم المعلم.
 
@@ -101,7 +104,8 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 | Параметр | Значение |
 |---|---|
 | Бонусные очки | `(500 + 100 × уровень) × ранг` (×3 за босса-рубежа) |
-| Монеты | `(2000 + 400 × min(n, 60)) × множитель` |
+| Монеты | `(2000 + 400 × min(n, 60)) × множитель × множитель HP` |
+| Множитель HP | Для каждого босса — его множитель HP (`joker` 0.5, `phoenix` 0.85, `vortex` 0.65, `baby_dragon` 1.6, `twins` 1). Умножает весь итог монет, включая бонус за первую победу |
 | Бонус за первую победу | `2500 × множитель` монет |
 | Множитель | 1 для обычного босса, 3 для босса-рубежа |
 | Обшивка | +25 к макс. HP (+60 за рубеж) |
@@ -113,7 +117,7 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 
 ## Числа
 - Очки: `(500 + 100 × уровень) × ранг` за обычного босса, втрое больше за босса-рубежа. Примеры: Пепельный Феникс (уровень 3) 800, Мальстрём (уровень 5) 1000, Шут (уровень 10) 1500, Клыки-Близнецы (уровень 15) 2000.
-- Монеты за обычного босса: от 2000 (n = 0) до 26000 (n ≥ 60); за босса-рубежа втрое больше.
+- Монеты за обычного босса (множитель HP 1): от 2000 (n = 0) до 26000 (n ≥ 60); за босса-рубежа втрое больше.
 - Бонус за первую победу: 2500 монет за обычного босса, 7500 за босса-рубежа.
 - Обшивка: +25 за обычного босса, +60 за босса-рубежа.
 
@@ -133,7 +137,8 @@ The first kill of `phoenix` unlocks the Phoenix ship, the first kill of `vortex`
 | Élément | Valeur |
 |---|---|
 | Score bonus | `(500 + 100 × niveau) × rang` (×3 pour un boss de jalon) |
-| Pièces | `(2000 + 400 × min(n, 60)) × multiplicateur` |
+| Pièces | `(2000 + 400 × min(n, 60)) × multiplicateur × facteur PV` |
+| Facteur PV | Pour chaque boss, selon son facteur de PV (`joker` 0.5, `phoenix` 0.85, `vortex` 0.65, `baby_dragon` 1.6, `twins` 1). Il multiplie tout le total de pièces, bonus de première victoire compris |
 | Bonus de première victoire | `2500 × multiplicateur` pièces |
 | Multiplicateur | 1 pour un boss normal, 3 pour un boss de jalon |
 | Blindage | +25 PV max (+60 pour un jalon) |
@@ -145,7 +150,7 @@ La première victoire sur `phoenix` débloque le vaisseau Phoenix, sur `vortex` 
 
 ## Chiffres
 - Score : `(500 + 100 × niveau) × rang` pour un boss normal, trois fois plus pour un boss de jalon. Exemples : Phénix de Cendre (niveau 3) 800, Maelström (niveau 5) 1000, Le Bouffon (niveau 10) 1500, Crocs Jumeaux (niveau 15) 2000.
-- Pièces pour un boss normal : de 2000 (n = 0) à 26000 (n ≥ 60) ; un jalon donne le triple.
+- Pièces pour un boss normal (facteur PV 1) : de 2000 (n = 0) à 26000 (n ≥ 60) ; un jalon donne le triple.
 - Bonus de première victoire : 2500 pièces pour un boss normal, 7500 pour un jalon.
 - Blindage : +25 pour un boss normal, +60 pour un jalon.
 
@@ -165,7 +170,8 @@ La première victoire sur `phoenix` débloque le vaisseau Phoenix, sur `vortex` 
 | Elemento | Valor |
 |---|---|
 | Puntos extra | `(500 + 100 × nivel) × rango` (×3 para un jefe de hito) |
-| Monedas | `(2000 + 400 × min(n, 60)) × multiplicador` |
+| Monedas | `(2000 + 400 × min(n, 60)) × multiplicador × factor de HP` |
+| Factor de HP | Por cada jefe, según su factor de HP (`joker` 0.5, `phoenix` 0.85, `vortex` 0.65, `baby_dragon` 1.6, `twins` 1). Multiplica todo el total de monedas, incluido el bonus de primera victoria |
 | Bonus de primera victoria | `2500 × multiplicador` monedas |
 | Multiplicador | 1 para un jefe normal, 3 para un jefe de hito |
 | Blindaje | +25 de HP máx. (+60 para un hito) |
@@ -177,7 +183,7 @@ La primera victoria sobre `phoenix` desbloquea la nave Phoenix, sobre `vortex` l
 
 ## Números
 - Puntos: `(500 + 100 × nivel) × rango` por un jefe normal, el triple por un jefe de hito. Ejemplos: Fénix de Ceniza (nivel 3) 800, Maelstrom (nivel 5) 1000, El Bufón (nivel 10) 1500, Colmillos Gemelos (nivel 15) 2000.
-- Monedas de un jefe normal: de 2000 (n = 0) a 26000 (n ≥ 60); un hito da el triple.
+- Monedas de un jefe normal (factor de HP 1): de 2000 (n = 0) a 26000 (n ≥ 60); un hito da el triple.
 - Bonus de primera victoria: 2500 monedas por un jefe normal, 7500 por un hito.
 - Blindaje: +25 por un jefe normal, +60 por un hito.
 

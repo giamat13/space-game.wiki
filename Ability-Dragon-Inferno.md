@@ -21,6 +21,8 @@
 
 ## מספרים
 - זמן טעינה: 25000 ms. חסינות: 10000 ms.
+- משך החסינות: 10 שניות בסיס. שדרוגי `dragon_duration_1..3` (15,000 / 30,000 / 50,000 מטבעות) מוסיפים 5 שניות לכל רמה: 15, 20, 25 שניות.
+- שדרוגי הקירור הכלליים (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) חלים גם על היכולת הזו ומחלקים את הקירור ב-2, ב-3 או ב-4. ראו [חנות ושדרוגים](Shop-and-Upgrades).
 - 32 להבות, מהירות 18 ±3, נזק 15 לכל אחת.
 - נזק לבוס בהפעלה: 0.05 מה-HP המרבי.
 - נזק של כדור מוחזר: 40.
@@ -59,6 +61,8 @@
 
 ## Numbers
 - Cooldown: 25000 ms. Invincibility: 10000 ms.
+- Invincibility duration: 10 s base. Upgrades `dragon_duration_1..3` (15,000 / 30,000 / 50,000 coins) add 5 s per level: 15, 20, 25 s.
+- The general cooldown upgrades (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) apply to this ability too and divide its cooldown by 2, 3 or 4. See [Shop and Upgrades](Shop-and-Upgrades).
 - 32 flames, speed 18 ±3, 15 damage each.
 - Boss damage on use: 0.05 of max HP.
 - Damage of a returned bullet: 40.
@@ -97,6 +101,8 @@
 
 ## الأرقام
 - زمن الشحن: 25000 ms. الحصانة: 10000 ms.
+- مدة الحصانة: 10 ثوانٍ أساساً. ترقيات `dragon_duration_1..3` (15,000 / 30,000 / 50,000 عملة) تضيف 5 ثوانٍ لكل مستوى: 15 و20 و25 ثانية.
+- ترقيات التبريد العامة (`vortex_cooldown_half` ×2، `cooldown_x3` ×3، `cooldown_x4` ×4) تنطبق على هذه القدرة أيضاً وتقسم زمن التبريد على 2 أو 3 أو 4. انظر [المتجر والترقيات](Shop-and-Upgrades).
 - 32 لهباً، السرعة 18 ±3، ضرر 15 لكل لهب.
 - الضرر على الزعيم عند الاستخدام: 0.05 من الصحة القصوى.
 - ضرر الرصاصة المرتدة: 40.
@@ -135,6 +141,8 @@
 
 ## Числа
 - Перезарядка: 25000 ms. Неуязвимость: 10000 ms.
+- Длительность неуязвимости: базово 10 с. Улучшения `dragon_duration_1..3` (15 000 / 30 000 / 50 000 монет) добавляют 5 с за уровень: 15, 20, 25 с.
+- Общие улучшения перезарядки (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) действуют и на эту способность и делят перезарядку на 2, 3 или 4. См. [Магазин и улучшения](Shop-and-Upgrades).
 - 32 огня, скорость 18 ±3, урон 15 у каждого.
 - Урон боссу при использовании: 0.05 от максимального HP.
 - Урон отражённой пули: 40.
@@ -173,6 +181,8 @@
 
 ## Chiffres
 - Temps de recharge : 25000 ms. Invincibilité : 10000 ms.
+- Durée de l’invincibilité : 10 s de base. Les améliorations `dragon_duration_1..3` (15 000 / 30 000 / 50 000 pièces) ajoutent 5 s par niveau : 15, 20, 25 s.
+- Les améliorations de recharge générales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) s’appliquent aussi à cette capacité et divisent sa recharge par 2, 3 ou 4. Voir [Boutique et améliorations](Shop-and-Upgrades).
 - 32 flammes, vitesse 18 ±3, 15 de dégâts chacune.
 - Dégâts au boss à l’activation : 0.05 des PV max.
 - Dégâts d’un tir renvoyé : 40.
@@ -211,6 +221,8 @@
 
 ## Números
 - Enfriamiento: 25000 ms. Invencibilidad: 10000 ms.
+- Duración de la invencibilidad: 10 s base. Las mejoras `dragon_duration_1..3` (15,000 / 30,000 / 50,000 monedas) añaden 5 s por nivel: 15, 20 y 25 s.
+- Las mejoras de enfriamiento generales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) también se aplican a esta habilidad y dividen su enfriamiento entre 2, 3 o 4. Ver [Tienda y mejoras](Shop-and-Upgrades).
 - 32 llamas, velocidad 18 ±3, 15 de daño cada una.
 - Daño al jefe al usarla: 0.05 del HP máximo.
 - Daño de una bala devuelta: 40.

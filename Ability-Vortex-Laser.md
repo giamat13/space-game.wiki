@@ -21,6 +21,7 @@
 ## מספרים
 - חצי רוחב בגובה הספינה: 42 px. בכל px של גובה מעל הספינה החרוט מתרחב ב-0.22 px לכל צד.
 - שדרוג `vortex_cooldown_half` עולה 20000 מטבעות ומקצר את זמן הטעינה מ-30000 ms ל-15000 ms.
+- שדרוגי הקירור הכלליים (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) חלים גם על היכולת הזו ומחלקים את הקירור ב-2, ב-3 או ב-4. ראו [חנות ושדרוגים](Shop-and-Upgrades).
 - נזק לבוס: 0.06 מה-HP המרבי.
 
 ## טיפים
@@ -56,6 +57,7 @@
 ## Numbers
 - Half-width at the ship: 42 px. For every px of height above the ship the cone grows 0.22 px on each side.
 - The `vortex_cooldown_half` upgrade costs 20000 coins and cuts the cooldown from 30000 ms to 15000 ms.
+- The general cooldown upgrades (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) apply to this ability too and divide its cooldown by 2, 3 or 4. See [Shop and Upgrades](Shop-and-Upgrades).
 - Boss damage: 0.06 of max HP.
 
 ## Tips
@@ -91,6 +93,7 @@
 ## الأرقام
 - نصف العرض عند السفينة: 42 px. مع كل px ارتفاع فوق السفينة يتسع المخروط 0.22 px من كل جانب.
 - ترقية `vortex_cooldown_half` تكلّف 20000 عملة وتقلّل زمن الشحن من 30000 ms إلى 15000 ms.
+- ترقيات التبريد العامة (`vortex_cooldown_half` ×2، `cooldown_x3` ×3، `cooldown_x4` ×4) تنطبق على هذه القدرة أيضاً وتقسم زمن التبريد على 2 أو 3 أو 4. انظر [المتجر والترقيات](Shop-and-Upgrades).
 - الضرر على الزعيم: 0.06 من الصحة القصوى.
 
 ## نصائح
@@ -126,6 +129,7 @@
 ## Числа
 - Полуширина у корабля: 42 px. На каждый px высоты над кораблём конус расширяется на 0.22 px с каждой стороны.
 - Улучшение `vortex_cooldown_half` стоит 20000 монет и сокращает перезарядку с 30000 ms до 15000 ms.
+- Общие улучшения перезарядки (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) действуют и на эту способность и делят перезарядку на 2, 3 или 4. См. [Магазин и улучшения](Shop-and-Upgrades).
 - Урон боссу: 0.06 от максимального HP.
 
 ## Советы
@@ -161,6 +165,7 @@
 ## Chiffres
 - Demi-largeur au niveau du vaisseau : 42 px. Pour chaque px de hauteur au-dessus du vaisseau, le cône s’élargit de 0.22 px de chaque côté.
 - L’amélioration `vortex_cooldown_half` coûte 20000 pièces et réduit la recharge de 30000 ms à 15000 ms.
+- Les améliorations de recharge générales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) s’appliquent aussi à cette capacité et divisent sa recharge par 2, 3 ou 4. Voir [Boutique et améliorations](Shop-and-Upgrades).
 - Dégâts au boss : 0.06 des PV max.
 
 ## Conseils
@@ -196,6 +201,7 @@
 ## Números
 - Semianchura en la nave: 42 px. Por cada px de altura sobre la nave el cono se ensancha 0.22 px a cada lado.
 - La mejora `vortex_cooldown_half` cuesta 20000 monedas y reduce el enfriamiento de 30000 ms a 15000 ms.
+- Las mejoras de enfriamiento generales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) también se aplican a esta habilidad y dividen su enfriamiento entre 2, 3 o 4. Ver [Tienda y mejoras](Shop-and-Upgrades).
 - Daño al jefe: 0.06 del HP máximo.
 
 ## Consejos

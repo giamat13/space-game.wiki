@@ -20,6 +20,7 @@
 
 ## מספרים
 - זמן טעינה: 15000 ms.
+- שדרוגי הקירור הכלליים (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) חלים גם על היכולת הזו ומחלקים את הקירור ב-2, ב-3 או ב-4. ראו [חנות ושדרוגים](Shop-and-Upgrades).
 - `phoenix_super_feathers`: 5 נוצות במקום 3, עולה 12000 מטבעות.
 - `phoenix_homing_feathers`: נוצות מכוונות, עולה 20000 מטבעות.
 - `phoenix_power_feathers`: נזק 999 לנוצה במקום 5.0, עולה 25000 מטבעות.
@@ -57,6 +58,7 @@
 
 ## Numbers
 - Cooldown: 15000 ms.
+- The general cooldown upgrades (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) apply to this ability too and divide its cooldown by 2, 3 or 4. See [Shop and Upgrades](Shop-and-Upgrades).
 - `phoenix_super_feathers`: 5 feathers instead of 3, costs 12000 coins.
 - `phoenix_homing_feathers`: homing feathers, costs 20000 coins.
 - `phoenix_power_feathers`: damage 999 per feather instead of 5.0, costs 25000 coins.
@@ -94,6 +96,7 @@
 
 ## الأرقام
 - زمن الشحن: 15000 ms.
+- ترقيات التبريد العامة (`vortex_cooldown_half` ×2، `cooldown_x3` ×3، `cooldown_x4` ×4) تنطبق على هذه القدرة أيضاً وتقسم زمن التبريد على 2 أو 3 أو 4. انظر [المتجر والترقيات](Shop-and-Upgrades).
 - `phoenix_super_feathers`: 5 ريشات بدل 3، تكلّف 12000 عملة.
 - `phoenix_homing_feathers`: ريش موجَّه، يكلّف 20000 عملة.
 - `phoenix_power_feathers`: ضرر 999 لكل ريشة بدل 5.0، يكلّف 25000 عملة.
@@ -131,6 +134,7 @@
 
 ## Числа
 - Перезарядка: 15000 ms.
+- Общие улучшения перезарядки (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) действуют и на эту способность и делят перезарядку на 2, 3 или 4. См. [Магазин и улучшения](Shop-and-Upgrades).
 - `phoenix_super_feathers`: 5 перьев вместо 3, стоит 12000 монет.
 - `phoenix_homing_feathers`: самонаводящиеся перья, стоит 20000 монет.
 - `phoenix_power_feathers`: урон 999 на перо вместо 5.0, стоит 25000 монет.
@@ -168,6 +172,7 @@
 
 ## Chiffres
 - Temps de recharge : 15000 ms.
+- Les améliorations de recharge générales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) s’appliquent aussi à cette capacité et divisent sa recharge par 2, 3 ou 4. Voir [Boutique et améliorations](Shop-and-Upgrades).
 - `phoenix_super_feathers` : 5 plumes au lieu de 3, coûte 12000 pièces.
 - `phoenix_homing_feathers` : plumes à tête chercheuse, coûte 20000 pièces.
 - `phoenix_power_feathers` : 999 de dégâts par plume au lieu de 5.0, coûte 25000 pièces.
@@ -205,6 +210,7 @@
 
 ## Números
 - Enfriamiento: 15000 ms.
+- Las mejoras de enfriamiento generales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) también se aplican a esta habilidad y dividen su enfriamiento entre 2, 3 o 4. Ver [Tienda y mejoras](Shop-and-Upgrades).
 - `phoenix_super_feathers`: 5 plumas en vez de 3, cuesta 12000 monedas.
 - `phoenix_homing_feathers`: plumas teledirigidas, cuesta 20000 monedas.
 - `phoenix_power_feathers`: daño 999 por pluma en vez de 5.0, cuesta 25000 monedas.

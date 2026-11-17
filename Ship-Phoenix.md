@@ -19,6 +19,7 @@
 ## יכולת
 יכולת: [נוצות פניקס](Ability-Phoenix-Feathers). הכפתור המיוחד יורה 3 נוצות.
 - זמן המתנה: 15000 ms.
+- שדרוגי הקירור הכלליים (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) חלים גם על היכולת הזו ומחלקים את הקירור ב-2, ב-3 או ב-4. ראו [חנות ושדרוגים](Shop-and-Upgrades).
 - 3 נוצות, פיזור 15 מעלות, 100 ms בין נוצה לנוצה, נזק 5.0 לכל נוצה.
 - שדרוגים (כל אחד דורש את הקודם):
   - `phoenix_super_feathers`: 5 נוצות במקום 3, עלות 12000.
@@ -55,6 +56,7 @@
 ## Ability
 Ability: [Phoenix Feathers](Ability-Phoenix-Feathers). The special button fires 3 feathers.
 - Cooldown: 15000 ms.
+- The general cooldown upgrades (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) apply to this ability too and divide its cooldown by 2, 3 or 4. See [Shop and Upgrades](Shop-and-Upgrades).
 - 3 feathers, 15 degree spread, 100 ms between feathers, 5.0 damage per feather.
 - Upgrades (each requires the previous one):
   - `phoenix_super_feathers`: 5 feathers instead of 3, cost 12000.
@@ -91,6 +93,7 @@ Ability: [Phoenix Feathers](Ability-Phoenix-Feathers). The special button fires 
 ## القدرة
 القدرة: [ريش العنقاء](Ability-Phoenix-Feathers). الزر الخاص يطلق 3 ريشات.
 - فترة الانتظار: 15000 ms.
+- ترقيات التبريد العامة (`vortex_cooldown_half` ×2، `cooldown_x3` ×3، `cooldown_x4` ×4) تنطبق على هذه القدرة أيضاً وتقسم زمن التبريد على 2 أو 3 أو 4. انظر [المتجر والترقيات](Shop-and-Upgrades).
 - 3 ريشات، انتشار 15 درجة، 100 ms بين كل ريشة وأخرى، ضرر 5.0 لكل ريشة.
 - الترقيات (كل واحدة تتطلب السابقة):
   - `phoenix_super_feathers`: 5 ريشات بدل 3، التكلفة 12000.
@@ -127,6 +130,7 @@ Ability: [Phoenix Feathers](Ability-Phoenix-Feathers). The special button fires 
 ## Способность
 Способность: [Перья Феникса](Ability-Phoenix-Feathers). Специальная кнопка выпускает 3 пера.
 - Перезарядка: 15000 ms.
+- Общие улучшения перезарядки (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) действуют и на эту способность и делят перезарядку на 2, 3 или 4. См. [Магазин и улучшения](Shop-and-Upgrades).
 - 3 пера, разброс 15 градусов, 100 ms между перьями, урон 5.0 за перо.
 - Улучшения (каждое требует предыдущее):
   - `phoenix_super_feathers`: 5 перьев вместо 3, стоимость 12000.
@@ -163,6 +167,7 @@ Ability: [Phoenix Feathers](Ability-Phoenix-Feathers). The special button fires 
 ## Capacité
 Capacité : [Plumes du Phénix](Ability-Phoenix-Feathers). Le bouton spécial tire 3 plumes.
 - Temps de recharge : 15000 ms.
+- Les améliorations de recharge générales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) s’appliquent aussi à cette capacité et divisent sa recharge par 2, 3 ou 4. Voir [Boutique et améliorations](Shop-and-Upgrades).
 - 3 plumes, dispersion de 15 degrés, 100 ms entre chaque plume, 5.0 de dégâts par plume.
 - Améliorations (chacune exige la précédente) :
   - `phoenix_super_feathers` : 5 plumes au lieu de 3, coût 12000.
@@ -199,6 +204,7 @@ Capacité : [Plumes du Phénix](Ability-Phoenix-Feathers). Le bouton spécial ti
 ## Habilidad
 Habilidad: [Plumas del Fénix](Ability-Phoenix-Feathers). El botón especial dispara 3 plumas.
 - Enfriamiento: 15000 ms.
+- Las mejoras de enfriamiento generales (`vortex_cooldown_half` ×2, `cooldown_x3` ×3, `cooldown_x4` ×4) también se aplican a esta habilidad y dividen su enfriamiento entre 2, 3 o 4. Ver [Tienda y mejoras](Shop-and-Upgrades).
 - 3 plumas, dispersión de 15 grados, 100 ms entre plumas, 5.0 de daño por pluma.
 - Mejoras (cada una exige la anterior):
   - `phoenix_super_feathers`: 5 plumas en lugar de 3, coste 12000.
