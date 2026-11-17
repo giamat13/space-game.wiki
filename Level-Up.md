@@ -4,22 +4,22 @@
 
 ## הסף לעלייה
 
-הסף תלוי אם השלב הנוכחי קטן מ-`startingLevel` של הספינה:
+הסף תלוי אם השלב הנוכחי קטן מ-`unlockLevel` של הספינה (שלב הפתיחה שלה):
 
 | מצב | ניקוד נדרש לשלב הבא |
 |---|---|
-| שלב נמוך מ-`startingLevel` ("שלבי חימום") | **50** נקודות |
-| מעל `startingLevel` | **1000** נקודות |
+| שלב נמוך מ-`unlockLevel` ("שלבי חימום") | **50** נקודות |
+| מ-`unlockLevel` ומעלה | **1000** נקודות |
 
-`startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. לכל ספינה:
+שלבי החימום של כל ספינה:
 
-| ספינה | `unlockLevel` | `startingLevel` |
-|---|---|---|
-| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 | 1 |
-| [Phoenix](Ship-Phoenix) | 3 | 2 |
-| [Vortex](Ship-Vortex) | 5 | 3 |
-| [Joker](Ship-Joker) | 10 | 6 |
-| [Baby Dragon](Ship-Dragon) | 25 | 16 |
+| ספינה | `unlockLevel` (שלבי החימום מסתיימים בו) |
+|---|---|
+| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (אין שלבי חימום) |
+| [Phoenix](Ship-Phoenix) | 3 |
+| [Vortex](Ship-Vortex) | 5 |
+| [Joker](Ship-Joker) | 10 |
+| [Baby Dragon](Ship-Dragon) | 25 |
 
 הניקוד הנדרש מחושב כ-`lastLevelScore + threshold`, כך שאין "פספוס" של שלבים. ניקוד שמגיע מבוס לא נספר לעליית שלב (ראו [Mech-Boss-Rewards](Mech-Boss-Rewards)).
 
@@ -43,22 +43,22 @@ Level-up is checked every frame in the function `handleLevelUp()` (`js/main.js`)
 
 ## The threshold
 
-The threshold depends on whether the current level is below the ship's `startingLevel`:
+The threshold depends on whether the current level is below the ship's `unlockLevel` (its unlock level):
 
 | Mode | Points needed for the next level |
 |---|---|
-| Level below `startingLevel` ("warm-up levels") | **50** points |
-| Above `startingLevel` | **1000** points |
+| Level below `unlockLevel` ("warm-up levels") | **50** points |
+| From `unlockLevel` up | **1000** points |
 
-`startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. For each ship:
+Warm-up levels for each ship:
 
-| Ship | `unlockLevel` | `startingLevel` |
-|---|---|---|
-| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 | 1 |
-| [Phoenix](Ship-Phoenix) | 3 | 2 |
-| [Vortex](Ship-Vortex) | 5 | 3 |
-| [Joker](Ship-Joker) | 10 | 6 |
-| [Baby Dragon](Ship-Dragon) | 25 | 16 |
+| Ship | `unlockLevel` (warm-up levels end at it) |
+|---|---|
+| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (no warm-up levels) |
+| [Phoenix](Ship-Phoenix) | 3 |
+| [Vortex](Ship-Vortex) | 5 |
+| [Joker](Ship-Joker) | 10 |
+| [Baby Dragon](Ship-Dragon) | 25 |
 
 The points needed are computed as `lastLevelScore + threshold`, so no level is ever skipped. Points from a boss do not count towards a level-up ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 
@@ -82,22 +82,22 @@ The points needed are computed as `lastLevelScore + threshold`, so no level is e
 
 ## عتبة الرفع
 
-تعتمد العتبة على كون المستوى الحالي أقل من `startingLevel` الخاص بالسفينة أم لا:
+تعتمد العتبة على كون المستوى الحالي أقل من `unlockLevel` الخاص بالسفينة (مستوى فتحها) أم لا:
 
 | الوضع | النقاط المطلوبة للمستوى التالي |
 |---|---|
-| مستوى أدنى من `startingLevel` ("مستويات الإحماء") | **50** نقطة |
-| أعلى من `startingLevel` | **1000** نقطة |
+| مستوى أدنى من `unlockLevel` ("مستويات الإحماء") | **50** نقطة |
+| من `unlockLevel` فما فوق | **1000** نقطة |
 
-`startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. لكل سفينة:
+مستويات الإحماء لكل سفينة:
 
-| السفينة | `unlockLevel` | `startingLevel` |
-|---|---|---|
-| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 | 1 |
-| [Phoenix](Ship-Phoenix) | 3 | 2 |
-| [Vortex](Ship-Vortex) | 5 | 3 |
-| [Joker](Ship-Joker) | 10 | 6 |
-| [Baby Dragon](Ship-Dragon) | 25 | 16 |
+| السفينة | `unlockLevel` (تنتهي عنده مستويات الإحماء) |
+|---|---|
+| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (لا توجد مستويات إحماء) |
+| [Phoenix](Ship-Phoenix) | 3 |
+| [Vortex](Ship-Vortex) | 5 |
+| [Joker](Ship-Joker) | 10 |
+| [Baby Dragon](Ship-Dragon) | 25 |
 
 تُحسب النقاط المطلوبة كـ `lastLevelScore + threshold`، لذا لا يُفوَّت أي مستوى. لا تُحتسب النقاط القادمة من الزعيم نحو رفع المستوى ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 
@@ -121,22 +121,22 @@ The points needed are computed as `lastLevelScore + threshold`, so no level is e
 
 ## Порог
 
-Порог зависит от того, ниже ли текущий уровень `startingLevel` корабля:
+Порог зависит от того, ниже ли текущий уровень `unlockLevel` корабля (уровень его открытия):
 
 | Режим | Очки для следующего уровня |
 |---|---|
-| Уровень ниже `startingLevel` («разминочные уровни») | **50** очков |
-| Выше `startingLevel` | **1000** очков |
+| Уровень ниже `unlockLevel` («разминочные уровни») | **50** очков |
+| С `unlockLevel` и выше | **1000** очков |
 
-`startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. Для каждого корабля:
+Разминочные уровни каждого корабля:
 
-| Корабль | `unlockLevel` | `startingLevel` |
-|---|---|---|
-| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 | 1 |
-| [Phoenix](Ship-Phoenix) | 3 | 2 |
-| [Vortex](Ship-Vortex) | 5 | 3 |
-| [Joker](Ship-Joker) | 10 | 6 |
-| [Baby Dragon](Ship-Dragon) | 25 | 16 |
+| Корабль | `unlockLevel` (на нём заканчиваются разминочные уровни) |
+|---|---|
+| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (разминочных уровней нет) |
+| [Phoenix](Ship-Phoenix) | 3 |
+| [Vortex](Ship-Vortex) | 5 |
+| [Joker](Ship-Joker) | 10 |
+| [Baby Dragon](Ship-Dragon) | 25 |
 
 Нужные очки считаются как `lastLevelScore + threshold`, поэтому ни один уровень не «пропускается». Очки от босса не учитываются для повышения уровня ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 
@@ -160,22 +160,22 @@ Le passage de niveau est vérifié à chaque image dans la fonction `handleLevel
 
 ## Le seuil
 
-Le seuil dépend de la question de savoir si le niveau actuel est inférieur au `startingLevel` du vaisseau :
+Le seuil dépend de la question de savoir si le niveau actuel est inférieur à l'`unlockLevel` du vaisseau (son niveau de déblocage) :
 
 | Mode | Points nécessaires pour le niveau suivant |
 |---|---|
-| Niveau inférieur au `startingLevel` (« niveaux d'échauffement ») | **50** points |
-| Au-dessus du `startingLevel` | **1000** points |
+| Niveau inférieur à `unlockLevel` (« niveaux d'échauffement ») | **50** points |
+| À partir de `unlockLevel` | **1000** points |
 
-`startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. Pour chaque vaisseau :
+Niveaux d'échauffement de chaque vaisseau :
 
-| Vaisseau | `unlockLevel` | `startingLevel` |
-|---|---|---|
-| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 | 1 |
-| [Phoenix](Ship-Phoenix) | 3 | 2 |
-| [Vortex](Ship-Vortex) | 5 | 3 |
-| [Joker](Ship-Joker) | 10 | 6 |
-| [Baby Dragon](Ship-Dragon) | 25 | 16 |
+| Vaisseau | `unlockLevel` (où s'arrêtent les niveaux d'échauffement) |
+|---|---|
+| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (aucun niveau d'échauffement) |
+| [Phoenix](Ship-Phoenix) | 3 |
+| [Vortex](Ship-Vortex) | 5 |
+| [Joker](Ship-Joker) | 10 |
+| [Baby Dragon](Ship-Dragon) | 25 |
 
 Les points nécessaires sont calculés comme `lastLevelScore + threshold`, donc aucun niveau n'est sauté. Les points venant d'un boss ne comptent pas pour le passage de niveau ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 
@@ -199,22 +199,22 @@ La subida de nivel se comprueba en cada fotograma en la función `handleLevelUp(
 
 ## El umbral
 
-El umbral depende de si el nivel actual es menor que el `startingLevel` de la nave:
+El umbral depende de si el nivel actual es menor que el `unlockLevel` de la nave (su nivel de desbloqueo):
 
 | Modo | Puntos necesarios para el siguiente nivel |
 |---|---|
-| Nivel menor que `startingLevel` ("niveles de calentamiento") | **50** puntos |
-| Por encima de `startingLevel` | **1000** puntos |
+| Nivel menor que `unlockLevel` ("niveles de calentamiento") | **50** puntos |
+| Desde `unlockLevel` en adelante | **1000** puntos |
 
-`startingLevel` = `max(1, unlockLevel − ceil(unlockLevel / 3))`. Para cada nave:
+Niveles de calentamiento de cada nave:
 
-| Nave | `unlockLevel` | `startingLevel` |
-|---|---|---|
-| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 | 1 |
-| [Phoenix](Ship-Phoenix) | 3 | 2 |
-| [Vortex](Ship-Vortex) | 5 | 3 |
-| [Joker](Ship-Joker) | 10 | 6 |
-| [Baby Dragon](Ship-Dragon) | 25 | 16 |
+| Nave | `unlockLevel` (donde terminan los niveles de calentamiento) |
+|---|---|
+| [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (sin niveles de calentamiento) |
+| [Phoenix](Ship-Phoenix) | 3 |
+| [Vortex](Ship-Vortex) | 5 |
+| [Joker](Ship-Joker) | 10 |
+| [Baby Dragon](Ship-Dragon) | 25 |
 
 Los puntos necesarios se calculan como `lastLevelScore + threshold`, así que ningún nivel se salta. Los puntos de un jefe no cuentan para la subida de nivel ([Mech-Boss-Rewards](Mech-Boss-Rewards)).
 

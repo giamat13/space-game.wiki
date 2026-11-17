@@ -15,7 +15,7 @@
 
 ## איך פותחים
 - מביסים את הבוס התאומים (שלב 25) בפעם הראשונה. החללית ניתנת כפרס (`unlockBoss: twins`).
-- שלב 25 (`unlockLevel: 25`) משמש כשלב ההתחלה של משחק עם החללית.
+- שלב 25 (`unlockLevel: 25`) הוא השלב שבו נגמרים שלבי החימום של החללית.
 
 ## יכולת
 - אינפרנו דרגון: 10 שניות בלתי פגיע, 32 להבות במהירות 18 ± 3, נזק 15 כל אחת. בבוס: 5% מה-HP המקסימלי.
@@ -47,7 +47,7 @@
 
 ## How to unlock
 - Defeat the Twins boss (level 25) for the first time. The ship is given as a reward (`unlockBoss: twins`).
-- Level 25 (`unlockLevel: 25`) is the starting level of a run with this ship.
+- Level 25 (`unlockLevel: 25`) is where this ship's warm-up levels end.
 
 ## Ability
 - Dragon Inferno: 10 seconds of invincibility, 32 flames at speed 18 ± 3, 15 damage each. On a boss: 5% of max HP.
@@ -79,7 +79,7 @@
 
 ## كيف تفتحها
 - هزيمة الزعيم التوأم (المرحلة 25) لأول مرة. تُمنح السفينة كجائزة (`unlockBoss: twins`).
-- المرحلة 25 (`unlockLevel: 25`) هي مرحلة البداية في جولة بهذه السفينة.
+- المرحلة 25 (`unlockLevel: 25`) هي المرحلة التي تنتهي عندها مستويات الإحماء لهذه السفينة.
 
 ## القدرة
 - جحيم التنين: 10 ثوانٍ من المناعة، 32 لهبًا بسرعة 18 ± 3، ضرر 15 لكل منها. على الزعيم: 5% من أقصى صحته.
@@ -111,7 +111,7 @@
 
 ## Как открыть
 - Победить босса Близнецы (уровень 25) в первый раз. Корабль выдаётся наградой (`unlockBoss: twins`).
-- Уровень 25 (`unlockLevel: 25`) — стартовый уровень забега на этом корабле.
+- Уровень 25 (`unlockLevel: 25`) — уровень, на котором заканчиваются разминочные уровни этого корабля.
 
 ## Способность
 - Инферно Дракона: 10 секунд неуязвимости, 32 пламени со скоростью 18 ± 3, урон 15 каждое. По боссу: 5% от макс. HP.
@@ -143,7 +143,7 @@
 
 ## Comment le débloquer
 - Battre le boss Jumeaux (niveau 25) pour la première fois. Le vaisseau est donné en récompense (`unlockBoss: twins`).
-- Le niveau 25 (`unlockLevel: 25`) est le niveau de départ d'une partie avec ce vaisseau.
+- Le niveau 25 (`unlockLevel: 25`) est le niveau où se terminent les niveaux d'échauffement de ce vaisseau.
 
 ## Capacité
 - Inferno du Dragon : 10 secondes d'invincibilité, 32 flammes à la vitesse 18 ± 3, 15 dégâts chacune. Sur un boss : 5 % de ses PV max.
@@ -175,7 +175,7 @@
 
 ## Cómo desbloquearla
 - Derrotar al jefe Gemelos (nivel 25) por primera vez. La nave se entrega como recompensa (`unlockBoss: twins`).
-- El nivel 25 (`unlockLevel: 25`) es el nivel inicial de una partida con esta nave.
+- El nivel 25 (`unlockLevel: 25`) es el nivel en el que terminan los niveles de calentamiento de esta nave.
 
 ## Habilidad
 - Infierno del Dragón: 10 segundos de invencibilidad, 32 llamas a velocidad 18 ± 3, 15 de daño cada una. En un jefe: 5 % de su vida máx.
