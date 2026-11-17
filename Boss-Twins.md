@@ -13,7 +13,7 @@
 | גודל | 250 × 112 px |
 | מכפיל HP | ×1 |
 | הפסקה בסיסית בין התקפות | 1500 ms |
-| פרס | [ספינת שנהב](Ship-Ivory) |
+| פרס | [ספינת BABY DRAGON שנהב](Ship-Ivory) |
 
 ## פאזות
 - פאזה 1 (מעל 66% HP): `cross`, `swap`, `cross`, `snipe`
@@ -47,7 +47,7 @@
 | Size | 250 × 112 px |
 | HP factor | ×1 |
 | Base pause between attacks | 1500 ms |
-| Reward | [Ivory ship](Ship-Ivory) |
+| Reward | [BABY DRAGON Ivory ship](Ship-Ivory) |
 
 ## Phases
 - Phase 1 (above 66% HP): `cross`, `swap`, `cross`, `snipe`
@@ -81,7 +81,7 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 | الحجم | 250 × 112 بكسل |
 | معامل الصحة | ×1 |
 | الوقفة الأساسية بين الهجمات | 1500 ms |
-| المكافأة | [سفينة العاج](Ship-Ivory) |
+| المكافأة | [سفينة BABY DRAGON العاج](Ship-Ivory) |
 
 ## الأطوار
 - الطور 1 (فوق 66% من الصحة): `cross`، `swap`، `cross`، `snipe`
@@ -115,7 +115,7 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 | Размер | 250 × 112 px |
 | Множитель HP | ×1 |
 | Базовая пауза между атаками | 1500 ms |
-| Награда | [Корабль «Слоновая кость»](Ship-Ivory) |
+| Награда | [Корабль «BABY DRAGON Слоновая кость»](Ship-Ivory) |
 
 ## Фазы
 - Фаза 1 (выше 66% HP): `cross`, `swap`, `cross`, `snipe`
@@ -149,7 +149,7 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 | Taille | 250 × 112 px |
 | Multiplicateur de PV | ×1 |
 | Pause de base entre attaques | 1500 ms |
-| Récompense | [Vaisseau Ivoire](Ship-Ivory) |
+| Récompense | [Vaisseau BABY DRAGON Ivoire](Ship-Ivory) |
 
 ## Phases
 - Phase 1 (au-dessus de 66 % de PV) : `cross`, `swap`, `cross`, `snipe`
@@ -183,7 +183,7 @@ Le boss est formé de deux corps. À chaque instant, un seul brille, et seul cel
 | Tamaño | 250 × 112 px |
 | Factor de HP | ×1 |
 | Pausa base entre ataques | 1500 ms |
-| Recompensa | [Nave Marfil](Ship-Ivory) |
+| Recompensa | [Nave BABY DRAGON Marfil](Ship-Ivory) |
 
 ## Fases
 - Fase 1 (por encima del 66 % de HP): `cross`, `swap`, `cross`, `snipe`

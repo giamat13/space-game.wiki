@@ -1,4 +1,4 @@
-# שנהב
+# BABY DRAGON שנהב
 
 > חללית לבנה-שנהב עם שן מגן. שן עומדת מול הספינה, סופגת פגיעות ומחזקת את הירי.
 
@@ -20,14 +20,14 @@
 - קירור: 30000 ms. שדרוגי הקירור הכלליים ([חנות ושדרוגים](Shop-and-Upgrades)) חלים גם עליה.
 
 ## הערות
-- מול בוס, ה-HP שלו גדל לפי עוצמת החללית (נזק × קצב ירי): לשנהב 7.2.
+- מול בוס, ה-HP שלו גדל לפי עוצמת החללית (נזק × קצב ירי): לBABY DRAGON שנהב 7.2.
 
 ## קישורים
 [ניבי התאומים](Boss-Twins) · [חנות ושדרוגים](Shop-and-Upgrades)
 
 ---
 
-# Ivory
+# BABY DRAGON Ivory
 
 > A pale ivory ship with a tooth shield. A tooth stands in front of the ship, takes the hits and boosts its shots.
 
@@ -49,14 +49,14 @@
 - Cooldown: 30000 ms. The general cooldown upgrades ([Shop and Upgrades](Shop-and-Upgrades)) apply to it too.
 
 ## Notes
-- Against a boss, its HP scales with the ship's power (damage × fire rate): 7.2 for Ivory.
+- Against a boss, its HP scales with the ship's power (damage × fire rate): 7.2 for BABY DRAGON Ivory.
 
 ## Links
 [Twin Fangs](Boss-Twins) · [Shop and Upgrades](Shop-and-Upgrades)
 
 ---
 
-# العاج
+# BABY DRAGON العاج
 
 > سفينة عاجية فاتحة بدرع من سن. سن تقف أمام السفينة تمتص الضربات وتعزز الطلقات.
 
@@ -85,7 +85,7 @@
 
 ---
 
-# Слоновая кость
+# BABY DRAGON Слоновая кость
 
 > Бледно-слоновый корабль с зубным щитом. Зуб стоит перед кораблём, принимает удары и усиливает выстрелы.
 
@@ -114,7 +114,7 @@
 
 ---
 
-# Ivoire
+# BABY DRAGON Ivoire
 
 > Un vaisseau ivoire doté d’un bouclier-dent. Une dent se dresse devant le vaisseau, encaisse les coups et renforce les tirs.
 
@@ -136,14 +136,14 @@
 - Recharge : 30000 ms. Les améliorations de recharge générales ([Boutique et améliorations](Shop-and-Upgrades)) s’appliquent aussi.
 
 ## Remarques
-- Face à un boss, ses PV augmentent avec la puissance du vaisseau (dégâts × cadence) : 7,2 pour Ivoire.
+- Face à un boss, ses PV augmentent avec la puissance du vaisseau (dégâts × cadence) : 7,2 pour BABY DRAGON Ivoire.
 
 ## Liens
 [Crocs Jumeaux](Boss-Twins) · [Boutique et améliorations](Shop-and-Upgrades)
 
 ---
 
-# Marfil
+# BABY DRAGON Marfil
 
 > Una nave de marfil con escudo de diente. Un diente se planta delante de la nave, recibe los golpes y potencia los disparos.
 
@@ -165,7 +165,7 @@
 - Enfriamiento: 30000 ms. Las mejoras de enfriamiento generales ([Tienda y mejoras](Shop-and-Upgrades)) también le afectan.
 
 ## Notas
-- Contra un jefe, su vida escala con el poder de la nave (daño × cadencia): 7.2 para Marfil.
+- Contra un jefe, su vida escala con el poder de la nave (daño × cadencia): 7.2 para BABY DRAGON Marfil.
 
 ## Enlaces
 [Colmillos Gemelos](Boss-Twins) · [Tienda y mejoras](Shop-and-Upgrades)

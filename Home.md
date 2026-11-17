@@ -35,7 +35,7 @@
 | [Phoenix](Ship-Phoenix) | להגיע לשלב 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | להגיע לשלב 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | לנצח את [הליצן](Boss-Joker) בשלב 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Ivory](Ship-Ivory) | לנצח את [ניבי התאומים](Boss-Twins) בשלב 15 | [שן המגן](Ship-Ivory) |
+| [BABY DRAGON Ivory](Ship-Ivory) | לנצח את [ניבי התאומים](Boss-Twins) בשלב 15 | [שן המגן](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | להגיע לשלב 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="he-enemies"></a>
@@ -72,7 +72,7 @@
 | 3 | [Phoenix](Boss-Phoenix) | בוס ספינה |
 | 5 | [Vortex](Boss-Vortex) | בוס ספינה |
 | 10 | [Joker](Boss-Joker) | בוס ספינה |
-| 15 | [Twins](Boss-Twins) | רגיל · פרס: [שנהב](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | רגיל · פרס: [BABY DRAGON שנהב](Ship-Ivory) |
 | 50 | [Cubeking](Boss-Cubeking) | רגיל |
 | 75 | [Hive](Boss-Hive) | רגיל |
 | 100 | [Dreadnought](Boss-Dreadnought) | אבן דרך |
@@ -175,7 +175,7 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Phoenix](Ship-Phoenix) | Reach level 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | Reach level 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | Beat [The Jester](Boss-Joker) at level 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Ivory](Ship-Ivory) | Beat [Twin Fangs](Boss-Twins) at level 15 | [Tooth Shield](Ship-Ivory) |
+| [BABY DRAGON Ivory](Ship-Ivory) | Beat [Twin Fangs](Boss-Twins) at level 15 | [Tooth Shield](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | Reach level 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="en-enemies"></a>
@@ -212,7 +212,7 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | 3 | [Phoenix](Boss-Phoenix) | Ship boss |
 | 5 | [Vortex](Boss-Vortex) | Ship boss |
 | 10 | [Joker](Boss-Joker) | Ship boss |
-| 15 | [Twins](Boss-Twins) | Regular · reward: [Ivory](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | Regular · reward: [BABY DRAGON Ivory](Ship-Ivory) |
 | 50 | [Cubeking](Boss-Cubeking) | Regular |
 | 75 | [Hive](Boss-Hive) | Regular |
 | 100 | [Dreadnought](Boss-Dreadnought) | Milestone |
@@ -315,7 +315,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Phoenix](Ship-Phoenix) | الوصول إلى المرحلة 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | الوصول إلى المرحلة 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | هزيمة [المهرج](Boss-Joker) في المرحلة 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Ivory](Ship-Ivory) | هزيمة [النابان التوأمان](Boss-Twins) في المرحلة 15 | [درع السن](Ship-Ivory) |
+| [BABY DRAGON Ivory](Ship-Ivory) | هزيمة [النابان التوأمان](Boss-Twins) في المرحلة 15 | [درع السن](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | الوصول إلى المرحلة 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="ar-enemies"></a>
@@ -352,7 +352,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | 3 | [Phoenix](Boss-Phoenix) | زعيم سفينة |
 | 5 | [Vortex](Boss-Vortex) | زعيم سفينة |
 | 10 | [Joker](Boss-Joker) | زعيم سفينة |
-| 15 | [Twins](Boss-Twins) | عادي · المكافأة: [العاج](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | عادي · المكافأة: [BABY DRAGON العاج](Ship-Ivory) |
 | 50 | [Cubeking](Boss-Cubeking) | عادي |
 | 75 | [Hive](Boss-Hive) | عادي |
 | 100 | [Dreadnought](Boss-Dreadnought) | مرحلي |
@@ -455,7 +455,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Phoenix](Ship-Phoenix) | Дойти до уровня 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | Дойти до уровня 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | Победить [Шута](Boss-Joker) на уровне 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Ivory](Ship-Ivory) | Победить [Клыки-Близнецы](Boss-Twins) на уровне 15 | [Зуб-щит](Ship-Ivory) |
+| [BABY DRAGON Ivory](Ship-Ivory) | Победить [Клыки-Близнецы](Boss-Twins) на уровне 15 | [Зуб-щит](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | Дойти до уровня 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="ru-enemies"></a>
@@ -492,7 +492,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | 3 | [Phoenix](Boss-Phoenix) | Босс корабля |
 | 5 | [Vortex](Boss-Vortex) | Босс корабля |
 | 10 | [Joker](Boss-Joker) | Босс корабля |
-| 15 | [Twins](Boss-Twins) | Обычный · награда: [Слоновая кость](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | Обычный · награда: [BABY DRAGON Слоновая кость](Ship-Ivory) |
 | 50 | [Cubeking](Boss-Cubeking) | Обычный |
 | 75 | [Hive](Boss-Hive) | Обычный |
 | 100 | [Dreadnought](Boss-Dreadnought) | Веха |
@@ -595,7 +595,7 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | [Phoenix](Ship-Phoenix) | Atteindre le niveau 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | Atteindre le niveau 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | Vaincre [Le Bouffon](Boss-Joker) au niveau 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Ivory](Ship-Ivory) | Vaincre [Crocs Jumeaux](Boss-Twins) au niveau 15 | [Bouclier-dent](Ship-Ivory) |
+| [BABY DRAGON Ivory](Ship-Ivory) | Vaincre [Crocs Jumeaux](Boss-Twins) au niveau 15 | [Bouclier-dent](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | Atteindre le niveau 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="fr-enemies"></a>
@@ -632,7 +632,7 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | 3 | [Phoenix](Boss-Phoenix) | Boss de vaisseau |
 | 5 | [Vortex](Boss-Vortex) | Boss de vaisseau |
 | 10 | [Joker](Boss-Joker) | Boss de vaisseau |
-| 15 | [Twins](Boss-Twins) | Régulier · récompense : [Ivoire](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | Régulier · récompense : [BABY DRAGON Ivoire](Ship-Ivory) |
 | 50 | [Cubeking](Boss-Cubeking) | Régulier |
 | 75 | [Hive](Boss-Hive) | Régulier |
 | 100 | [Dreadnought](Boss-Dreadnought) | Jalon |
@@ -735,7 +735,7 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | [Phoenix](Ship-Phoenix) | Llegar al nivel 3 | [Phoenix Feathers](Ability-Phoenix-Feathers) |
 | [Vortex](Ship-Vortex) | Llegar al nivel 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | Derrotar a [El Bufón](Boss-Joker) en el nivel 10 | [Joker Chaos](Ability-Joker-Chaos) |
-| [Ivory](Ship-Ivory) | Derrotar a [Colmillos Gemelos](Boss-Twins) en el nivel 15 | [Escudo-diente](Ship-Ivory) |
+| [BABY DRAGON Ivory](Ship-Ivory) | Derrotar a [Colmillos Gemelos](Boss-Twins) en el nivel 15 | [Escudo-diente](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | Llegar al nivel 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
 
 <a name="es-enemies"></a>
@@ -772,7 +772,7 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | 3 | [Phoenix](Boss-Phoenix) | Jefe de nave |
 | 5 | [Vortex](Boss-Vortex) | Jefe de nave |
 | 10 | [Joker](Boss-Joker) | Jefe de nave |
-| 15 | [Twins](Boss-Twins) | Normal · recompensa: [Marfil](Ship-Ivory) |
+| 15 | [Twins](Boss-Twins) | Normal · recompensa: [BABY DRAGON Marfil](Ship-Ivory) |
 | 50 | [Cubeking](Boss-Cubeking) | Normal |
 | 75 | [Hive](Boss-Hive) | Normal |
 | 100 | [Dreadnought](Boss-Dreadnought) | Hito |

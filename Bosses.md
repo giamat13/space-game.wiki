@@ -25,7 +25,7 @@
 | 3 | [עוף החול המאפיר](Boss-Phoenix) |
 | 5 | [מערבולת הזעם](Boss-Vortex) |
 | 10 | [הליצן](Boss-Joker) |
-| 15 | [ניבי התאומים](Boss-Twins) · פרס: [שנהב](Ship-Ivory) |
+| 15 | [ניבי התאומים](Boss-Twins) · פרס: [BABY DRAGON שנהב](Ship-Ivory) |
 | 50 | [מלך הקוביות](Boss-Cubeking) |
 | 75 | [מלכת הכוורת](Boss-Hive) |
 | 125 | [המבצר](Boss-Bulwark) |
@@ -92,7 +92,7 @@
 | 3 | [Ashen Phoenix](Boss-Phoenix) |
 | 5 | [Maelstrom](Boss-Vortex) |
 | 10 | [The Jester](Boss-Joker) |
-| 15 | [Twin Fangs](Boss-Twins) · reward: [Ivory](Ship-Ivory) |
+| 15 | [Twin Fangs](Boss-Twins) · reward: [BABY DRAGON Ivory](Ship-Ivory) |
 | 50 | [Cube King](Boss-Cubeking) |
 | 75 | [Hive Queen](Boss-Hive) |
 | 125 | [Bulwark](Boss-Bulwark) |
@@ -159,7 +159,7 @@
 | 3 | [العنقاء الرمادية](Boss-Phoenix) |
 | 5 | [الدوامة الهائجة](Boss-Vortex) |
 | 10 | [المهرج](Boss-Joker) |
-| 15 | [النابان التوأمان](Boss-Twins) · المكافأة: [العاج](Ship-Ivory) |
+| 15 | [النابان التوأمان](Boss-Twins) · المكافأة: [BABY DRAGON العاج](Ship-Ivory) |
 | 50 | [ملك المكعبات](Boss-Cubeking) |
 | 75 | [ملكة الخلية](Boss-Hive) |
 | 125 | [الحصن](Boss-Bulwark) |
@@ -226,7 +226,7 @@
 | 3 | [Пепельный Феникс](Boss-Phoenix) |
 | 5 | [Мальстрём](Boss-Vortex) |
 | 10 | [Шут](Boss-Joker) |
-| 15 | [Клыки-Близнецы](Boss-Twins) · награда: [Слоновая кость](Ship-Ivory) |
+| 15 | [Клыки-Близнецы](Boss-Twins) · награда: [BABY DRAGON Слоновая кость](Ship-Ivory) |
 | 50 | [Король Кубов](Boss-Cubeking) |
 | 75 | [Королева Улья](Boss-Hive) |
 | 125 | [Бастион](Boss-Bulwark) |
@@ -293,7 +293,7 @@
 | 3 | [Phénix de Cendre](Boss-Phoenix) |
 | 5 | [Maelström](Boss-Vortex) |
 | 10 | [Le Bouffon](Boss-Joker) |
-| 15 | [Crocs Jumeaux](Boss-Twins) · récompense : [Ivoire](Ship-Ivory) |
+| 15 | [Crocs Jumeaux](Boss-Twins) · récompense : [BABY DRAGON Ivoire](Ship-Ivory) |
 | 50 | [Roi des Cubes](Boss-Cubeking) |
 | 75 | [Reine de la Ruche](Boss-Hive) |
 | 125 | [Rempart](Boss-Bulwark) |
@@ -360,7 +360,7 @@
 | 3 | [Fénix de Ceniza](Boss-Phoenix) |
 | 5 | [Maelstrom](Boss-Vortex) |
 | 10 | [El Bufón](Boss-Joker) |
-| 15 | [Colmillos Gemelos](Boss-Twins) · recompensa: [Marfil](Ship-Ivory) |
+| 15 | [Colmillos Gemelos](Boss-Twins) · recompensa: [BABY DRAGON Marfil](Ship-Ivory) |
 | 50 | [Rey de los Cubos](Boss-Cubeking) |
 | 75 | [Reina de la Colmena](Boss-Hive) |
 | 125 | [Baluarte](Boss-Bulwark) |
