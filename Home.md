@@ -6,6 +6,10 @@
 
 **קפיצה לשפה:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
 
+**ניווט בעמוד:** [התחלה](#he-start) · [ספינות](#he-ships) · [יריבים](#he-enemies) · [בוסים](#he-bosses) · [מכניקות](#he-mechanics) · [מוטציות](#he-mutations) · [חשבון](#he-account)
+
+<a name="he-start"></a>
+
 ## 🚀 התחילו כאן
 
 | דף | מה תמצאו |
@@ -19,6 +23,8 @@
 | [Pickups](Pickups) | מה אוספים ומה זה נותן |
 | [Shop and Upgrades](Shop-and-Upgrades) | חנות, שדרוגים וספינות |
 
+<a name="he-ships"></a>
+
 ## 🛸 ספינות לפי סדר פתיחה
 
 | ספינה | איך נפתחת | יכולת מיוחדת |
@@ -30,6 +36,8 @@
 | [Vortex](Ship-Vortex) | להגיע לשלב 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | להגיע לשלב 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Dragon](Ship-Dragon) | לנצח את [Twins](Boss-Twins) בשלב 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+
+<a name="he-enemies"></a>
 
 ## 👾 יריבים לפי שלב
 
@@ -53,6 +61,8 @@
 | 850 | [Wraith](Enemy-Wraith) |
 
 [Shard](Enemy-Shard) נוצר מ-Splitter, ו-[Fighter](Enemy-Fighter) נוצר מ-Carrier. פירוט מלא: [Enemies](Enemies).
+
+<a name="he-bosses"></a>
 
 ## 👹 בוסים לפי שלב
 
@@ -91,6 +101,8 @@
 
 אחרי שלב 1000 בוס אבן דרך מופיע כל 250 שלבים. אחרי 25 הבוסים הרגילים הסבב מתחיל מחדש בגרסה מוגברת. פירוט מלא: [Bosses](Bosses).
 
+<a name="he-mechanics"></a>
+
 ## 🧩 מכניקות לפי נושא
 
 **👹 בוסים:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
@@ -99,9 +111,13 @@
 
 **💰 אוספים, ריפוי ומטבעות:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
+<a name="he-mutations"></a>
+
 ## 🧬 מוטציות של בוסים
 
 טריקים שבוסים מדורגים לוקחים. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+<a name="he-account"></a>
 
 ## ⚙️ חשבון, מצבים ופיתוח
 
@@ -115,6 +131,8 @@
 - [Deployment](Deployment) — פריסה
 - [Contributing](Contributing) — איך לתרום
 
+[⬆ לתחילת העמוד](#lang-he)
+
 ---
 
 <a name="lang-en"></a>
@@ -124,6 +142,10 @@
 The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Every page exists in six languages.
 
 **Jump to language:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
+
+**On this page:** [Start](#en-start) · [Ships](#en-ships) · [Enemies](#en-enemies) · [Bosses](#en-bosses) · [Mechanics](#en-mechanics) · [Mutations](#en-mutations) · [Account](#en-account)
+
+<a name="en-start"></a>
 
 ## 🚀 Start here
 
@@ -138,6 +160,8 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Pickups](Pickups) | What you collect and what it does |
 | [Shop and Upgrades](Shop-and-Upgrades) | Shop, upgrades and ships |
 
+<a name="en-ships"></a>
+
 ## 🛸 Ships in unlock order
 
 | Ship | How to unlock | Special ability |
@@ -149,6 +173,8 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Vortex](Ship-Vortex) | Reach level 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | Reach level 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Dragon](Ship-Dragon) | Beat [Twins](Boss-Twins) at level 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+
+<a name="en-enemies"></a>
 
 ## 👾 Enemies by level
 
@@ -172,6 +198,8 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | 850 | [Wraith](Enemy-Wraith) |
 
 [Shard](Enemy-Shard) comes from Splitter, and [Fighter](Enemy-Fighter) comes from Carrier. Full list: [Enemies](Enemies).
+
+<a name="en-bosses"></a>
 
 ## 👹 Bosses by level
 
@@ -210,6 +238,8 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 
 After level 1000, a milestone boss appears every 250 levels. After the 25 regular bosses, the cycle restarts in an ascended form. Full list: [Bosses](Bosses).
 
+<a name="en-mechanics"></a>
+
 ## 🧩 Mechanics by topic
 
 **👹 Bosses:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
@@ -218,9 +248,13 @@ After level 1000, a milestone boss appears every 250 levels. After the 25 regula
 
 **💰 Pickups, healing and coins:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
+<a name="en-mutations"></a>
+
 ## 🧬 Boss mutations
 
 Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+<a name="en-account"></a>
 
 ## ⚙️ Account, modes and development
 
@@ -234,6 +268,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 - [Deployment](Deployment) — Deployment
 - [Contributing](Contributing) — How to contribute
 
+[⬆ Back to top](#lang-en)
+
 ---
 
 <a name="lang-ar"></a>
@@ -243,6 +279,10 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 الدليل الكامل للعبة **SPACE GAME**: السفن والأعداء والزعماء والميكانيكا. كل صفحة متوفرة بست لغات.
 
 **انتقل إلى اللغة:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
+
+**في هذه الصفحة:** [البداية](#ar-start) · [السفن](#ar-ships) · [الأعداء](#ar-enemies) · [الزعماء](#ar-bosses) · [الميكانيكا](#ar-mechanics) · [الطفرات](#ar-mutations) · [الحساب](#ar-account)
+
+<a name="ar-start"></a>
 
 ## 🚀 ابدأ من هنا
 
@@ -257,6 +297,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Pickups](Pickups) | ما تجمعه وفائدته |
 | [Shop and Upgrades](Shop-and-Upgrades) | المتجر والترقيات والسفن |
 
+<a name="ar-ships"></a>
+
 ## 🛸 السفن حسب ترتيب فتحها
 
 | السفينة | كيف تُفتح | القدرة الخاصة |
@@ -268,6 +310,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Vortex](Ship-Vortex) | الوصول إلى المرحلة 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | الوصول إلى المرحلة 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Dragon](Ship-Dragon) | هزيمة [Twins](Boss-Twins) في المرحلة 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+
+<a name="ar-enemies"></a>
 
 ## 👾 الأعداء حسب المرحلة
 
@@ -291,6 +335,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | 850 | [Wraith](Enemy-Wraith) |
 
 يظهر [Shard](Enemy-Shard) من Splitter، ويظهر [Fighter](Enemy-Fighter) من Carrier. القائمة الكاملة: [Enemies](Enemies).
+
+<a name="ar-bosses"></a>
 
 ## 👹 الزعماء حسب المرحلة
 
@@ -329,6 +375,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 
 بعد المرحلة 1000 يظهر زعيم مرحلي كل 250 مرحلة. بعد الزعماء العاديين الـ25 تبدأ الدورة من جديد في نسخة مُطوّرة. القائمة الكاملة: [Bosses](Bosses).
 
+<a name="ar-mechanics"></a>
+
 ## 🧩 الميكانيكا حسب الموضوع
 
 **👹 الزعماء:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
@@ -337,9 +385,13 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 
 **💰 الالتقاط والشفاء والعملات:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
+<a name="ar-mutations"></a>
+
 ## 🧬 طفرات الزعماء
 
 الحيل التي يستعيرها الزعماء المرتقون. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+<a name="ar-account"></a>
 
 ## ⚙️ الحساب والأوضاع والتطوير
 
@@ -353,6 +405,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 - [Deployment](Deployment) — النشر
 - [Contributing](Contributing) — كيف تساهم
 
+[⬆ العودة إلى الأعلى](#lang-ar)
+
 ---
 
 <a name="lang-ru"></a>
@@ -362,6 +416,10 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 Полное руководство по **SPACE GAME**: корабли, враги, боссы и механики. Каждая страница есть на шести языках.
 
 **Перейти к языку:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
+
+**На этой странице:** [Начало](#ru-start) · [Корабли](#ru-ships) · [Враги](#ru-enemies) · [Боссы](#ru-bosses) · [Механики](#ru-mechanics) · [Мутации](#ru-mutations) · [Аккаунт](#ru-account)
+
+<a name="ru-start"></a>
 
 ## 🚀 Начните здесь
 
@@ -376,6 +434,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Pickups](Pickups) | Что собирать и зачем |
 | [Shop and Upgrades](Shop-and-Upgrades) | Магазин, улучшения и корабли |
 
+<a name="ru-ships"></a>
+
 ## 🛸 Корабли в порядке открытия
 
 | Корабль | Как открыть | Особая способность |
@@ -387,6 +447,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Vortex](Ship-Vortex) | Дойти до уровня 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | Дойти до уровня 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Dragon](Ship-Dragon) | Победить [Twins](Boss-Twins) на уровне 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+
+<a name="ru-enemies"></a>
 
 ## 👾 Враги по уровню
 
@@ -410,6 +472,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | 850 | [Wraith](Enemy-Wraith) |
 
 [Shard](Enemy-Shard) появляется из Splitter, [Fighter](Enemy-Fighter) — из Carrier. Полный список: [Enemies](Enemies).
+
+<a name="ru-bosses"></a>
 
 ## 👹 Боссы по уровню
 
@@ -448,6 +512,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 
 После уровня 1000 босс-веха появляется каждые 250 уровней. После 25 обычных боссов цикл начинается заново в улучшенной версии. Полный список: [Bosses](Bosses).
 
+<a name="ru-mechanics"></a>
+
 ## 🧩 Механики по теме
 
 **👹 Боссы:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
@@ -456,9 +522,13 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 
 **💰 Подборы, лечение и монеты:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
+<a name="ru-mutations"></a>
+
 ## 🧬 Мутации боссов
 
 Приёмы, которые заимствуют боссы после повышения ранга. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+<a name="ru-account"></a>
 
 ## ⚙️ Аккаунт, режимы и разработка
 
@@ -472,6 +542,8 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 - [Deployment](Deployment) — Публикация
 - [Contributing](Contributing) — Как внести вклад
 
+[⬆ Наверх](#lang-ru)
+
 ---
 
 <a name="lang-fr"></a>
@@ -481,6 +553,10 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Chaque page existe en six langues.
 
 **Aller à la langue:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
+
+**Sur cette page :** [Début](#fr-start) · [Vaisseaux](#fr-ships) · [Ennemis](#fr-enemies) · [Boss](#fr-bosses) · [Mécaniques](#fr-mechanics) · [Mutations](#fr-mutations) · [Compte](#fr-account)
+
+<a name="fr-start"></a>
 
 ## 🚀 Commencez ici
 
@@ -495,6 +571,8 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | [Pickups](Pickups) | Ce que vous ramassez et à quoi ça sert |
 | [Shop and Upgrades](Shop-and-Upgrades) | Boutique, améliorations et vaisseaux |
 
+<a name="fr-ships"></a>
+
 ## 🛸 Vaisseaux dans l'ordre de déblocage
 
 | Vaisseau | Comment le débloquer | Capacité spéciale |
@@ -506,6 +584,8 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | [Vortex](Ship-Vortex) | Atteindre le niveau 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | Atteindre le niveau 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Dragon](Ship-Dragon) | Vaincre [Twins](Boss-Twins) au niveau 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+
+<a name="fr-enemies"></a>
 
 ## 👾 Ennemis par niveau
 
@@ -529,6 +609,8 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | 850 | [Wraith](Enemy-Wraith) |
 
 [Shard](Enemy-Shard) vient de Splitter, et [Fighter](Enemy-Fighter) de Carrier. Liste complète : [Enemies](Enemies).
+
+<a name="fr-bosses"></a>
 
 ## 👹 Boss par niveau
 
@@ -567,6 +649,8 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 
 Après le niveau 1000, un boss-jalon apparaît tous les 250 niveaux. Après les 25 boss réguliers, le cycle recommence en version améliorée. Liste complète : [Bosses](Bosses).
 
+<a name="fr-mechanics"></a>
+
 ## 🧩 Mécaniques par thème
 
 **👹 Boss :** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
@@ -575,9 +659,13 @@ Après le niveau 1000, un boss-jalon apparaît tous les 250 niveaux. Après les 
 
 **💰 Ramassages, soins et pièces :** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
+<a name="fr-mutations"></a>
+
 ## 🧬 Mutations des boss
 
 Les astuces que les boss améliorés empruntent. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+<a name="fr-account"></a>
 
 ## ⚙️ Compte, modes et développement
 
@@ -591,6 +679,8 @@ Les astuces que les boss améliorés empruntent. [Bricks](Mut-Bricks) · [Dusk](
 - [Deployment](Deployment) — Déploiement
 - [Contributing](Contributing) — Comment contribuer
 
+[⬆ Haut de page](#lang-fr)
+
 ---
 
 <a name="lang-es"></a>
@@ -600,6 +690,10 @@ Les astuces que les boss améliorés empruntent. [Bricks](Mut-Bricks) · [Dusk](
 La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada página existe en seis idiomas.
 
 **Ir al idioma:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
+
+**En esta página:** [Inicio](#es-start) · [Naves](#es-ships) · [Enemigos](#es-enemies) · [Jefes](#es-bosses) · [Mecánicas](#es-mechanics) · [Mutaciones](#es-mutations) · [Cuenta](#es-account)
+
+<a name="es-start"></a>
 
 ## 🚀 Empieza aquí
 
@@ -614,6 +708,8 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | [Pickups](Pickups) | Qué recoges y para qué sirve |
 | [Shop and Upgrades](Shop-and-Upgrades) | Tienda, mejoras y naves |
 
+<a name="es-ships"></a>
+
 ## 🛸 Naves en orden de desbloqueo
 
 | Nave | Cómo se desbloquea | Habilidad especial |
@@ -625,6 +721,8 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | [Vortex](Ship-Vortex) | Llegar al nivel 5 | [Vortex Laser](Ability-Vortex-Laser) |
 | [Joker](Ship-Joker) | Llegar al nivel 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Dragon](Ship-Dragon) | Derrotar a [Twins](Boss-Twins) en el nivel 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+
+<a name="es-enemies"></a>
 
 ## 👾 Enemigos por nivel
 
@@ -648,6 +746,8 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | 850 | [Wraith](Enemy-Wraith) |
 
 [Shard](Enemy-Shard) sale de Splitter y [Fighter](Enemy-Fighter) de Carrier. Lista completa: [Enemies](Enemies).
+
+<a name="es-bosses"></a>
 
 ## 👹 Jefes por nivel
 
@@ -686,6 +786,8 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 
 Después del nivel 1000, un jefe-hito aparece cada 250 niveles. Tras los 25 jefes normales, el ciclo empieza de nuevo en versión mejorada. Lista completa: [Bosses](Bosses).
 
+<a name="es-mechanics"></a>
+
 ## 🧩 Mecánicas por tema
 
 **👹 Jefes:** [Boss Exposed](Mech-Boss-Exposed) · [Boss Phases](Mech-Boss-Phases) · [Boss Plating](Mech-Boss-Plating) · [Boss Rewards](Mech-Boss-Rewards) · [Clones](Mech-Clones) · [Dive](Mech-Dive) · [Nova](Mech-Nova) · [Orb](Mech-Orb) · [Pull](Mech-Pull) · [Shard Ring](Mech-Shard-Ring) · [Time Bomb](Mech-Time-Bomb) · [Wind](Mech-Wind)
@@ -694,9 +796,13 @@ Después del nivel 1000, un jefe-hito aparece cada 250 niveles. Tras los 25 jefe
 
 **💰 Recogidas, curación y monedas:** [Burgers and Fat](Mech-Burgers-and-Fat) · [Ingredients](Mech-Ingredients) · [Joker Kill Coins](Mech-Joker-Kill-Coins) · [Kill Heal](Mech-Kill-Heal) · [Lightning](Mech-Lightning)
 
+<a name="es-mutations"></a>
+
 ## 🧬 Mutaciones de jefes
 
 Trucos que toman los jefes mejorados. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) · [Escort](Mut-Escort) · [Gravity](Mut-Gravity) · [Meteors](Mut-Meteors) · [Mines](Mut-Mines) · [Missiles](Mut-Missiles) · [Orbs](Mut-Orbs) · [Shards](Mut-Shards) · [Storm](Mut-Storm)
+
+<a name="es-account"></a>
 
 ## ⚙️ Cuenta, modos y desarrollo
 
@@ -709,3 +815,5 @@ Trucos que toman los jefes mejorados. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) �
 - [Developer Debug](Developer-Debug) — Herramientas de depuración
 - [Deployment](Deployment) — Despliegue
 - [Contributing](Contributing) — Cómo contribuir
+
+[⬆ Arriba](#lang-es)
