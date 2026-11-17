@@ -14,6 +14,7 @@
 ## איך זה עובד
 - התחברות טוענת את ההתקדמות מהענן למכשיר, בקריאה אחת.
 - התקדמות שנצברה לפני ההתחברות מתווספת לחשבון.
+- שיא מקומי שנשמר בלי חיבור (או לפני החיבור) נשלח ללוח התוצאות של החשבון בהתחברות, אם הוא טוב מהשיא בענן. הוא לא נכנס ל-`runs` ולא נספר כמשחק.
 - התנתקות מנקה מהמכשיר את ההתקדמות של החשבון ומרעננת את המשחק. ההתקדמות נשארת בענן.
 - אם חשבון אחר מתחבר באותו מכשיר, ההתקדמות של החשבון הקודם נמחקת מהמכשיר לפני הסנכרון.
 
@@ -45,6 +46,7 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — מזהה החשבון שההתקדמות במכשיר שייכת לו
 - כל הרשימה נמחקת בהתנתקות ואחרי מחיקת החשבון. `cloudOutbox_v2` לא נמחק.
+- `localBestsSent_v1` — אילו שיאים מקומיים כבר נשלחו לכל חשבון. לא נמחק בהתנתקות.
 
 ## מחיקת חשבון
 - פותחים את מסך הפרופיל ולוחצים על **מחק חשבון ונתונים**, מאשרים ומתחברים מחדש.
@@ -76,6 +78,7 @@
 ## How it works
 - Signing in loads your cloud progress onto this device in one read.
 - Progress earned before signing in is added to the account.
+- A best run kept on this device without signing in (or before signing in) is sent to the account's leaderboards at sign-in, if it beats the cloud record. It does not go into `runs` and is not counted as a game.
 - Signing out clears the account's progress from this device and reloads the game. Your progress stays in the cloud.
 - If another account signs in on the same device, the previous account's progress is cleared from the device before the sync.
 
@@ -107,6 +110,7 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — the account ID that owns the progress on this device
 - Everything in this list is cleared on sign-out and after account deletion. `cloudOutbox_v2` is not cleared.
+- `localBestsSent_v1` — which local best runs were already sent to each account. Not cleared on sign-out.
 
 ## Deleting the account
 - Open the profile screen, press **Delete account and data**, confirm and sign in again.
@@ -138,6 +142,7 @@
 ## كيف تعمل
 - يحمّل تسجيل الدخول تقدّمك السحابي إلى هذا الجهاز بقراءة واحدة.
 - يُضاف التقدّم الذي حققته قبل تسجيل الدخول إلى الحساب.
+- يُرسل أفضل سجل محلي حُفظ بدون تسجيل الدخول (أو قبله) إلى لوحات الصدارة للحساب عند تسجيل الدخول، إذا تفوّق على الرقم في السحابة. لا يدخل `runs` ولا يُحسب كلعبة.
 - يؤدي تسجيل الخروج إلى مسح تقدّم الحساب من هذا الجهاز وإعادة تحميل اللعبة. يبقى تقدّمك في السحابة.
 - إذا سجّل حساب آخر الدخول على الجهاز نفسه، يُمسح تقدّم الحساب السابق من الجهاز قبل المزامنة.
 
@@ -169,6 +174,7 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — معرّف الحساب الذي يملك التقدّم على هذا الجهاز
 - كل ما في هذه القائمة يُمسح عند تسجيل الخروج وبعد حذف الحساب. لا يُمسح `cloudOutbox_v2`.
+- `localBestsSent_v1` — الأرقام المحلية التي أُرسلت لكل حساب. لا يُمسح عند تسجيل الخروج.
 
 ## حذف الحساب
 - افتح شاشة الملف الشخصي، واضغط **حذف الحساب والبيانات**، وأكّد ثم سجّل الدخول مجددًا.
@@ -200,6 +206,7 @@
 ## Как это работает
 - Вход загружает облачный прогресс на это устройство одним чтением.
 - Прогресс, накопленный до входа, добавляется к аккаунту.
+- Лучший результат, сохранённый на устройстве без входа (или до входа), отправляется в таблицы рекордов аккаунта при входе, если он лучше рекорда в облаке. Он не попадает в `runs` и не считается игрой.
 - Выход очищает прогресс аккаунта на этом устройстве и перезагружает игру. Прогресс остаётся в облаке.
 - Если на этом же устройстве входит другой аккаунт, прогресс предыдущего аккаунта очищается с устройства до синхронизации.
 
@@ -231,6 +238,7 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — ID аккаунта, которому принадлежит прогресс на этом устройстве
 - Всё перечисленное очищается при выходе и после удаления аккаунта. `cloudOutbox_v2` не очищается.
+- `localBestsSent_v1` — какие локальные лучшие результаты уже отправлены каждому аккаунту. При выходе не очищается.
 
 ## Удаление аккаунта
 - Откройте экран профиля, нажмите **Удалить аккаунт и данные**, подтвердите и войдите снова.
@@ -262,6 +270,7 @@
 ## Fonctionnement
 - La connexion charge votre progression du cloud sur cet appareil en une seule lecture.
 - La progression faite avant la connexion est ajoutée au compte.
+- Un meilleur score gardé sur l'appareil sans connexion (ou avant la connexion) est envoyé aux classements du compte à la connexion, s'il bat le record du cloud. Il n'entre pas dans `runs` et n'est pas compté comme une partie.
 - La déconnexion efface de cet appareil la progression du compte et recharge le jeu. La progression reste dans le cloud.
 - Si un autre compte se connecte sur le même appareil, la progression du compte précédent est effacée de l'appareil avant la synchronisation.
 
@@ -293,6 +302,7 @@
 - localStorage : `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1` — l'identifiant du compte propriétaire de la progression sur cet appareil
 - Tout ce qui précède est effacé à la déconnexion et après la suppression du compte. `cloudOutbox_v2` n'est pas effacé.
+- `localBestsSent_v1` — les meilleurs scores locaux déjà envoyés à chaque compte. Non effacé à la déconnexion.
 
 ## Supprimer le compte
 - Ouvrez l'écran du profil, appuyez sur **Supprimer le compte et les données**, confirmez et reconnectez-vous.
@@ -324,6 +334,7 @@
 ## Cómo funciona
 - Iniciar sesión carga tu progreso de la nube en este dispositivo con una sola lectura.
 - El progreso obtenido antes de iniciar sesión se añade a la cuenta.
+- Una mejor puntuación guardada en el dispositivo sin iniciar sesión (o antes de hacerlo) se envía a las clasificaciones de la cuenta al iniciar sesión, si supera el récord de la nube. No entra en `runs` y no cuenta como partida.
 - Cerrar sesión borra de este dispositivo el progreso de la cuenta y recarga el juego. El progreso se mantiene en la nube.
 - Si otra cuenta inicia sesión en el mismo dispositivo, el progreso de la cuenta anterior se borra del dispositivo antes de sincronizar.
 
@@ -355,6 +366,7 @@
 - localStorage: `achievements_v1`, `gameHistory`, `gameHistory_v2`, `gameReplay_v1_*`, `bossTrophies_v1`, `sr_lb_*`
 - `localDataOwner_v1`: el ID de la cuenta dueña del progreso en este dispositivo
 - Todo lo anterior se borra al cerrar sesión y tras eliminar la cuenta. `cloudOutbox_v2` no se borra.
+- `localBestsSent_v1`: qué mejores puntuaciones locales ya se enviaron a cada cuenta. No se borra al cerrar sesión.
 
 ## Eliminar la cuenta
 - Abre la pantalla de perfil, pulsa **Eliminar cuenta y datos**, confirma y vuelve a iniciar sesión.
