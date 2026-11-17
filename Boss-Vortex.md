@@ -9,17 +9,17 @@
 | מופיע לראשונה בשלב | 5 |
 | צבע | `#9b59f0` |
 | גודל | 170 × 170 px |
-| מכפיל HP | ×1 |
-| הפסקה בסיסית בין התקפות | 1600 ms |
+| מכפיל HP | ×0.65 |
+| הפסקה בסיסית בין התקפות | 2200 ms |
 | פרס: ספינה שנפתחת בניצחון הראשון | Vortex |
 
 ## פאזות
-- פאזה 1 (מעל 66% HP): `fan`, `pull`, `ring`
-- פאזה 2 (33%–66%): `spiral`, `pull`, `fan`, `ring`
-- פאזה 3 (מתחת ל-33%): `pull`, `spiral`, `ring`, `pull`, `fan`
+- פאזה 1 (מעל 66% HP): `fan`, `pull`
+- פאזה 2 (33%–66%): `fan`, `pull`, `ring`
+- פאזה 3 (מתחת ל-33%): `pull`, `spiral`, `fan`, `pull`
 
 ## מכניקה
-ב-`pull` הבוס מושך את הספינה אליו במשך 2300 ms (עוצמה 1.8 + 0.3 לכל פאזה) ומפעיל קרן אנכית (160 נזק, אזהרה 1600 ms). כשהמשיכה נגמרת הוא חשוף במשך 1400 ms (נזק ×2). שאר ההתקפות: `fan`, `ring` ו-`spiral`.
+ב-`pull` הבוס מושך את הספינה אליו במשך 2300 ms (עוצמה 1.1 + 0.2 לכל פאזה) ומפעיל קרן אנכית (100 נזק, אזהרה 2000 ms). כשהמשיכה נגמרת הוא חשוף במשך 2600 ms (נזק ×2). שאר ההתקפות: `fan`, `ring` ו-`spiral`.
 
 ## איך מנצחים
 - התרחק מהקרן בזמן שהמשיכה פועלת, ותגיב לאזהרה.
@@ -42,17 +42,17 @@
 | First appears at level | 5 |
 | Colour | `#9b59f0` |
 | Size | 170 × 170 px |
-| HP factor | ×1 |
-| Base pause between attacks | 1600 ms |
+| HP factor | ×0.65 |
+| Base pause between attacks | 2200 ms |
 | Reward: ship unlocked on first kill | Vortex |
 
 ## Phases
-- Phase 1 (above 66% HP): `fan`, `pull`, `ring`
-- Phase 2 (33%–66%): `spiral`, `pull`, `fan`, `ring`
-- Phase 3 (below 33%): `pull`, `spiral`, `ring`, `pull`, `fan`
+- Phase 1 (above 66% HP): `fan`, `pull`
+- Phase 2 (33%–66%): `fan`, `pull`, `ring`
+- Phase 3 (below 33%): `pull`, `spiral`, `fan`, `pull`
 
 ## Mechanic
-In `pull` the boss drags the ship toward itself for 2300 ms (strength 1.8 + 0.3 per phase) and fires a vertical beam (160 damage, 1600 ms warning). When the pull ends it is exposed for 1400 ms (×2 damage). Its other attacks are `fan`, `ring` and `spiral`.
+In `pull` the boss drags the ship toward itself for 2300 ms (strength 1.1 + 0.2 per phase) and fires a vertical beam (100 damage, 2000 ms warning). When the pull ends it is exposed for 2600 ms (×2 damage). Its other attacks are `fan`, `ring` and `spiral`.
 
 ## How to beat it
 - Move away from the beam while the pull is active, and react to its warning.
@@ -75,17 +75,17 @@ In `pull` the boss drags the ship toward itself for 2300 ms (strength 1.8 + 0.3 
 | أول ظهور عند المرحلة | 5 |
 | اللون | `#9b59f0` |
 | الحجم | 170 × 170 px |
-| معامل الصحة | ×1 |
-| الوقفة الأساسية بين الهجمات | 1600 ms |
+| معامل الصحة | ×0.65 |
+| الوقفة الأساسية بين الهجمات | 2200 ms |
 | المكافأة: سفينة تُفتح عند أول هزيمة | Vortex |
 
 ## الأطوار
-- الطور 1 (فوق 66% من الصحة): `fan`, `pull`, `ring`
-- الطور 2 (33%–66%): `spiral`, `pull`, `fan`, `ring`
-- الطور 3 (تحت 33%): `pull`, `spiral`, `ring`, `pull`, `fan`
+- الطور 1 (فوق 66% من الصحة): `fan`, `pull`
+- الطور 2 (33%–66%): `fan`, `pull`, `ring`
+- الطور 3 (تحت 33%): `pull`, `spiral`, `fan`, `pull`
 
 ## الآلية
-في `pull` يسحب الزعيم السفينة نحوه لمدة 2300 ms (القوة 1.8 + 0.3 لكل طور) ويطلق شعاعًا عموديًا (ضرر 160، إنذار 1600 ms). عند انتهاء الجذب يصبح مكشوفًا لمدة 1400 ms (ضرر ×2). هجماته الأخرى: `fan` و`ring` و`spiral`.
+في `pull` يسحب الزعيم السفينة نحوه لمدة 2300 ms (القوة 1.1 + 0.2 لكل طور) ويطلق شعاعًا عموديًا (ضرر 100، إنذار 2000 ms). عند انتهاء الجذب يصبح مكشوفًا لمدة 2600 ms (ضرر ×2). هجماته الأخرى: `fan` و`ring` و`spiral`.
 
 ## كيف تهزمه
 - ابتعد عن الشعاع أثناء الجذب، وتفاعل مع الإنذار.
@@ -108,17 +108,17 @@ In `pull` the boss drags the ship toward itself for 2300 ms (strength 1.8 + 0.3 
 | Первое появление (уровень) | 5 |
 | Цвет | `#9b59f0` |
 | Размер | 170 × 170 px |
-| Множитель HP | ×1 |
-| Базовая пауза между атаками | 1600 ms |
+| Множитель HP | ×0.65 |
+| Базовая пауза между атаками | 2200 ms |
 | Награда: корабль при первой победе | Vortex |
 
 ## Фазы
-- Фаза 1 (выше 66% HP): `fan`, `pull`, `ring`
-- Фаза 2 (33%–66%): `spiral`, `pull`, `fan`, `ring`
-- Фаза 3 (ниже 33%): `pull`, `spiral`, `ring`, `pull`, `fan`
+- Фаза 1 (выше 66% HP): `fan`, `pull`
+- Фаза 2 (33%–66%): `fan`, `pull`, `ring`
+- Фаза 3 (ниже 33%): `pull`, `spiral`, `fan`, `pull`
 
 ## Механика
-В `pull` босс тянет корабль к себе 2300 мс (сила 1.8 + 0.3 за фазу) и пускает вертикальный луч (урон 160, предупреждение 1600 мс). Когда притяжение кончается, он уязвим 1400 мс (урон ×2). Остальные атаки: `fan`, `ring` и `spiral`.
+В `pull` босс тянет корабль к себе 2300 мс (сила 1.1 + 0.2 за фазу) и пускает вертикальный луч (урон 100, предупреждение 2000 мс). Когда притяжение кончается, он уязвим 2600 мс (урон ×2). Остальные атаки: `fan`, `ring` и `spiral`.
 
 ## Как победить
 - Уходи от луча, пока работает притяжение, и реагируй на предупреждение.
@@ -141,17 +141,17 @@ In `pull` the boss drags the ship toward itself for 2300 ms (strength 1.8 + 0.3 
 | Premier combat (niveau) | 5 |
 | Couleur | `#9b59f0` |
 | Taille | 170 × 170 px |
-| Multiplicateur de PV | ×1 |
-| Pause de base entre attaques | 1600 ms |
+| Multiplicateur de PV | ×0.65 |
+| Pause de base entre attaques | 2200 ms |
 | Récompense : vaisseau débloqué au premier succès | Vortex |
 
 ## Phases
-- Phase 1 (au-dessus de 66 % de PV): `fan`, `pull`, `ring`
-- Phase 2 (33 %–66 %): `spiral`, `pull`, `fan`, `ring`
-- Phase 3 (en dessous de 33 %): `pull`, `spiral`, `ring`, `pull`, `fan`
+- Phase 1 (au-dessus de 66 % de PV): `fan`, `pull`
+- Phase 2 (33 %–66 %): `fan`, `pull`, `ring`
+- Phase 3 (en dessous de 33 %): `pull`, `spiral`, `fan`, `pull`
 
 ## Mécanique
-Pendant `pull`, le boss attire le vaisseau pendant 2300 ms (force 1,8 + 0,3 par phase) et lance un rayon vertical (160 dégâts, alerte de 1600 ms). Quand l’attraction se termine, il est exposé pendant 1400 ms (dégâts ×2). Ses autres attaques : `fan`, `ring` et `spiral`.
+Pendant `pull`, le boss attire le vaisseau pendant 2300 ms (force 1,1 + 0,2 par phase) et lance un rayon vertical (100 dégâts, alerte de 2000 ms). Quand l’attraction se termine, il est exposé pendant 2600 ms (dégâts ×2). Ses autres attaques : `fan`, `ring` et `spiral`.
 
 ## Comment le vaincre
 - Écarte-toi du rayon pendant l’attraction et réagis à l’alerte.
@@ -174,17 +174,17 @@ Pendant `pull`, le boss attire le vaisseau pendant 2300 ms (force 1,8 + 0,3 par 
 | Primer combate (nivel) | 5 |
 | Color | `#9b59f0` |
 | Tamaño | 170 × 170 px |
-| Factor de HP | ×1 |
-| Pausa base entre ataques | 1600 ms |
+| Factor de HP | ×0.65 |
+| Pausa base entre ataques | 2200 ms |
 | Recompensa: nave desbloqueada en la primera victoria | Vortex |
 
 ## Fases
-- Fase 1 (por encima del 66 % de HP): `fan`, `pull`, `ring`
-- Fase 2 (33 %–66 %): `spiral`, `pull`, `fan`, `ring`
-- Fase 3 (por debajo del 33 %): `pull`, `spiral`, `ring`, `pull`, `fan`
+- Fase 1 (por encima del 66 % de HP): `fan`, `pull`
+- Fase 2 (33 %–66 %): `fan`, `pull`, `ring`
+- Fase 3 (por debajo del 33 %): `pull`, `spiral`, `fan`, `pull`
 
 ## Mecánica
-Durante `pull`, el jefe arrastra la nave hacia él durante 2300 ms (fuerza 1,8 + 0,3 por fase) y lanza un rayo vertical (160 de daño, aviso de 1600 ms). Cuando termina la atracción queda expuesto durante 1400 ms (daño ×2). Sus otros ataques: `fan`, `ring` y `spiral`.
+Durante `pull`, el jefe arrastra la nave hacia él durante 2300 ms (fuerza 1,1 + 0,2 por fase) y lanza un rayo vertical (100 de daño, aviso de 2000 ms). Cuando termina la atracción queda expuesto durante 2600 ms (daño ×2). Sus otros ataques: `fan`, `ring` y `spiral`.
 
 ## Cómo vencerlo
 - Aléjate del rayo mientras actúa la atracción y reacciona al aviso.
