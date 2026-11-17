@@ -9,8 +9,8 @@
 | מופיע לראשונה בשלב | 25 |
 | צבע | `#ffaa33` |
 | גודל | 165 × 165 px |
-| מכפיל HP | ×1.1 |
-| הפסקה בסיסית בין התקפות | 1300 ms |
+| מכפיל HP | ×1.3 |
+| הפסקה בסיסית בין התקפות | 1000 ms |
 | ניקוד בונוס בניצחון | 3000 |
 | פרס: ספינה שנפתחת בניצחון הראשון | Baby Dragon |
 
@@ -22,10 +22,10 @@
 ## מכניקה
 - `breath`: מטח של עד 5 יריות בפיזור של 46°.
 - `inferno`: הבוס מגן על עצמו, ואחרי 700 ms נושף 32 להבות לכל הכיוונים (נזק 15 כל אחת), כמו אינפרנו דרגון של הספינה. המגן נמשך 2 שניות.
-- `wings`: טבעת של עד 8 יריות.
-- `fire`: זרם אש בנתיב מסומן. לפני כן יש התראה של 1300 ms, והזרם נמשך 900 ms (110 נזק). אחריו הבוס חשוף 800 ms.
-- `dive`: הבוס צולל לעבר הספינה (נזק 80), ואחר כך הוא חשוף 1000 ms.
-- `embers`: הבוס מפיל קשקשים בוערים: 8 גחלים נופלות בזמן שהוא חשוף (1200 ms).
+- `wings`: טבעת של עד 10 יריות.
+- `fire`: זרם אש בנתיב מסומן. לפני כן יש התראה של 1000 ms, והזרם נמשך 1100 ms (130 נזק). אחריו הבוס חשוף 600 ms.
+- `dive`: הבוס צולל לעבר הספינה (נזק 100), ואחר כך הוא חשוף 800 ms.
+- `embers`: הבוס מפיל קשקשים בוערים: 12 גחלים נופלות בזמן שהוא חשוף (1200 ms).
 
 ## איך מנצחים
 - אחרי כל נשיפה יש רגע חשוף, אבל הוא קצר. תירה מיד.
@@ -49,8 +49,8 @@
 | First appears at level | 25 |
 | Colour | `#ffaa33` |
 | Size | 165 × 165 px |
-| HP factor | ×1.1 |
-| Base pause between attacks | 1300 ms |
+| HP factor | ×1.3 |
+| Base pause between attacks | 1000 ms |
 | Bonus score on defeat | 3000 |
 | Reward: ship unlocked on first kill | Baby Dragon |
 
@@ -62,10 +62,10 @@
 ## Mechanic
 - `breath`: a spread of up to 5 shots over 46°.
 - `inferno`: the boss shields itself, and after 700 ms breathes 32 flames in every direction (15 damage each), like the ship’s Dragon Inferno. The shield lasts 2 seconds.
-- `wings`: a ring of up to 8 shots.
-- `fire`: a stream of fire down a marked lane. A 1300 ms warning comes first, the stream lasts 900 ms (110 damage), then the boss is exposed for 800 ms.
-- `dive`: the boss dives at the ship (80 damage), then is exposed for 1000 ms.
-- `embers`: the boss sheds burning scales: 8 embers fall while it is exposed (1200 ms).
+- `wings`: a ring of up to 10 shots.
+- `fire`: a stream of fire down a marked lane. A 1000 ms warning comes first, the stream lasts 1100 ms (130 damage), then the boss is exposed for 600 ms.
+- `dive`: the boss dives at the ship (100 damage), then is exposed for 800 ms.
+- `embers`: the boss sheds burning scales: 12 embers fall while it is exposed (1200 ms).
 
 ## How to beat it
 - After each breath there is a moment of exposure, but it is short. Fire at once.
@@ -89,8 +89,8 @@
 | أول ظهور عند المرحلة | 25 |
 | اللون | `#ffaa33` |
 | الحجم | 165 × 165 px |
-| معامل الصحة | ×1.1 |
-| الوقفة الأساسية بين الهجمات | 1300 ms |
+| معامل الصحة | ×1.3 |
+| الوقفة الأساسية بين الهجمات | 1000 ms |
 | نقاط الفوز بالزعيم | 3000 |
 | المكافأة: سفينة تُفتح عند أول هزيمة | Baby Dragon |
 
@@ -102,10 +102,10 @@
 ## الآلية
 - `breath`: رشقة من 5 طلقات كحد أقصى بانتشار 46°.
 - `inferno`: يحمي الزعيم نفسه، وبعد 700 ms ينفث 32 لهبًا في كل الاتجاهات (ضرر 15 لكل لهب)، مثل جحيم التنين لدى السفينة. يستمر الدرع ثانيتين.
-- `wings`: حلقة من 8 طلقات كحد أقصى.
-- `fire`: تيار نار على ممر محدد. يسبقه تحذير مدته 1300 ms، ويستمر التيار 900 ms (ضرر 110)، ثم يصبح الزعيم مكشوفًا لمدة 800 ms.
-- `dive`: يندفع الزعيم نحو السفينة (ضرر 80)، ثم يصبح مكشوفًا لمدة 1000 ms.
-- `embers`: يُسقط الزعيم حراشف مشتعلة: تسقط 8 جمرات أثناء انكشافه (1200 ms).
+- `wings`: حلقة من 10 طلقات كحد أقصى.
+- `fire`: تيار نار على ممر محدد. يسبقه تحذير مدته 1000 ms، ويستمر التيار 1100 ms (ضرر 130)، ثم يصبح الزعيم مكشوفًا لمدة 600 ms.
+- `dive`: يندفع الزعيم نحو السفينة (ضرر 100)، ثم يصبح مكشوفًا لمدة 800 ms.
+- `embers`: يُسقط الزعيم حراشف مشتعلة: تسقط 12 جمرات أثناء انكشافه (1200 ms).
 
 ## كيف تهزمه
 - بعد كل زفرة توجد لحظة انكشاف، لكنها قصيرة. أطلق فورًا.
@@ -129,8 +129,8 @@
 | Первое появление (уровень) | 25 |
 | Цвет | `#ffaa33` |
 | Размер | 165 × 165 px |
-| Множитель HP | ×1.1 |
-| Базовая пауза между атаками | 1300 ms |
+| Множитель HP | ×1.3 |
+| Базовая пауза между атаками | 1000 ms |
 | Очки за победу над боссом | 3000 |
 | Награда: корабль при первой победе | Baby Dragon |
 
@@ -142,10 +142,10 @@
 ## Механика
 - `breath`: веер до 5 выстрелов на 46°.
 - `inferno`: босс ставит щит и через 700 мс выдыхает 32 пламени во все стороны (урон 15 каждое), как Инферно Дракона у корабля. Щит держится 2 секунды.
-- `wings`: кольцо до 8 выстрелов.
-- `fire`: поток огня по помеченному коридору. Перед ним предупреждение 1300 мс, поток длится 900 мс (урон 110), затем босс уязвим 800 мс.
-- `dive`: босс пикирует на корабль (урон 80), затем уязвим 1000 мс.
-- `embers`: босс сбрасывает горящие чешуйки: пока он уязвим, падают 8 искр (1200 мс).
+- `wings`: кольцо до 10 выстрелов.
+- `fire`: поток огня по помеченному коридору. Перед ним предупреждение 1000 мс, поток длится 1100 мс (урон 130), затем босс уязвим 600 мс.
+- `dive`: босс пикирует на корабль (урон 100), затем уязвим 800 мс.
+- `embers`: босс сбрасывает горящие чешуйки: пока он уязвим, падают 12 искр (1200 мс).
 
 ## Как победить
 - После каждого выдоха есть момент уязвимости, но он короткий. Стреляй сразу.
@@ -169,8 +169,8 @@
 | Premier combat (niveau) | 25 |
 | Couleur | `#ffaa33` |
 | Taille | 165 × 165 px |
-| Multiplicateur de PV | ×1.1 |
-| Pause de base entre attaques | 1300 ms |
+| Multiplicateur de PV | ×1.3 |
+| Pause de base entre attaques | 1000 ms |
 | Points de victoire | 3000 |
 | Récompense : vaisseau débloqué au premier succès | Baby Dragon |
 
@@ -182,10 +182,10 @@
 ## Mécanique
 - `breath` : un éventail de 5 tirs maximum sur 46°.
 - `inferno` : le boss se protège, puis après 700 ms crache 32 flammes dans toutes les directions (15 dégâts chacune), comme l’Inferno du Dragon du vaisseau. Le bouclier dure 2 secondes.
-- `wings` : un anneau de 8 tirs maximum.
-- `fire` : un jet de feu dans un couloir marqué. Un avertissement de 1300 ms précède, le jet dure 900 ms (110 dégâts), puis le boss est exposé pendant 800 ms.
-- `dive` : le boss plonge sur le vaisseau (80 dégâts), puis est exposé pendant 1000 ms.
-- `embers` : le boss perd des écailles en feu : 8 braises tombent pendant qu’il est exposé (1200 ms).
+- `wings` : un anneau de 10 tirs maximum.
+- `fire` : un jet de feu dans un couloir marqué. Un avertissement de 1000 ms précède, le jet dure 1100 ms (130 dégâts), puis le boss est exposé pendant 600 ms.
+- `dive` : le boss plonge sur le vaisseau (100 dégâts), puis est exposé pendant 800 ms.
+- `embers` : le boss perd des écailles en feu : 12 braises tombent pendant qu’il est exposé (1200 ms).
 
 ## Comment le vaincre
 - Après chaque souffle, il y a un instant d’exposition, mais il est court. Tire tout de suite.
@@ -209,8 +209,8 @@
 | Primer combate (nivel) | 25 |
 | Color | `#ffaa33` |
 | Tamaño | 165 × 165 px |
-| Factor de HP | ×1.1 |
-| Pausa base entre ataques | 1300 ms |
+| Factor de HP | ×1.3 |
+| Pausa base entre ataques | 1000 ms |
 | Puntos por la victoria | 3000 |
 | Recompensa: nave desbloqueada en la primera victoria | Baby Dragon |
 
@@ -222,10 +222,10 @@
 ## Mecánica
 - `breath`: un abanico de hasta 5 disparos en 46°.
 - `inferno`: el jefe se protege y, tras 700 ms, lanza 32 llamas en todas direcciones (15 de daño cada una), como el Infierno del Dragón de la nave. El escudo dura 2 segundos.
-- `wings`: un anillo de hasta 8 disparos.
-- `fire`: un chorro de fuego por un carril marcado. Antes hay un aviso de 1300 ms, el chorro dura 900 ms (110 de daño) y luego el jefe queda expuesto 800 ms.
-- `dive`: el jefe se lanza contra la nave (80 de daño) y después queda expuesto 1000 ms.
-- `embers`: el jefe suelta escamas ardientes: caen 8 brasas mientras está expuesto (1200 ms).
+- `wings`: un anillo de hasta 10 disparos.
+- `fire`: un chorro de fuego por un carril marcado. Antes hay un aviso de 1000 ms, el chorro dura 1100 ms (130 de daño) y luego el jefe queda expuesto 600 ms.
+- `dive`: el jefe se lanza contra la nave (100 de daño) y después queda expuesto 800 ms.
+- `embers`: el jefe suelta escamas ardientes: caen 12 brasas mientras está expuesto (1200 ms).
 
 ## Cómo vencerlo
 - Tras cada aliento hay un instante expuesto, pero es corto. Dispara enseguida.
