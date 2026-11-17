@@ -11,10 +11,10 @@
 | נזק כדור | ×2.0 |
 | HP מקסימלי | 400 |
 | צבע | `#9b59b6` |
-| פתיחה | שלב 5 |
+| פתיחה | ניצחון על מערבולת הזעם (שלב 5) |
 
 ## איך פותחים
-- מגיעים לשלב 5 במשחק (`unlockLevel: 5`).
+- מביסים בפעם הראשונה את הבוס [מערבולת הזעם](Boss-Vortex), שמופיע בשלב 5. הספינה ניתנת כפרס (`unlockBoss: vortex`).
 
 ## יכולת
 - לייזר וורטקס: חרוט קדימה, נקודת הפתיחה ברוחב חצי 42 px, ומתרחב ב-0.22 px לכל px של גובה. נראה 380 ms.
@@ -43,10 +43,10 @@
 | Bullet damage | ×2.0 |
 | Max HP | 400 |
 | Colour | `#9b59b6` |
-| Unlock | level 5 |
+| Unlock | Defeat the Maelstrom boss (level 5) |
 
 ## How to unlock
-- Reach level 5 in a game (`unlockLevel: 5`).
+- Defeat the [Maelstrom](Boss-Vortex) boss, who appears at level 5, for the first time. The ship is given as a reward (`unlockBoss: vortex`).
 
 ## Ability
 - Vortex Laser: a forward cone, half-width 42 px at the ship, widening 0.22 px per px of height. Visible for 380 ms.
@@ -75,10 +75,10 @@
 | ضرر الرصاصة | ×2.0 |
 | أقصى صحة | 400 |
 | اللون | `#9b59b6` |
-| الفتح | المرحلة 5 |
+| الفتح | هزيمة زعيم الدوامة الهائجة (المرحلة 5) |
 
 ## كيف تفتحها
-- بلوغ المرحلة 5 في اللعبة (`unlockLevel: 5`).
+- هزيمة زعيم [الدوامة الهائجة](Boss-Vortex) الذي يظهر عند المرحلة 5 لأول مرة. تُمنح السفينة كجائزة (`unlockBoss: vortex`).
 
 ## القدرة
 - ليزر الدوامة: مخروط للأمام، نصف عرضه 42 px عند السفينة ويتسع 0.22 px لكل px من الارتفاع. يظهر 380 ms.
@@ -107,10 +107,10 @@
 | Урон пули | ×2.0 |
 | Макс. HP | 400 |
 | Цвет | `#9b59b6` |
-| Открытие | уровень 5 |
+| Открытие | Победа над боссом Мальстрём (уровень 5) |
 
 ## Как открыть
-- Дойти до уровня 5 в игре (`unlockLevel: 5`).
+- Впервые победить босса [Мальстрём](Boss-Vortex), который появляется на уровне 5. Корабль выдаётся наградой (`unlockBoss: vortex`).
 
 ## Способность
 - Лазер Вортекса: конус вперёд, полуширина 42 px у корабля, расширяется на 0.22 px на каждый px высоты. Виден 380 ms.
@@ -139,10 +139,10 @@
 | Dégâts du projectile | ×2.0 |
 | PV max | 400 |
 | Couleur | `#9b59b6` |
-| Déblocage | niveau 5 |
+| Déblocage | Vaincre le boss Maelström (niveau 5) |
 
 ## Comment le débloquer
-- Atteindre le niveau 5 en partie (`unlockLevel: 5`).
+- Vaincre pour la première fois le boss [Maelström](Boss-Vortex), qui apparaît au niveau 5. Le vaisseau est donné en récompense (`unlockBoss: vortex`).
 
 ## Capacité
 - Laser Vortex : un cône vers l'avant, demi-largeur de 42 px au vaisseau, qui s'élargit de 0.22 px par px de hauteur. Visible 380 ms.
@@ -171,10 +171,10 @@
 | Daño de la bala | ×2.0 |
 | Vida máx. | 400 |
 | Color | `#9b59b6` |
-| Desbloqueo | nivel 5 |
+| Desbloqueo | Derrotar al jefe Maelstrom (nivel 5) |
 
 ## Cómo desbloquearla
-- Llegar al nivel 5 en una partida (`unlockLevel: 5`).
+- Derrotar por primera vez al jefe [Maelstrom](Boss-Vortex), que aparece en el nivel 5. La nave se entrega como recompensa (`unlockBoss: vortex`).
 
 ## Habilidad
 - Láser Vórtice: un cono hacia delante, semianchura de 42 px en la nave, que se ensancha 0.22 px por px de altura. Visible 380 ms.

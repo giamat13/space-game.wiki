@@ -16,8 +16,8 @@
 | ספינה | `unlockLevel` (שלבי החימום מסתיימים בו) |
 |---|---|
 | [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (אין שלבי חימום) |
-| [Phoenix](Ship-Phoenix) | 3 |
-| [Vortex](Ship-Vortex) | 5 |
+| [Phoenix](Ship-Phoenix) | 3 (בוס עוף החול המאפיר) |
+| [Vortex](Ship-Vortex) | 5 (בוס מערבולת הזעם) |
 | [Joker](Ship-Joker) | 10 |
 | [Baby Dragon](Ship-Dragon) | 25 |
 
@@ -55,8 +55,8 @@ Warm-up levels for each ship:
 | Ship | `unlockLevel` (warm-up levels end at it) |
 |---|---|
 | [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (no warm-up levels) |
-| [Phoenix](Ship-Phoenix) | 3 |
-| [Vortex](Ship-Vortex) | 5 |
+| [Phoenix](Ship-Phoenix) | 3 (Ashen Phoenix boss) |
+| [Vortex](Ship-Vortex) | 5 (Maelstrom boss) |
 | [Joker](Ship-Joker) | 10 |
 | [Baby Dragon](Ship-Dragon) | 25 |
 
@@ -94,8 +94,8 @@ The points needed are computed as `lastLevelScore + threshold`, so no level is e
 | السفينة | `unlockLevel` (تنتهي عنده مستويات الإحماء) |
 |---|---|
 | [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (لا توجد مستويات إحماء) |
-| [Phoenix](Ship-Phoenix) | 3 |
-| [Vortex](Ship-Vortex) | 5 |
+| [Phoenix](Ship-Phoenix) | 3 (زعيم العنقاء الرمادية) |
+| [Vortex](Ship-Vortex) | 5 (زعيم الدوامة الهائجة) |
 | [Joker](Ship-Joker) | 10 |
 | [Baby Dragon](Ship-Dragon) | 25 |
 
@@ -133,8 +133,8 @@ The points needed are computed as `lastLevelScore + threshold`, so no level is e
 | Корабль | `unlockLevel` (на нём заканчиваются разминочные уровни) |
 |---|---|
 | [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (разминочных уровней нет) |
-| [Phoenix](Ship-Phoenix) | 3 |
-| [Vortex](Ship-Vortex) | 5 |
+| [Phoenix](Ship-Phoenix) | 3 (босс Пепельный Феникс) |
+| [Vortex](Ship-Vortex) | 5 (босс Мальстрём) |
 | [Joker](Ship-Joker) | 10 |
 | [Baby Dragon](Ship-Dragon) | 25 |
 
@@ -172,8 +172,8 @@ Niveaux d'échauffement de chaque vaisseau :
 | Vaisseau | `unlockLevel` (où s'arrêtent les niveaux d'échauffement) |
 |---|---|
 | [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (aucun niveau d'échauffement) |
-| [Phoenix](Ship-Phoenix) | 3 |
-| [Vortex](Ship-Vortex) | 5 |
+| [Phoenix](Ship-Phoenix) | 3 (boss Phénix de Cendre) |
+| [Vortex](Ship-Vortex) | 5 (boss Maelström) |
 | [Joker](Ship-Joker) | 10 |
 | [Baby Dragon](Ship-Dragon) | 25 |
 
@@ -211,8 +211,8 @@ Niveles de calentamiento de cada nave:
 | Nave | `unlockLevel` (donde terminan los niveles de calentamiento) |
 |---|---|
 | [Classic](Ship-Classic) / [Interceptor](Ship-Interceptor) / [Tanker](Ship-Tanker) | 0 (sin niveles de calentamiento) |
-| [Phoenix](Ship-Phoenix) | 3 |
-| [Vortex](Ship-Vortex) | 5 |
+| [Phoenix](Ship-Phoenix) | 3 (jefe Fénix de Ceniza) |
+| [Vortex](Ship-Vortex) | 5 (jefe Maelstrom) |
 | [Joker](Ship-Joker) | 10 |
 | [Baby Dragon](Ship-Dragon) | 25 |
 

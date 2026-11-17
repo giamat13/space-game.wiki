@@ -2,7 +2,7 @@
 
 ![דרגון תינוק (baby_dragon)](https://raw.githubusercontent.com/wiki/giamat13/space-game/images/ship-dragon.png)
 
-> החללית החזקה במשחק, שנפתחת רק בניצחון על הבוס התאומים.
+> החללית החזקה במשחק, שנפתחת בשלב 25.
 
 | פרט | ערך |
 |---|---|
@@ -11,11 +11,10 @@
 | נזק כדור | ×5.0 |
 | HP מקסימלי | 800 |
 | צבע | `#ffaa33` |
-| פתיחה | הריגה ראשונה של התאומים |
+| פתיחה | שלב 25 |
 
 ## איך פותחים
-- מביסים את הבוס התאומים (שלב 25) בפעם הראשונה. החללית ניתנת כפרס (`unlockBoss: twins`).
-- שלב 25 (`unlockLevel: 25`) הוא השלב שבו נגמרים שלבי החימום של החללית.
+- מגיעים לשלב 25 במהלך משחק (`unlockLevel: 25`). בשלב הזה גם נגמרים שלבי החימום של החללית.
 
 ## יכולת
 - אינפרנו דרגון: 10 שניות בלתי פגיע, 32 להבות במהירות 18 ± 3, נזק 15 כל אחת. בבוס: 5% מה-HP המקסימלי.
@@ -26,7 +25,7 @@
 - פירוט מלא: [אינפרנו דרגון](Ability-Dragon-Inferno)
 
 ## קישורים
-[אינפרנו דרגון](Ability-Dragon-Inferno) · [הבוס התאומים](Boss-Twins) · [חנות ושדרוגים](Shop-and-Upgrades)
+[אינפרנו דרגון](Ability-Dragon-Inferno) · [חנות ושדרוגים](Shop-and-Upgrades)
 
 ---
 
@@ -34,7 +33,7 @@
 
 ![Baby Dragon (baby_dragon)](https://raw.githubusercontent.com/wiki/giamat13/space-game/images/ship-dragon.png)
 
-> The strongest ship in the game, unlocked only by defeating the Twins boss.
+> The strongest ship in the game, unlocked at level 25.
 
 | Item | Value |
 |---|---|
@@ -43,11 +42,10 @@
 | Bullet damage | ×5.0 |
 | Max HP | 800 |
 | Colour | `#ffaa33` |
-| Unlock | first Twins kill |
+| Unlock | level 25 |
 
 ## How to unlock
-- Defeat the Twins boss (level 25) for the first time. The ship is given as a reward (`unlockBoss: twins`).
-- Level 25 (`unlockLevel: 25`) is where this ship's warm-up levels end.
+- Reach level 25 in a game (`unlockLevel: 25`). This is also where the ship's warm-up levels end.
 
 ## Ability
 - Dragon Inferno: 10 seconds of invincibility, 32 flames at speed 18 ± 3, 15 damage each. On a boss: 5% of max HP.
@@ -58,7 +56,7 @@
 - Full details: [Dragon Inferno](Ability-Dragon-Inferno)
 
 ## Links
-[Dragon Inferno](Ability-Dragon-Inferno) · [Twins boss](Boss-Twins) · [Shop and Upgrades](Shop-and-Upgrades)
+[Dragon Inferno](Ability-Dragon-Inferno) · [Shop and Upgrades](Shop-and-Upgrades)
 
 ---
 
@@ -66,7 +64,7 @@
 
 ![التنين الصغير (baby_dragon)](https://raw.githubusercontent.com/wiki/giamat13/space-game/images/ship-dragon.png)
 
-> أقوى سفينة في اللعبة، ولا تُفتح إلا بهزيمة الزعيم التوأم.
+> أقوى سفينة في اللعبة، تُفتح عند المرحلة 25.
 
 | البند | القيمة |
 |---|---|
@@ -75,11 +73,10 @@
 | ضرر الرصاصة | ×5.0 |
 | أقصى صحة | 800 |
 | اللون | `#ffaa33` |
-| الفتح | أول هزيمة للتوأم |
+| الفتح | المرحلة 25 |
 
 ## كيف تفتحها
-- هزيمة الزعيم التوأم (المرحلة 25) لأول مرة. تُمنح السفينة كجائزة (`unlockBoss: twins`).
-- المرحلة 25 (`unlockLevel: 25`) هي المرحلة التي تنتهي عندها مستويات الإحماء لهذه السفينة.
+- بلوغ المرحلة 25 في اللعبة (`unlockLevel: 25`). عندها أيضًا تنتهي مستويات الإحماء لهذه السفينة.
 
 ## القدرة
 - جحيم التنين: 10 ثوانٍ من المناعة، 32 لهبًا بسرعة 18 ± 3، ضرر 15 لكل منها. على الزعيم: 5% من أقصى صحته.
@@ -90,7 +87,7 @@
 - التفاصيل الكاملة: [جحيم التنين](Ability-Dragon-Inferno)
 
 ## روابط
-[جحيم التنين](Ability-Dragon-Inferno) · [الزعيم التوأم](Boss-Twins) · [المتجر والترقيات](Shop-and-Upgrades)
+[جحيم التنين](Ability-Dragon-Inferno) · [المتجر والترقيات](Shop-and-Upgrades)
 
 ---
 
@@ -98,7 +95,7 @@
 
 ![Малыш-дракон (baby_dragon)](https://raw.githubusercontent.com/wiki/giamat13/space-game/images/ship-dragon.png)
 
-> Сильнейший корабль в игре, открывается только победой над боссом Близнецы.
+> Сильнейший корабль в игре, открывается на уровне 25.
 
 | Параметр | Значение |
 |---|---|
@@ -107,11 +104,10 @@
 | Урон пули | ×5.0 |
 | Макс. HP | 800 |
 | Цвет | `#ffaa33` |
-| Открытие | первое убийство Близнецов |
+| Открытие | уровень 25 |
 
 ## Как открыть
-- Победить босса Близнецы (уровень 25) в первый раз. Корабль выдаётся наградой (`unlockBoss: twins`).
-- Уровень 25 (`unlockLevel: 25`) — уровень, на котором заканчиваются разминочные уровни этого корабля.
+- Дойти до уровня 25 в игре (`unlockLevel: 25`). На этом уровне заканчиваются и разминочные уровни корабля.
 
 ## Способность
 - Инферно Дракона: 10 секунд неуязвимости, 32 пламени со скоростью 18 ± 3, урон 15 каждое. По боссу: 5% от макс. HP.
@@ -122,7 +118,7 @@
 - Подробности: [Инферно Дракона](Ability-Dragon-Inferno)
 
 ## Ссылки
-[Инферно Дракона](Ability-Dragon-Inferno) · [Босс Близнецы](Boss-Twins) · [Магазин и улучшения](Shop-and-Upgrades)
+[Инферно Дракона](Ability-Dragon-Inferno) · [Магазин и улучшения](Shop-and-Upgrades)
 
 ---
 
@@ -130,7 +126,7 @@
 
 ![Bébé dragon (baby_dragon)](https://raw.githubusercontent.com/wiki/giamat13/space-game/images/ship-dragon.png)
 
-> Le vaisseau le plus puissant du jeu, débloqué uniquement en battant le boss Jumeaux.
+> Le vaisseau le plus puissant du jeu, débloqué au niveau 25.
 
 | Élément | Valeur |
 |---|---|
@@ -139,11 +135,10 @@
 | Dégâts du projectile | ×5.0 |
 | PV max | 800 |
 | Couleur | `#ffaa33` |
-| Déblocage | première victoire sur les Jumeaux |
+| Déblocage | niveau 25 |
 
 ## Comment le débloquer
-- Battre le boss Jumeaux (niveau 25) pour la première fois. Le vaisseau est donné en récompense (`unlockBoss: twins`).
-- Le niveau 25 (`unlockLevel: 25`) est le niveau où se terminent les niveaux d'échauffement de ce vaisseau.
+- Atteindre le niveau 25 en partie (`unlockLevel: 25`). C'est aussi là que se terminent les niveaux d'échauffement du vaisseau.
 
 ## Capacité
 - Inferno du Dragon : 10 secondes d'invincibilité, 32 flammes à la vitesse 18 ± 3, 15 dégâts chacune. Sur un boss : 5 % de ses PV max.
@@ -154,7 +149,7 @@
 - Détails complets : [Inferno du Dragon](Ability-Dragon-Inferno)
 
 ## Liens
-[Inferno du Dragon](Ability-Dragon-Inferno) · [Boss Jumeaux](Boss-Twins) · [Boutique et améliorations](Shop-and-Upgrades)
+[Inferno du Dragon](Ability-Dragon-Inferno) · [Boutique et améliorations](Shop-and-Upgrades)
 
 ---
 
@@ -162,7 +157,7 @@
 
 ![Dragón bebé (baby_dragon)](https://raw.githubusercontent.com/wiki/giamat13/space-game/images/ship-dragon.png)
 
-> La nave más fuerte del juego, que solo se desbloquea al derrotar al jefe Gemelos.
+> La nave más fuerte del juego, que se desbloquea en el nivel 25.
 
 | Elemento | Valor |
 |---|---|
@@ -171,11 +166,10 @@
 | Daño de la bala | ×5.0 |
 | Vida máx. | 800 |
 | Color | `#ffaa33` |
-| Desbloqueo | primera victoria sobre los Gemelos |
+| Desbloqueo | nivel 25 |
 
 ## Cómo desbloquearla
-- Derrotar al jefe Gemelos (nivel 25) por primera vez. La nave se entrega como recompensa (`unlockBoss: twins`).
-- El nivel 25 (`unlockLevel: 25`) es el nivel en el que terminan los niveles de calentamiento de esta nave.
+- Llegar al nivel 25 en una partida (`unlockLevel: 25`). Ahí terminan también los niveles de calentamiento de la nave.
 
 ## Habilidad
 - Infierno del Dragón: 10 segundos de invencibilidad, 32 llamas a velocidad 18 ± 3, 15 de daño cada una. En un jefe: 5 % de su vida máx.
@@ -186,4 +180,4 @@
 - Detalles completos: [Infierno del Dragón](Ability-Dragon-Inferno)
 
 ## Enlaces
-[Infierno del Dragón](Ability-Dragon-Inferno) · [Jefe Gemelos](Boss-Twins) · [Tienda y mejoras](Shop-and-Upgrades)
+[Infierno del Dragón](Ability-Dragon-Inferno) · [Tienda y mejoras](Shop-and-Upgrades)

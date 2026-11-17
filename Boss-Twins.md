@@ -8,12 +8,11 @@
 
 | פרט | ערך |
 |---|---|
-| מופיע לראשונה בשלב | 25 |
+| מופיע לראשונה בשלב | 15 |
 | צבע | `#ff4d9a` |
 | גודל | 250 × 112 px |
 | מכפיל HP | ×1 |
 | הפסקה בסיסית בין התקפות | 1500 ms |
-| פרס: ספינה שנפתחת בניצחון הראשון | Dragon |
 
 ## פאזות
 - פאזה 1 (מעל 66% HP): `cross`, `swap`, `cross`, `snipe`
@@ -26,10 +25,9 @@
 ## איך מנצחים
 - ירה לצד שבו הבוס זוהר. אם הכדורים נופלים על הצד הכהה, הם לא עושים נזק.
 - עקוב אחרי ה-`swap`: הוא מחליף צד בלי אזהרה ארוכה, ולכן אל תיקח את העין מהבוס.
-- הניצחון הראשון פותח את ספינת ה-Dragon.
 
 ## קישורים
-[בוסים](Bosses) · [Baby Dragon](Ship-Dragon) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
+[בוסים](Bosses) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
 
 ---
 
@@ -43,12 +41,11 @@
 
 | Item | Value |
 |---|---|
-| First appears at level | 25 |
+| First appears at level | 15 |
 | Colour | `#ff4d9a` |
 | Size | 250 × 112 px |
 | HP factor | ×1 |
 | Base pause between attacks | 1500 ms |
-| Reward: ship unlocked on first kill | Dragon |
 
 ## Phases
 - Phase 1 (above 66% HP): `cross`, `swap`, `cross`, `snipe`
@@ -61,10 +58,9 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 ## How to beat it
 - Aim at the side that glows. Shots that land on the dark side do no damage.
 - Watch for `swap`: it changes sides without a long warning, so keep your eyes on the boss.
-- The first kill unlocks the Dragon ship.
 
 ## Links
-[Bosses](Bosses) · [Baby Dragon](Ship-Dragon) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
+[Bosses](Bosses) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
 
 ---
 
@@ -78,12 +74,11 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 
 | البند | القيمة |
 |---|---|
-| أول ظهور عند المرحلة | 25 |
+| أول ظهور عند المرحلة | 15 |
 | اللون | `#ff4d9a` |
 | الحجم | 250 × 112 بكسل |
 | معامل الصحة | ×1 |
 | الوقفة الأساسية بين الهجمات | 1500 ms |
-| المكافأة: سفينة تُفتح عند أول هزيمة | Dragon |
 
 ## الأطوار
 - الطور 1 (فوق 66% من الصحة): `cross`، `swap`، `cross`، `snipe`
@@ -96,10 +91,9 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 ## كيف تهزمه
 - صوّب إلى الجانب المتوهج. الطلقات التي تقع على الجانب المظلم لا تُحدث ضررًا.
 - راقب الـ`swap`: يبدّل الجانب دون إنذار طويل، فلا تُبعد عينك عن الزعيم.
-- الهزيمة الأولى تفتح سفينة Dragon.
 
 ## روابط
-[الزعماء](Bosses) · [Baby Dragon](Ship-Dragon) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
+[الزعماء](Bosses) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
 
 ---
 
@@ -113,12 +107,11 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 
 | Параметр | Значение |
 |---|---|
-| Первое появление (уровень) | 25 |
+| Первое появление (уровень) | 15 |
 | Цвет | `#ff4d9a` |
 | Размер | 250 × 112 px |
 | Множитель HP | ×1 |
 | Базовая пауза между атаками | 1500 ms |
-| Награда: корабль при первой победе | Dragon |
 
 ## Фазы
 - Фаза 1 (выше 66% HP): `cross`, `swap`, `cross`, `snipe`
@@ -131,10 +124,9 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 ## Как победить
 - Целься в сторону, которая светится. Выстрелы в тёмную сторону не наносят урона.
 - Следи за `swap`: он меняет сторону без долгого предупреждения, так что не отводи глаз от босса.
-- Первая победа открывает корабль Dragon.
 
 ## Ссылки
-[Боссы](Bosses) · [Baby Dragon](Ship-Dragon) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
+[Боссы](Bosses) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
 
 ---
 
@@ -148,12 +140,11 @@ The boss is two bodies. At any moment one of them glows, and only that one can b
 
 | Élément | Valeur |
 |---|---|
-| Premier combat (niveau) | 25 |
+| Premier combat (niveau) | 15 |
 | Couleur | `#ff4d9a` |
 | Taille | 250 × 112 px |
 | Multiplicateur de PV | ×1 |
 | Pause de base entre attaques | 1500 ms |
-| Récompense : vaisseau débloqué au premier succès | Dragon |
 
 ## Phases
 - Phase 1 (au-dessus de 66 % de PV) : `cross`, `swap`, `cross`, `snipe`
@@ -166,10 +157,9 @@ Le boss est formé de deux corps. À chaque instant, un seul brille, et seul cel
 ## Comment le vaincre
 - Vise le côté qui brille. Les tirs sur le côté sombre ne font aucun dégât.
 - Surveille `swap` : il change de côté sans longue alerte, ne quitte pas le boss des yeux.
-- La première victoire débloque le vaisseau Dragon.
 
 ## Liens
-[Boss](Bosses) · [Baby Dragon](Ship-Dragon) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
+[Boss](Bosses) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
 
 ---
 
@@ -183,12 +173,11 @@ Le boss est formé de deux corps. À chaque instant, un seul brille, et seul cel
 
 | Elemento | Valor |
 |---|---|
-| Primer combate (nivel) | 25 |
+| Primer combate (nivel) | 15 |
 | Color | `#ff4d9a` |
 | Tamaño | 250 × 112 px |
 | Factor de HP | ×1 |
 | Pausa base entre ataques | 1500 ms |
-| Recompensa: nave desbloqueada en la primera victoria | Dragon |
 
 ## Fases
 - Fase 1 (por encima del 66 % de HP): `cross`, `swap`, `cross`, `snipe`
@@ -201,7 +190,6 @@ El jefe son dos cuerpos. En cada momento uno brilla, y solo ese puede recibir da
 ## Cómo vencerlo
 - Apunta al lado que brilla. Los disparos al lado oscuro no hacen daño.
 - Vigila `swap`: cambia de lado sin una advertencia larga, así que no apartes la vista del jefe.
-- La primera victoria desbloquea la nave Dragon.
 
 ## Enlaces
-[Jefes](Bosses) · [Baby Dragon](Ship-Dragon) · [Mech-Boss-Exposed](Mech-Boss-Exposed)
+[Jefes](Bosses) · [Mech-Boss-Exposed](Mech-Boss-Exposed)

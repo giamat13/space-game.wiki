@@ -11,10 +11,10 @@
 | מהירות קליע | ×1.2 |
 | נזק קליע | ×1.5 |
 | HP מקסימלי | 200 |
-| שלב פתיחה | 3 |
+| שלב פתיחה | ניצחון על עוף החול המאפיר (שלב 3) |
 
 ## איך פותחים
-מגיעים לשלב 3 במהלך משחק: הספינה נפתחת ברגע שעולים לשלב הזה (`unlockLevel: 3`).
+- מביסים בפעם הראשונה את הבוס [עוף החול המאפיר](Boss-Phoenix), שמופיע בשלב 3. הספינה ניתנת כפרס (`unlockBoss: phoenix`).
 
 ## יכולת
 יכולת: [נוצות פניקס](Ability-Phoenix-Feathers). הכפתור המיוחד יורה 3 נוצות.
@@ -47,10 +47,10 @@
 | Bullet speed | ×1.2 |
 | Bullet damage | ×1.5 |
 | Max HP | 200 |
-| Unlock level | 3 |
+| Unlock level | Defeat the Ashen Phoenix boss (level 3) |
 
 ## How to unlock
-Reach level 3 during a run: the ship unlocks the moment you reach that level (`unlockLevel: 3`).
+- Defeat the [Ashen Phoenix](Boss-Phoenix) boss, who appears at level 3, for the first time. The ship is given as a reward (`unlockBoss: phoenix`).
 
 ## Ability
 Ability: [Phoenix Feathers](Ability-Phoenix-Feathers). The special button fires 3 feathers.
@@ -83,10 +83,10 @@ Ability: [Phoenix Feathers](Ability-Phoenix-Feathers). The special button fires 
 | سرعة الرصاصة | ×1.2 |
 | ضرر الرصاصة | ×1.5 |
 | أقصى صحة (HP) | 200 |
-| مرحلة الفتح | 3 |
+| مرحلة الفتح | هزيمة زعيم العنقاء الرمادية (المرحلة 3) |
 
 ## كيف تفتحها
-بلوغ المرحلة 3 أثناء اللعب: تُفتح السفينة لحظة الوصول إلى هذه المرحلة (`unlockLevel: 3`).
+- هزيمة زعيم [العنقاء الرمادية](Boss-Phoenix) الذي يظهر عند المرحلة 3 لأول مرة. تُمنح السفينة كجائزة (`unlockBoss: phoenix`).
 
 ## القدرة
 القدرة: [ريش العنقاء](Ability-Phoenix-Feathers). الزر الخاص يطلق 3 ريشات.
@@ -119,10 +119,10 @@ Ability: [Phoenix Feathers](Ability-Phoenix-Feathers). The special button fires 
 | Скорость снаряда | ×1.2 |
 | Урон снаряда | ×1.5 |
 | Макс. HP | 200 |
-| Уровень открытия | 3 |
+| Уровень открытия | Победа над боссом Пепельный Феникс (уровень 3) |
 
 ## Как открыть
-Достичь уровня 3 во время забега: корабль открывается в момент перехода на этот уровень (`unlockLevel: 3`).
+- Впервые победить босса [Пепельный Феникс](Boss-Phoenix), который появляется на уровне 3. Корабль выдаётся наградой (`unlockBoss: phoenix`).
 
 ## Способность
 Способность: [Перья Феникса](Ability-Phoenix-Feathers). Специальная кнопка выпускает 3 пера.
@@ -155,10 +155,10 @@ Ability: [Phoenix Feathers](Ability-Phoenix-Feathers). The special button fires 
 | Vitesse du projectile | ×1.2 |
 | Dégâts du projectile | ×1.5 |
 | PV max | 200 |
-| Niveau de déblocage | 3 |
+| Niveau de déblocage | Vaincre le boss Phénix de Cendre (niveau 3) |
 
 ## Comment le débloquer
-Atteindre le niveau 3 pendant une partie : le vaisseau se débloque dès que vous arrivez à ce niveau (`unlockLevel: 3`).
+- Vaincre pour la première fois le boss [Phénix de Cendre](Boss-Phoenix), qui apparaît au niveau 3. Le vaisseau est donné en récompense (`unlockBoss: phoenix`).
 
 ## Capacité
 Capacité : [Plumes du Phénix](Ability-Phoenix-Feathers). Le bouton spécial tire 3 plumes.
@@ -191,10 +191,10 @@ Capacité : [Plumes du Phénix](Ability-Phoenix-Feathers). Le bouton spécial ti
 | Velocidad de bala | ×1.2 |
 | Daño de bala | ×1.5 |
 | HP máximo | 200 |
-| Nivel de desbloqueo | 3 |
+| Nivel de desbloqueo | Derrotar al jefe Fénix de Ceniza (nivel 3) |
 
 ## Cómo desbloquearla
-Llegar al nivel 3 durante una partida: la nave se desbloquea en cuanto alcanzas ese nivel (`unlockLevel: 3`).
+- Derrotar por primera vez al jefe [Fénix de Ceniza](Boss-Phoenix), que aparece en el nivel 3. La nave se entrega como recompensa (`unlockBoss: phoenix`).
 
 ## Habilidad
 Habilidad: [Plumas del Fénix](Ability-Phoenix-Feathers). El botón especial dispara 3 plumas.

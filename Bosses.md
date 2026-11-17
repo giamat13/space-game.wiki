@@ -11,10 +11,10 @@
 | שלבי אבן הדרך | 100 / 250 / 500 / 750 / 1000, ואז כל 250 שלבים |
 
 ## איך זה עובד
-- הבוס הראשון מגיע בשלב 10, ואחריו בוס בכל 25 שלבים.
+- בוס הספינה Phoenix מגיע בשלב 3 ובוס הספינה Vortex בשלב 5, ניבי התאומים בשלב 15, ואחר כך בוס בכל 25 שלבים מ-50 (אין בוס בשלבים 10 ו-25).
 - בשלבים 100, 250, 500, 750 ו-1000 מופיע במקומו בוס אבן דרך, ולאחר 1000 גם כל 250 שלבים.
 - כשכל 25 הבוסים הרגילים עברו, הסבב מתחיל מחדש בגרסה מוגברת (דרגה 2 ומעלה): הבוס מקבל גוון שונה ולוקח טריקים מבוסים אחרים. למשל בשלב 700 חוזר שומר הגרוטאות מוגבר.
-- ניצחון על ניבי התאומים בפעם הראשונה פותח את הספינה דרקון.
+- ניצחון ראשון על עוף החול המאפיר פותח את הספינה Phoenix, וניצחון ראשון על מערבולת הזעם פותח את Vortex. הדרקון נפתח בשלב 25.
 
 ## מספרים
 
@@ -22,8 +22,9 @@
 
 | שלב | בוס |
 |---|---|
-| 10 | [שומר הגרוטאות](Boss-Warden) |
-| 25 | [ניבי התאומים](Boss-Twins) |
+| 3 | [עוף החול המאפיר](Boss-Phoenix) |
+| 5 | [מערבולת הזעם](Boss-Vortex) |
+| 15 | [ניבי התאומים](Boss-Twins) |
 | 50 | [מלך הקוביות](Boss-Cubeking) |
 | 75 | [מלכת הכוורת](Boss-Hive) |
 | 125 | [המבצר](Boss-Bulwark) |
@@ -76,10 +77,10 @@
 | Milestone levels | 100 / 250 / 500 / 750 / 1000, then every 250 levels |
 
 ## How it works
-- The first boss arrives at level 10, then one every 25 levels.
+- The Phoenix ship boss arrives at level 3 and the Vortex ship boss at level 5, Twin Fangs at level 15, then one boss every 25 levels from level 50 (no boss at levels 10 and 25).
 - At levels 100, 250, 500, 750 and 1000 a milestone boss takes the slot, and after 1000 one appears every 250 levels.
 - When all 25 regular bosses have been fought, the cycle restarts in an ascended form (tier 2 and up): the boss gets a different hue and borrows tricks from other bosses. For example, at level 700 the Scrap Warden returns ascended.
-- Beating Twin Fangs for the first time unlocks the Dragon ship.
+- The first win over the Ashen Phoenix unlocks the Phoenix ship, and the first win over the Maelstrom unlocks the Vortex ship. The Dragon unlocks at level 25.
 
 ## Numbers
 
@@ -87,8 +88,9 @@
 
 | Level | Boss |
 |---|---|
-| 10 | [Scrap Warden](Boss-Warden) |
-| 25 | [Twin Fangs](Boss-Twins) |
+| 3 | [Ashen Phoenix](Boss-Phoenix) |
+| 5 | [Maelstrom](Boss-Vortex) |
+| 15 | [Twin Fangs](Boss-Twins) |
 | 50 | [Cube King](Boss-Cubeking) |
 | 75 | [Hive Queen](Boss-Hive) |
 | 125 | [Bulwark](Boss-Bulwark) |
@@ -141,10 +143,10 @@
 | مراحل المحطات | 100 / 250 / 500 / 750 / 1000, ثم كل 250 مرحلة |
 
 ## كيف تعمل
-- يظهر أول زعيم عند المرحلة 10، ثم زعيم كل 25 مرحلة.
+- يظهر زعيم سفينة Phoenix عند المرحلة 3 وزعيم سفينة Vortex عند المرحلة 5، والنابان التوأمان عند المرحلة 15، ثم زعيم كل 25 مرحلة ابتداءً من المرحلة 50 (لا زعيم عند المرحلتين 10 و25).
 - عند المراحل 100 و250 و500 و750 و1000 يحل زعيم محطة مكان الزعيم العادي، وبعد 1000 يظهر واحد كل 250 مرحلة.
 - بعد مواجهة الزعماء العاديين الـ25 كلهم تبدأ الدورة من جديد بنسخة مُعزَّزة (المستوى 2 فما فوق): يتغير لون الزعيم ويستعير حيلًا من زعماء آخرين. مثلًا عند المرحلة 700 يعود حارس الخردة بنسخته المعزَّزة.
-- هزيمة النابين التوأمين لأول مرة تفتح سفينة التنين.
+- الفوز الأول على العنقاء الرمادية يفتح سفينة Phoenix، والفوز الأول على الدوامة الهائجة يفتح سفينة Vortex. التنين يُفتح عند المرحلة 25.
 
 ## الأرقام
 
@@ -152,8 +154,9 @@
 
 | المرحلة | الزعيم |
 |---|---|
-| 10 | [حارس الخردة](Boss-Warden) |
-| 25 | [النابان التوأمان](Boss-Twins) |
+| 3 | [العنقاء الرمادية](Boss-Phoenix) |
+| 5 | [الدوامة الهائجة](Boss-Vortex) |
+| 15 | [النابان التوأمان](Boss-Twins) |
 | 50 | [ملك المكعبات](Boss-Cubeking) |
 | 75 | [ملكة الخلية](Boss-Hive) |
 | 125 | [الحصن](Boss-Bulwark) |
@@ -206,10 +209,10 @@
 | Уровни вех | 100 / 250 / 500 / 750 / 1000, затем каждые 250 уровней |
 
 ## Как работает
-- Первый босс приходит на уровне 10, затем по одному каждые 25 уровней.
+- Босс корабля Phoenix приходит на уровне 3, босс корабля Vortex — на уровне 5, Клыки-Близнецы — на уровне 15, затем по одному боссу каждые 25 уровней начиная с 50 (на уровнях 10 и 25 боссов нет).
 - На уровнях 100, 250, 500, 750 и 1000 вместо обычного босса выходит босс-веха, а после 1000 — каждые 250 уровней.
 - Когда пройдены все 25 обычных боссов, цикл начинается заново в возвышенной форме (ранг 2 и выше): босс меняет оттенок и заимствует приёмы других боссов. Например, на уровне 700 возвращается Страж Свалки в возвышенной форме.
-- Первая победа над Клыками-Близнецами открывает корабль «Дракон».
+- Первая победа над Пепельным Фениксом открывает корабль Phoenix, а над Мальстрёмом — корабль Vortex. Дракон открывается на уровне 25.
 
 ## Числа
 
@@ -217,8 +220,9 @@
 
 | Уровень | Босс |
 |---|---|
-| 10 | [Страж Свалки](Boss-Warden) |
-| 25 | [Клыки-Близнецы](Boss-Twins) |
+| 3 | [Пепельный Феникс](Boss-Phoenix) |
+| 5 | [Мальстрём](Boss-Vortex) |
+| 15 | [Клыки-Близнецы](Boss-Twins) |
 | 50 | [Король Кубов](Boss-Cubeking) |
 | 75 | [Королева Улья](Boss-Hive) |
 | 125 | [Бастион](Boss-Bulwark) |
@@ -271,10 +275,10 @@
 | Niveaux des paliers | 100 / 250 / 500 / 750 / 1000, puis tous les 250 niveaux |
 
 ## Fonctionnement
-- Le premier boss arrive au niveau 10, puis un tous les 25 niveaux.
+- Le boss du vaisseau Phoenix arrive au niveau 3 et celui du vaisseau Vortex au niveau 5, les Crocs Jumeaux au niveau 15, puis un boss tous les 25 niveaux à partir du niveau 50 (aucun boss aux niveaux 10 et 25).
 - Aux niveaux 100, 250, 500, 750 et 1000, un boss de palier prend la place, et après 1000 il en vient un tous les 250 niveaux.
 - Une fois les 25 boss classiques affrontés, le cycle recommence sous une forme élevée (rang 2 et plus) : le boss change de teinte et emprunte des techniques à d’autres boss. Par exemple, au niveau 700, le Gardien de Ferraille revient élevé.
-- Vaincre les Crocs Jumeaux pour la première fois débloque le vaisseau Dragon.
+- La première victoire sur le Phénix de Cendre débloque le vaisseau Phoenix, et celle sur le Maelström le vaisseau Vortex. Le Dragon se débloque au niveau 25.
 
 ## Chiffres
 
@@ -282,8 +286,9 @@
 
 | Niveau | Boss |
 |---|---|
-| 10 | [Gardien de Ferraille](Boss-Warden) |
-| 25 | [Crocs Jumeaux](Boss-Twins) |
+| 3 | [Phénix de Cendre](Boss-Phoenix) |
+| 5 | [Maelström](Boss-Vortex) |
+| 15 | [Crocs Jumeaux](Boss-Twins) |
 | 50 | [Roi des Cubes](Boss-Cubeking) |
 | 75 | [Reine de la Ruche](Boss-Hive) |
 | 125 | [Rempart](Boss-Bulwark) |
@@ -336,10 +341,10 @@
 | Niveles de hito | 100 / 250 / 500 / 750 / 1000, después cada 250 niveles |
 
 ## Cómo funciona
-- El primer jefe llega en el nivel 10, y después uno cada 25 niveles.
+- El jefe de la nave Phoenix llega en el nivel 3 y el de la nave Vortex en el nivel 5, los Colmillos Gemelos en el nivel 15, y después uno cada 25 niveles desde el nivel 50 (no hay jefe en los niveles 10 y 25).
 - En los niveles 100, 250, 500, 750 y 1000 un jefe de hito ocupa el lugar, y después del 1000 aparece uno cada 250 niveles.
 - Cuando se han enfrentado los 25 jefes normales, el ciclo se reinicia en forma ascendida (rango 2 en adelante): el jefe cambia de tono y toma prestados trucos de otros jefes. Por ejemplo, en el nivel 700 vuelve el Guardián de Chatarra ascendido.
-- Vencer a los Colmillos Gemelos por primera vez desbloquea la nave Dragón.
+- La primera victoria sobre el Fénix de Ceniza desbloquea la nave Phoenix, y sobre el Maelstrom la nave Vortex. El Dragón se desbloquea en el nivel 25.
 
 ## Números
 
@@ -347,8 +352,9 @@
 
 | Nivel | Jefe |
 |---|---|
-| 10 | [Guardián de Chatarra](Boss-Warden) |
-| 25 | [Colmillos Gemelos](Boss-Twins) |
+| 3 | [Fénix de Ceniza](Boss-Phoenix) |
+| 5 | [Maelstrom](Boss-Vortex) |
+| 15 | [Colmillos Gemelos](Boss-Twins) |
 | 50 | [Rey de los Cubos](Boss-Cubeking) |
 | 75 | [Reina de la Colmena](Boss-Hive) |
 | 125 | [Baluarte](Boss-Bulwark) |

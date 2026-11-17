@@ -8,7 +8,7 @@
 
 | פרט | ערך |
 |---|---|
-| מופיע לראשונה בשלב | 10 |
+| מופיע לראשונה בשלב | 700 (בגרסה מוגברת) |
 | צבע | `#ff9d3c` |
 | גודל | 140 px |
 | מכפיל HP | ×1 |
@@ -43,7 +43,7 @@
 
 | Item | Value |
 |---|---|
-| First appears at level | 10 |
+| First appears at level | 700 (ascended) |
 | Colour | `#ff9d3c` |
 | Size | 140 px |
 | HP factor | ×1 |
@@ -78,7 +78,7 @@ Its armour weakens every normal hit: each shot does 65% of its damage. The `vent
 
 | البند | القيمة |
 |---|---|
-| أول ظهور عند المرحلة | 10 |
+| أول ظهور عند المرحلة | 700 (بنسخة معزَّزة) |
 | اللون | `#ff9d3c` |
 | الحجم | 140 بكسل |
 | معامل الصحة | ×1 |
@@ -113,7 +113,7 @@ Its armour weakens every normal hit: each shot does 65% of its damage. The `vent
 
 | Параметр | Значение |
 |---|---|
-| Первое появление (уровень) | 10 |
+| Первое появление (уровень) | 700 (усиленный) |
 | Цвет | `#ff9d3c` |
 | Размер | 140 px |
 | Множитель HP | ×1 |
@@ -148,7 +148,7 @@ Its armour weakens every normal hit: each shot does 65% of its damage. The `vent
 
 | Élément | Valeur |
 |---|---|
-| Premier combat (niveau) | 10 |
+| Premier combat (niveau) | 700 (version rehaussée) |
 | Couleur | `#ff9d3c` |
 | Taille | 140 px |
 | Multiplicateur de PV | ×1 |
@@ -183,7 +183,7 @@ Son blindage réduit chaque tir normal : chaque projectile ne fait que 65 % des 
 
 | Elemento | Valor |
 |---|---|
-| Primer combate (nivel) | 10 |
+| Primer combate (nivel) | 700 (ascendido) |
 | Color | `#ff9d3c` |
 | Tamaño | 140 px |
 | Factor de HP | ×1 |
