@@ -6,6 +6,7 @@
 - [Level Up](Level-Up)
 - [Pickups](Pickups)
 - [Shop and Upgrades](Shop-and-Upgrades)
+- [Sound Effects](Sound-Effects)
 - [Achievements](Achievements)
 - [Speedrun](Speedrun)
 - [Accounts and Leaderboards](Accounts-and-Leaderboards)

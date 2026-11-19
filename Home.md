@@ -22,6 +22,7 @@
 | [Ammo](Ammo) | תחמושת |
 | [Pickups](Pickups) | מה אוספים ומה זה נותן |
 | [Shop and Upgrades](Shop-and-Upgrades) | חנות, שדרוגים וספינות |
+| [Sound Effects](Sound-Effects) | צלילים לכל דבר במשחק והגדרות שמע |
 
 <a name="he-ships"></a>
 
@@ -164,6 +165,7 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Ammo](Ammo) | Ammo |
 | [Pickups](Pickups) | What you collect and what it does |
 | [Shop and Upgrades](Shop-and-Upgrades) | Shop, upgrades and ships |
+| [Sound Effects](Sound-Effects) | Sounds for everything in the game and audio settings |
 
 <a name="en-ships"></a>
 
@@ -306,6 +308,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Ammo](Ammo) | الذخيرة |
 | [Pickups](Pickups) | ما تجمعه وفائدته |
 | [Shop and Upgrades](Shop-and-Upgrades) | المتجر والترقيات والسفن |
+| [Sound Effects](Sound-Effects) | أصوات لكل شيء في اللعبة وإعدادات الصوت |
 
 <a name="ar-ships"></a>
 
@@ -448,6 +451,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Ammo](Ammo) | Боезапас |
 | [Pickups](Pickups) | Что собирать и зачем |
 | [Shop and Upgrades](Shop-and-Upgrades) | Магазин, улучшения и корабли |
+| [Sound Effects](Sound-Effects) | Звуки для всего в игре и настройки звука |
 
 <a name="ru-ships"></a>
 
@@ -590,6 +594,7 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | [Ammo](Ammo) | Munitions |
 | [Pickups](Pickups) | Ce que vous ramassez et à quoi ça sert |
 | [Shop and Upgrades](Shop-and-Upgrades) | Boutique, améliorations et vaisseaux |
+| [Sound Effects](Sound-Effects) | Des sons pour tout le jeu et les réglages audio |
 
 <a name="fr-ships"></a>
 
@@ -732,6 +737,7 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | [Ammo](Ammo) | Munición |
 | [Pickups](Pickups) | Qué recoges y para qué sirve |
 | [Shop and Upgrades](Shop-and-Upgrades) | Tienda, mejoras y naves |
+| [Sound Effects](Sound-Effects) | Sonidos para todo el juego y ajustes de audio |
 
 <a name="es-ships"></a>
 
