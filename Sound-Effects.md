@@ -4,7 +4,12 @@
 
 **קפיצה לשפה:** [עברית](#lang-he) · [English](#lang-en) · [العربية](#lang-ar) · [Русский](#lang-ru) · [Français](#lang-fr) · [Español](#lang-es)
 
-לכל דבר במשחק יש צליל. כל הצלילים נוצרים בזמן אמת ב-Web Audio API (`js/sfx.js`), בלי קובצי שמע. כל צליל ממוקם שמאלה או ימינה לפי מקום המקור על המסך, עם הד חללי, ובכל השמעה הגובה משתנה מעט כדי שצליל חוזר לא יישמע זהה.
+לכל דבר במשחק יש צליל. מנוע הצליל (`js/sfx.js`, Web Audio API) משלב שני סוגים:
+
+- **צלילים מוקלטים**: 76 קבצים בתיקייה `assets/sfx/` מחבילות של Kenney (רישיון CC0). לאירוע אחד יכולות להיות כמה גרסאות שאחת מהן נבחרת באקראי, ואפשר גם לשלב כמה הקלטות יחד (למשל בפיצוץ, במוות של בוס ובסוף המשחק).
+- **צלילים שנוצרו בזמן אמת (סינתזה)**: ירי אש, המבורגר, השמנה והרזיה, אזעקת בוס, אזהרת התקפה ומעבר מהיר (whoosh). שכבת סינתזה נוספת על חלק מההקלטות: נצנוצים בעליית שלב ובניצחון, נהמה ב-Dragon ואקורד ב-Phoenix. אם קובץ עוד לא נטען, או שהדפדפן לא מצליח לפענח אותו, מושמע במקומו הצליל המסונתז.
+
+כל צליל ממוקם שמאלה או ימינה לפי מקום המקור על המסך, עם הד חללי, ובכל השמעה הגובה משתנה מעט. כל הקלטה מכוונת לעוצמה קבועה משלה, כדי שכל הצלילים יישמעו מאוזנים.
 
 | קבוצה | צלילים |
 |---|---|
@@ -32,7 +37,12 @@
 
 # 🔊 Sound Effects
 
-Everything in the game has a sound. All sounds are synthesized live with the Web Audio API (`js/sfx.js`), with no audio files. Each sound is placed left or right by where its source is on the screen, with a space-hall reverb, and every play changes the pitch slightly so a repeated sound never sounds identical.
+Everything in the game has a sound. The sound engine (`js/sfx.js`, Web Audio API) mixes two kinds:
+
+- **Recorded sounds**: 76 files in `assets/sfx/` from packs by Kenney (CC0 license). One event can have several variants, one picked at random, and several recordings can be layered (for example in explosions, boss deaths and game over).
+- **Sounds synthesized live**: fire shots, burger, getting fat and slim, boss alarm, attack warning, and the whoosh. A synth layer is added to some recordings: sparkles on level up and victory, a growl for Dragon, a chord for Phoenix. If a file is not loaded yet, or the browser cannot decode it, the synthesized sound plays instead.
+
+Each sound is placed left or right by where its source is on the screen, with a space-hall reverb, and every play changes the pitch slightly. Each recording is brought to its own set loudness, so all sounds stay balanced.
 
 | Group | Sounds |
 |---|---|
@@ -60,7 +70,12 @@ In the **📱 Device** tab of the settings: on or off, a volume slider (0–100,
 
 # 🔊 المؤثرات الصوتية
 
-لكل شيء في اللعبة صوت. كل الأصوات تُولَّد مباشرة باستخدام Web Audio API (`js/sfx.js`) دون ملفات صوتية. يوضع كل صوت يسارًا أو يمينًا حسب مكان مصدره على الشاشة، مع صدى فضائي، وفي كل تشغيل تتغير طبقة الصوت قليلًا حتى لا يبدو الصوت المتكرر متطابقًا.
+لكل شيء في اللعبة صوت. يجمع محرك الصوت (`js/sfx.js`، Web Audio API) نوعين:
+
+- **أصوات مسجّلة**: 76 ملفًا في `assets/sfx/` من حزم Kenney (رخصة CC0). قد يكون للحدث الواحد عدة نسخ تُختار إحداها عشوائيًا، ويمكن دمج عدة تسجيلات معًا (مثلًا في الانفجارات وموت الزعيم ونهاية اللعبة).
+- **أصوات مُولَّدة مباشرة**: طلقات النار، البرغر، السمنة والنحافة، إنذار الزعيم، تحذير الهجوم وصوت الاندفاع (whoosh). تُضاف طبقة مُولَّدة إلى بعض التسجيلات: بريق عند رفع المستوى والنصر، زئير لـ Dragon، وتآلف لـ Phoenix. إذا لم يُحمَّل الملف بعد أو لم يستطع المتصفح فكّه، يُشغَّل الصوت المُولَّد بدلًا منه.
+
+يوضع كل صوت يسارًا أو يمينًا حسب مكان مصدره على الشاشة، مع صدى فضائي، وفي كل تشغيل تتغير طبقة الصوت قليلًا. يُضبط كل تسجيل على مستوى صوت ثابت خاص به، لتبقى الأصوات كلها متوازنة.
 
 | المجموعة | الأصوات |
 |---|---|
@@ -88,7 +103,12 @@ In the **📱 Device** tab of the settings: on or off, a volume slider (0–100,
 
 # 🔊 Звуковые эффекты
 
-У всего в игре есть звук. Все звуки синтезируются в реальном времени через Web Audio API (`js/sfx.js`), без аудиофайлов. Каждый звук звучит слева или справа в зависимости от положения источника на экране, с космической реверберацией, а при каждом воспроизведении высота слегка меняется, чтобы повторяющийся звук не звучал одинаково.
+У всего в игре есть звук. Звуковой движок (`js/sfx.js`, Web Audio API) сочетает два вида звуков:
+
+- **Записанные звуки**: 76 файлов в `assets/sfx/` из наборов Kenney (лицензия CC0). У одного события может быть несколько вариантов, из которых один выбирается случайно, а несколько записей можно накладывать друг на друга (например, во взрывах, при смерти босса и в конце игры).
+- **Звуки, синтезируемые в реальном времени**: огненные выстрелы, бургер, толстение и похудение, сирена босса, предупреждение об атаке и свист (whoosh). К некоторым записям добавляется синтезированный слой: искры при новом уровне и победе, рык у Dragon, аккорд у Phoenix. Если файл ещё не загружен или браузер не может его декодировать, вместо него звучит синтезированный звук.
+
+Каждый звук звучит слева или справа в зависимости от положения источника на экране, с космической реверберацией, а при каждом воспроизведении высота слегка меняется. Каждая запись приводится к своей заданной громкости, чтобы все звуки были сбалансированы.
 
 | Группа | Звуки |
 |---|---|
@@ -116,7 +136,12 @@ In the **📱 Device** tab of the settings: on or off, a volume slider (0–100,
 
 # 🔊 Effets sonores
 
-Tout dans le jeu a un son. Tous les sons sont synthétisés en direct avec la Web Audio API (`js/sfx.js`), sans fichier audio. Chaque son est placé à gauche ou à droite selon la position de sa source à l'écran, avec une réverbération spatiale, et chaque lecture change un peu la hauteur pour qu'un son répété ne soit jamais identique.
+Tout dans le jeu a un son. Le moteur sonore (`js/sfx.js`, Web Audio API) combine deux sortes de sons :
+
+- **Sons enregistrés** : 76 fichiers dans `assets/sfx/`, issus de packs de Kenney (licence CC0). Un événement peut avoir plusieurs variantes, dont une est choisie au hasard, et plusieurs enregistrements peuvent être superposés (par exemple pour les explosions, la mort d'un boss et la fin de partie).
+- **Sons synthétisés en direct** : tirs de feu, burger, grossir et maigrir, alarme de boss, alerte d'attaque et souffle (whoosh). Une couche synthétisée s'ajoute à certains enregistrements : des étincelles au niveau supérieur et à la victoire, un grognement pour Dragon, un accord pour Phoenix. Si un fichier n'est pas encore chargé, ou si le navigateur ne peut pas le décoder, le son synthétisé est joué à sa place.
+
+Chaque son est placé à gauche ou à droite selon la position de sa source à l'écran, avec une réverbération spatiale, et chaque lecture change un peu la hauteur. Chaque enregistrement est réglé à son propre volume fixe, pour que tous les sons restent équilibrés.
 
 | Groupe | Sons |
 |---|---|
@@ -144,7 +169,12 @@ Dans l'onglet **📱 Appareil** des réglages : activé ou désactivé, un curse
 
 # 🔊 Efectos de sonido
 
-Todo en el juego tiene sonido. Todos los sonidos se sintetizan en vivo con la Web Audio API (`js/sfx.js`), sin archivos de audio. Cada sonido se coloca a la izquierda o a la derecha según dónde esté su origen en la pantalla, con reverberación espacial, y en cada reproducción el tono cambia un poco para que un sonido repetido nunca suene idéntico.
+Todo en el juego tiene sonido. El motor de sonido (`js/sfx.js`, Web Audio API) combina dos tipos:
+
+- **Sonidos grabados**: 76 archivos en `assets/sfx/` de paquetes de Kenney (licencia CC0). Un evento puede tener varias variantes, de las que se elige una al azar, y se pueden superponer varias grabaciones (por ejemplo en las explosiones, la muerte de un jefe y el fin del juego).
+- **Sonidos sintetizados en vivo**: disparos de fuego, hamburguesa, engordar y adelgazar, alarma de jefe, aviso de ataque y el silbido (whoosh). A algunas grabaciones se les añade una capa sintetizada: destellos al subir de nivel y en la victoria, un gruñido para Dragon y un acorde para Phoenix. Si un archivo aún no se ha cargado, o el navegador no puede decodificarlo, suena en su lugar el sonido sintetizado.
+
+Cada sonido se coloca a la izquierda o a la derecha según dónde esté su origen en la pantalla, con reverberación espacial, y en cada reproducción el tono cambia un poco. Cada grabación se ajusta a su propio volumen fijo, para que todos los sonidos queden equilibrados.
 
 | Grupo | Sonidos |
 |---|---|
