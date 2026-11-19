@@ -15,9 +15,9 @@
 - מביסים בפעם הראשונה את [ניבי התאומים](Boss-Twins), שמופיעים בשלב 15. הספינה ניתנת כפרס (`unlocksSkin: ivory`).
 
 ## יכולת
-- שן המגן (כפתור היכולת): שן עומדת מול הספינה 15 שניות (15000 ms). היא סופגת את 3 הפגיעות הבאות שהיו פוגעות בספינה, והספינה לא מקבלת נזק בזמן הזה. כל עוד השן עומדת, כל ירייה מקבלת נזק ×1.5.
-- שדרוג **משך** (לשונית Ivory, 3 רמות) מוסיף 5 שניות לכל רמה: 20, 25, 30 שניות. ראו [חנות ושדרוגים](Shop-and-Upgrades).
-- כשהשן נשברת אחרי 3 פגיעות, היא נעלמת מיד.
+- שן המגן (כפתור היכולת): שן עומדת מול הספינה 10 שניות (10000 ms). היא סופגת את 3 הפגיעות הבאות שהיו פוגעות בספינה, והספינה לא מקבלת נזק בזמן הזה. כל עוד השן עומדת, כל ירייה מקבלת נזק ×1.5.
+- שדרוג **שן** (לשונית Ivory, 49 רמות): בלי תוספת זמן, כל רמה מוסיפה 2 פגיעות לשן, עד 100 פגיעות (3 + 2 לכל רמה). מחיר רמה: 5,000 × מספר הרמה. ראו [חנות ושדרוגים](Shop-and-Upgrades).
+- כל פגיעה שהשן סופגת מוסיפה סדק על השן (הסדקים גדלים לפי חלק הפגיעות שנספגו) ומרעידה את הספינה לרגע. כשהשן נשברת, היא מתנפצת ונעלמת.
 - קירור: 30000 ms. שדרוגי הקירור הכלליים ([חנות ושדרוגים](Shop-and-Upgrades)) חלים גם עליה.
 
 ## כדור
@@ -48,9 +48,9 @@
 - Defeat [Twin Fangs](Boss-Twins), who appear at level 15, for the first time. The ship is given as a reward (`unlocksSkin: ivory`).
 
 ## Ability
-- Tooth Shield (ability button): a tooth stands in front of the ship for 15 seconds (15000 ms). It takes the next 3 hits that would have hit the ship, and the ship takes no damage meanwhile. While the tooth stands, every shot deals ×1.5 damage.
-- Duration upgrade (Ivory tab, 3 levels) adds 5 s per level: 20, 25, 30 s. See [Shop and Upgrades](Shop-and-Upgrades).
-- When the tooth breaks after 3 hits, it disappears at once.
+- Tooth Shield (ability button): a tooth stands in front of the ship for 10 seconds (10000 ms). It takes the next 3 hits that would have hit the ship, and the ship takes no damage meanwhile. While the tooth stands, every shot deals ×1.5 damage.
+- Tooth upgrade (Ivory tab, 49 levels): no extra time, each level adds 2 hits to the tooth, up to 100 hits (3 + 2 per level). A level costs 5,000 × its number. See [Shop and Upgrades](Shop-and-Upgrades).
+- Each hit the tooth takes adds a crack to it (the cracks grow with the share of hits taken) and shakes the ship for a moment. When the tooth breaks, it shatters and disappears.
 - Cooldown: 30000 ms. The general cooldown upgrades ([Shop and Upgrades](Shop-and-Upgrades)) apply to it too.
 
 ## Shot
@@ -81,9 +81,9 @@
 - هزيمة زعيم [النابان التوأمان](Boss-Twins)، الذي يظهر عند المرحلة 15، لأول مرة. تُمنح السفينة كجائزة (`unlocksSkin: ivory`).
 
 ## القدرة
-- درع السن (زر القدرة): تقف سن أمام السفينة لمدة 15 ثانية (15000 ms). تمتص أول 3 ضربات كانت ستصيب السفينة، ولا تتضرر السفينة خلال هذه المدة. وطالما السن واقفة، كل طلقة تسبب ضرراً ×1.5.
-- ترقية **المدة** (تبويب Ivory، 3 مستويات) تضيف 5 ثوانٍ لكل مستوى: 20 و25 و30 ثانية. انظر [المتجر والترقيات](Shop-and-Upgrades).
-- عندما تنكسر السن بعد 3 ضربات تختفي فوراً.
+- درع السن (زر القدرة): تقف سن أمام السفينة لمدة 10 ثوانٍ (10000 ms). تمتص أول 3 ضربات كانت ستصيب السفينة، ولا تتضرر السفينة خلال هذه المدة. وطالما السن واقفة، كل طلقة تسبب ضرراً ×1.5.
+- ترقية **السن** (تبويب Ivory، 49 مستوى): دون وقت إضافي، كل مستوى يضيف ضربتين للسن، حتى 100 ضربة (3 + 2 لكل مستوى). سعر المستوى: 5,000 × رقمه. انظر [المتجر والترقيات](Shop-and-Upgrades).
+- كل ضربة تمتصها السن تضيف شقاً عليها (تكبر الشقوق بحسب نسبة الضربات الممتصة) وتهز السفينة للحظة. عندما تنكسر السن تتحطم وتختفي.
 - التبريد: 30000 ms. ترقيات التبريد العامة ([المتجر والترقيات](Shop-and-Upgrades)) تنطبق عليها أيضاً.
 
 ## الرصاصة
@@ -114,9 +114,9 @@
 - Впервые победить босса [Клыки-Близнецы](Boss-Twins), который появляется на уровне 15. Корабль выдаётся наградой (`unlocksSkin: ivory`).
 
 ## Способность
-- Зуб-щит (кнопка способности): зуб стоит перед кораблём 15 секунд (15000 ms). Он принимает на себя следующие 3 удара, которые попали бы в корабль; корабль в это время не получает урона. Пока зуб стоит, каждый выстрел наносит ×1.5 урона.
-- Улучшение **длительности** (вкладка Ivory, 3 уровня) добавляет 5 с за уровень: 20, 25, 30 с. См. [Магазин и улучшения](Shop-and-Upgrades).
-- Когда зуб ломается после 3 ударов, он сразу исчезает.
+- Зуб-щит (кнопка способности): зуб стоит перед кораблём 10 секунд (10000 ms). Он принимает на себя следующие 3 удара, которые попали бы в корабль; корабль в это время не получает урона. Пока зуб стоит, каждый выстрел наносит ×1.5 урона.
+- Улучшение **зуба** (вкладка Ivory, 49 уровней): без добавочного времени, каждый уровень добавляет зубу 2 удара, максимум 100 ударов (3 + 2 за уровень). Цена уровня: 5 000 × его номер. См. [Магазин и улучшения](Shop-and-Upgrades).
+- Каждый принятый зубом удар добавляет на нём трещину (трещины растут по доле принятых ударов) и на миг встряхивает корабль. Когда зуб ломается, он разлетается на осколки и исчезает.
 - Перезарядка: 30000 ms. Общие улучшения перезарядки ([Магазин и улучшения](Shop-and-Upgrades)) действуют и на неё.
 
 ## Выстрел
@@ -147,9 +147,9 @@
 - Vaincre pour la première fois le boss [Crocs Jumeaux](Boss-Twins), qui apparaît au niveau 15. Le vaisseau est donné en récompense (`unlocksSkin: ivory`).
 
 ## Capacité
-- Bouclier-dent (bouton de capacité) : une dent se dresse devant le vaisseau pendant 15 secondes (15000 ms). Elle encaisse les 3 coups suivants qui auraient touché le vaisseau, lequel ne subit aucun dégât pendant ce temps. Tant que la dent est debout, chaque tir inflige ×1.5 dégâts.
-- Amélioration de **durée** (onglet Ivoire, 3 niveaux) : +5 s par niveau, soit 20, 25, 30 s. Voir [Boutique et améliorations](Shop-and-Upgrades).
-- Quand la dent se brise après 3 coups, elle disparaît aussitôt.
+- Bouclier-dent (bouton de capacité) : une dent se dresse devant le vaisseau pendant 10 secondes (10000 ms). Elle encaisse les 3 coups suivants qui auraient touché le vaisseau, lequel ne subit aucun dégât pendant ce temps. Tant que la dent est debout, chaque tir inflige ×1.5 dégâts.
+- Amélioration de la **dent** (onglet Ivoire, 49 niveaux) : pas de temps en plus, chaque niveau ajoute 2 coups à la dent, jusqu’à 100 coups (3 + 2 par niveau). Un niveau coûte 5 000 × son numéro. Voir [Boutique et améliorations](Shop-and-Upgrades).
+- Chaque coup encaissé ajoute une fissure sur la dent (les fissures grandissent selon la part de coups encaissés) et secoue un instant le vaisseau. Quand la dent se brise, elle éclate et disparaît.
 - Recharge : 30000 ms. Les améliorations de recharge générales ([Boutique et améliorations](Shop-and-Upgrades)) s’appliquent aussi.
 
 ## Tir
@@ -180,9 +180,9 @@
 - Derrotar por primera vez al jefe [Colmillos Gemelos](Boss-Twins), que aparece en el nivel 15. La nave se entrega como recompensa (`unlocksSkin: ivory`).
 
 ## Habilidad
-- Escudo-diente (botón de habilidad): un diente se planta delante de la nave durante 15 segundos (15000 ms). Recibe los siguientes 3 golpes que habrían alcanzado a la nave, y la nave no recibe daño mientras tanto. Mientras el diente está en pie, cada disparo hace ×1.5 de daño.
-- Mejora de **duración** (pestaña de Marfil, 3 niveles): +5 s por nivel, es decir 20, 25, 30 s. Ver [Tienda y mejoras](Shop-and-Upgrades).
-- Cuando el diente se rompe tras 3 golpes, desaparece al instante.
+- Escudo-diente (botón de habilidad): un diente se planta delante de la nave durante 10 segundos (10000 ms). Recibe los siguientes 3 golpes que habrían alcanzado a la nave, y la nave no recibe daño mientras tanto. Mientras el diente está en pie, cada disparo hace ×1.5 de daño.
+- Mejora del **diente** (pestaña de Marfil, 49 niveles): sin tiempo extra, cada nivel añade 2 golpes al diente, hasta 100 golpes (3 + 2 por nivel). Un nivel cuesta 5,000 × su número. Ver [Tienda y mejoras](Shop-and-Upgrades).
+- Cada golpe que recibe el diente le añade una grieta (las grietas crecen según la parte de golpes recibidos) y sacude un instante la nave. Cuando el diente se rompe, estalla y desaparece.
 - Enfriamiento: 30000 ms. Las mejoras de enfriamiento generales ([Tienda y mejoras](Shop-and-Upgrades)) también le afectan.
 
 ## Disparo

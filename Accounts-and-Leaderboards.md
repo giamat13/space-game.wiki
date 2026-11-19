@@ -20,6 +20,7 @@
 
 ## שמירה בלי אינטרנט
 - כל שמירה (תוצאה, מטבעות, חנות, הישגים, הגדרות) נכנסת לתור `cloudOutbox_v2` ונשלחת בבקשה אחת.
+- שינויים שנוספו לשמירה בזמן שהיא כבר נשלחת (למשל ספינה שנפתחת מיד אחרי פרס בוס) לא נמחקים מהתור: הם נשארים ונשלחים בשליחה הבאה.
 - אם אין חיבור או שהשרת מסרב, השמירה נשארת בתור. היא נשלחת שוב כשהחיבור חוזר, כל 2 דקות, וכשחוזרים ללשונית.
 - התור נשאר גם אחרי התנתקות, ונשלח בהתחברות הבאה של אותו חשבון.
 
@@ -90,6 +91,7 @@
 
 ## Saving without internet
 - Every save (score, coins, shop, achievements, settings) goes into the `cloudOutbox_v2` queue and is sent in one request.
+- Changes added to a save while it is already being sent (for example a ship unlocked right after a boss reward) are not removed from the queue: they stay and go out in the next send.
 - With no connection, or if the server refuses, the save stays in the queue. It is sent again when the connection returns, every 2 minutes, and when you return to the tab.
 - The queue survives signing out and is sent the next time the same account signs in.
 
@@ -160,6 +162,7 @@
 
 ## الحفظ بدون إنترنت
 - يدخل كل حفظ (النتيجة، العملات، المتجر، الإنجازات، الإعدادات) إلى طابور `cloudOutbox_v2` ويُرسل في طلب واحد.
+- التغييرات التي تُضاف إلى حفظ أثناء إرساله (مثل سفينة تُفتح مباشرة بعد مكافأة زعيم) لا تُحذف من الطابور: تبقى وتُرسل في الإرسال التالي.
 - إذا لم يوجد اتصال أو رفض الخادم، يبقى الحفظ في الطابور. يُرسل مجددًا عند عودة الاتصال، وكل 2 دقيقة، وعند العودة إلى التبويب.
 - يبقى الطابور بعد تسجيل الخروج ويُرسل عند تسجيل دخول الحساب نفسه مرة أخرى.
 
@@ -230,6 +233,7 @@
 
 ## Сохранение без интернета
 - Каждое сохранение (результат, монеты, магазин, достижения, настройки) попадает в очередь `cloudOutbox_v2` и отправляется одним запросом.
+- Изменения, добавленные в сохранение, пока оно уже отправляется (например, корабль, открытый сразу после награды за босса), не удаляются из очереди: они остаются и уходят при следующей отправке.
 - Если связи нет или сервер отказывает, сохранение остаётся в очереди. Оно отправляется снова, когда связь вернётся, каждые 2 минуты и при возврате на вкладку.
 - Очередь сохраняется после выхода и отправляется при следующем входе того же аккаунта.
 
@@ -300,6 +304,7 @@
 
 ## Sauvegarde sans internet
 - Chaque sauvegarde (score, pièces, boutique, succès, réglages) entre dans la file `cloudOutbox_v2` et part en une seule requête.
+- Les changements ajoutés à une sauvegarde pendant qu’elle est déjà envoyée (par exemple un vaisseau débloqué juste après la récompense d’un boss) ne sont pas retirés de la file : ils restent et partent à l’envoi suivant.
 - Sans connexion, ou si le serveur refuse, la sauvegarde reste dans la file. Elle est renvoyée au retour de la connexion, toutes les 2 minutes, et quand vous revenez sur l'onglet.
 - La file survit à la déconnexion et part à la prochaine connexion du même compte.
 
@@ -370,6 +375,7 @@
 
 ## Guardar sin internet
 - Cada guardado (puntuación, monedas, tienda, logros, ajustes) entra en la cola `cloudOutbox_v2` y se envía en una sola petición.
+- Los cambios añadidos a un guardado mientras ya se está enviando (por ejemplo una nave desbloqueada justo después de la recompensa de un jefe) no se quitan de la cola: se quedan y salen en el siguiente envío.
 - Sin conexión, o si el servidor lo rechaza, el guardado se queda en la cola. Se envía de nuevo al volver la conexión, cada 2 minutos y al volver a la pestaña.
 - La cola se mantiene tras cerrar sesión y se envía la próxima vez que entra la misma cuenta.
 
