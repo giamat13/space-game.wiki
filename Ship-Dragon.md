@@ -11,9 +11,10 @@
 | נזק כדור | ×5.0 |
 | HP מקסימלי | 800 |
 | צבע | `#ffaa33` |
-| פתיחה | ניצחון על [גור הדרקון](Boss-Dragon-Whelp) בשלב 25 |
+| פתיחה | ניצחון על [גור הדרקון](Boss-Dragon-Whelp) בשלב 25, ואז קנייה ב-50,000 מטבעות |
 
 ## איך פותחים
+- אחרי הניצחון הספינה לא נפתחת מעצמה: היא מופיעה בתפריט החלליות עם מסגרת זהב, וצריך **לקנות אותה ב-50,000 מטבעות**. ראו [בוסים: דילוג, מכה אחת וקנייה](Mech-Boss-Skip-OneHit).
 - מביסים את [גור הדרקון](Boss-Dragon-Whelp) בשלב 25 (`unlockLevel: 25`). בשלב הזה גם נגמרים שלבי החימום של החללית.
 
 ## יכולת
@@ -45,9 +46,10 @@
 | Bullet damage | ×5.0 |
 | Max HP | 800 |
 | Colour | `#ffaa33` |
-| Unlock | beat [Dragon Whelp](Boss-Dragon-Whelp) at level 25 |
+| Unlock | beat [Dragon Whelp](Boss-Dragon-Whelp) at level 25, then buy for 50,000 coins |
 
 ## How to unlock
+- After the win the ship does not unlock by itself: it shows in the ship menu with a gold frame and must be **bought for 50,000 coins**. See [Bosses: skip, one-hit kill and buying](Mech-Boss-Skip-OneHit).
 - Beat the [Dragon Whelp](Boss-Dragon-Whelp), which appears at level 25 (`unlockLevel: 25`). This is also where the ship's warm-up levels end.
 
 ## Ability
@@ -79,9 +81,10 @@
 | ضرر الرصاصة | ×5.0 |
 | أقصى صحة | 800 |
 | اللون | `#ffaa33` |
-| الفتح | هزيمة [جرو التنين](Boss-Dragon-Whelp) في المرحلة 25 |
+| الفتح | هزيمة [جرو التنين](Boss-Dragon-Whelp) في المرحلة 25، ثم الشراء بـ 50,000 عملة |
 
 ## كيف تفتحها
+- بعد الفوز لا تُفتح السفينة تلقائيًا: تظهر في قائمة السفن بإطار ذهبي ويجب **شراؤها بـ 50,000 عملة**. انظر [الزعماء: التخطي والضربة الواحدة والشراء](Mech-Boss-Skip-OneHit).
 - هزيمة [جرو التنين](Boss-Dragon-Whelp) الذي يظهر عند المرحلة 25 (`unlockLevel: 25`). عندها أيضًا تنتهي مستويات الإحماء لهذه السفينة.
 
 ## القدرة
@@ -113,9 +116,10 @@
 | Урон пули | ×5.0 |
 | Макс. HP | 800 |
 | Цвет | `#ffaa33` |
-| Открытие | победа над [Детёнышем дракона](Boss-Dragon-Whelp) на уровне 25 |
+| Открытие | победа над [Детёнышем дракона](Boss-Dragon-Whelp) на уровне 25, затем покупка за 50 000 монет |
 
 ## Как открыть
+- После победы корабль не открывается сам: он появляется в меню кораблей в золотой рамке, и его нужно **купить за 50 000 монет**. См. [Боссы: пропуск, убийство одним ударом и покупка](Mech-Boss-Skip-OneHit).
 - Победить [Детёныша дракона](Boss-Dragon-Whelp), который появляется на уровне 25 (`unlockLevel: 25`). На этом уровне заканчиваются и разминочные уровни корабля.
 
 ## Способность
@@ -147,9 +151,10 @@
 | Dégâts du projectile | ×5.0 |
 | PV max | 800 |
 | Couleur | `#ffaa33` |
-| Déblocage | vaincre le [Dragonneau](Boss-Dragon-Whelp) au niveau 25 |
+| Déblocage | vaincre le [Dragonneau](Boss-Dragon-Whelp) au niveau 25, puis l'acheter 50 000 pièces |
 
 ## Comment le débloquer
+- Après la victoire, le vaisseau ne se débloque pas seul : il apparaît dans le menu avec un cadre doré et il faut **l'acheter 50 000 pièces**. Voir [Boss : saut, mort en un coup et achat](Mech-Boss-Skip-OneHit).
 - Vaincre le [Dragonneau](Boss-Dragon-Whelp), qui apparaît au niveau 25 (`unlockLevel: 25`). C'est aussi là que se terminent les niveaux d'échauffement du vaisseau.
 
 ## Capacité
@@ -181,9 +186,10 @@
 | Daño de la bala | ×5.0 |
 | Vida máx. | 800 |
 | Color | `#ffaa33` |
-| Desbloqueo | vencer al [Dragoncillo](Boss-Dragon-Whelp) en el nivel 25 |
+| Desbloqueo | vencer al [Dragoncillo](Boss-Dragon-Whelp) en el nivel 25, luego comprarla por 50 000 monedas |
 
 ## Cómo desbloquearla
+- Tras la victoria la nave no se desbloquea sola: aparece en el menú con un marco dorado y hay que **comprarla por 50 000 monedas**. Ver [Jefes: saltar, muerte de un golpe y compra](Mech-Boss-Skip-OneHit).
 - Vencer al [Dragoncillo](Boss-Dragon-Whelp), que aparece en el nivel 25 (`unlockLevel: 25`). Ahí terminan también los niveles de calentamiento de la nave.
 
 ## Habilidad

@@ -38,6 +38,7 @@
 | [Joker](Ship-Joker) | לנצח את [הליצן](Boss-Joker) בשלב 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Ivory](Ship-Ivory) | לנצח את [ניבי התאומים](Boss-Twins) בשלב 15 | [שן המגן](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | לנצח את [גור הדרקון](Boss-Dragon-Whelp) בשלב 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Cube King](Ship-Cube-King) | לנצח את [מלך הקוביות](Boss-Cubeking) בשלב 50, ואז לקנות ב-75,000 מטבעות | [לייזר ומגן](Ship-Cube-King) |
 
 <a name="he-enemies"></a>
 
@@ -181,6 +182,7 @@ The complete guide to **SPACE GAME**: ships, enemies, bosses and mechanics. Ever
 | [Joker](Ship-Joker) | Beat [The Jester](Boss-Joker) at level 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Ivory](Ship-Ivory) | Beat [Twin Fangs](Boss-Twins) at level 15 | [Tooth Shield](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | Beat [Dragon Whelp](Boss-Dragon-Whelp) at level 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Cube King](Ship-Cube-King) | Beat [Cube King](Boss-Cubeking) at level 50, then buy for 75,000 coins | [Laser & Shield](Ship-Cube-King) |
 
 <a name="en-enemies"></a>
 
@@ -324,6 +326,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Joker](Ship-Joker) | هزيمة [المهرج](Boss-Joker) في المرحلة 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Ivory](Ship-Ivory) | هزيمة [النابان التوأمان](Boss-Twins) في المرحلة 15 | [درع السن](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | هزيمة [جرو التنين](Boss-Dragon-Whelp) في المرحلة 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Cube King](Ship-Cube-King) | هزيمة [ملك المكعبات](Boss-Cubeking) في المرحلة 50، ثم الشراء بـ 75,000 عملة | [ليزر ودرع](Ship-Cube-King) |
 
 <a name="ar-enemies"></a>
 
@@ -467,6 +470,7 @@ Tricks that ranked-up bosses borrow. [Bricks](Mut-Bricks) · [Dusk](Mut-Dusk) ·
 | [Joker](Ship-Joker) | Победить [Шута](Boss-Joker) на уровне 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Ivory](Ship-Ivory) | Победить [Клыки-Близнецы](Boss-Twins) на уровне 15 | [Зуб-щит](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | Победить [Детёныша дракона](Boss-Dragon-Whelp) на уровне 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Cube King](Ship-Cube-King) | Победить [Короля Кубов](Boss-Cubeking) на уровне 50, затем купить за 75 000 монет | [Лазер и щит](Ship-Cube-King) |
 
 <a name="ru-enemies"></a>
 
@@ -610,6 +614,7 @@ Le guide complet de **SPACE GAME** : vaisseaux, ennemis, boss et mécaniques. Ch
 | [Joker](Ship-Joker) | Vaincre [Le Bouffon](Boss-Joker) au niveau 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Ivory](Ship-Ivory) | Vaincre [Crocs Jumeaux](Boss-Twins) au niveau 15 | [Bouclier-dent](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | Vaincre le [Dragonneau](Boss-Dragon-Whelp) au niveau 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Cube King](Ship-Cube-King) | Vaincre le [Roi des Cubes](Boss-Cubeking) au niveau 50, puis l'acheter 75 000 pièces | [Laser et bouclier](Ship-Cube-King) |
 
 <a name="fr-enemies"></a>
 
@@ -753,6 +758,7 @@ La guía completa de **SPACE GAME**: naves, enemigos, jefes y mecánicas. Cada p
 | [Joker](Ship-Joker) | Derrotar a [El Bufón](Boss-Joker) en el nivel 10 | [Joker Chaos](Ability-Joker-Chaos) |
 | [Ivory](Ship-Ivory) | Derrotar a [Colmillos Gemelos](Boss-Twins) en el nivel 15 | [Escudo-diente](Ship-Ivory) |
 | [Dragon](Ship-Dragon) | Vencer al [Dragoncillo](Boss-Dragon-Whelp) en el nivel 25 | [Dragon Inferno](Ability-Dragon-Inferno) |
+| [Cube King](Ship-Cube-King) | Vencer al [Rey de los Cubos](Boss-Cubeking) en el nivel 50, luego comprarla por 75 000 monedas | [Láser y escudo](Ship-Cube-King) |
 
 <a name="es-enemies"></a>
 

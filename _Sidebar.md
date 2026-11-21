@@ -16,6 +16,7 @@
 - [Ship Classic](Ship-Classic)
 - [Ivory](Ship-Ivory)
 - [Baby Dragon](Ship-Dragon)
+- [Cube King](Ship-Cube-King)
 
 - [Settings](Settings)
 - [Languages](Languages)
@@ -23,3 +24,4 @@
 - [Developer Debug](Developer-Debug)
 - [Deployment](Deployment)
 - [Contributing](Contributing)
+- [Boss skip, one-hit, buying](Mech-Boss-Skip-OneHit)
