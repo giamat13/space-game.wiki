@@ -7,6 +7,7 @@
 | קצב ירי | ×2.5 |
 | מהירות כדור | ×2.0 |
 | נזק כדור | ×6.0 |
+| מראה הירי | קובייה סגולה מסתובבת עם מסגרת זהב (`.bullet-cube_king`), לא להבה כמו של [דרקון](Ship-Dragon) |
 | HP מקסימלי | 900 |
 | צבע | `#a23cf0` |
 | פתיחה | ניצחון על [מלך הקוביות](Boss-Cubeking) בשלב 50, ואז קנייה ב-75,000 מטבעות |
@@ -35,6 +36,7 @@
 | Fire rate | ×2.5 |
 | Bullet speed | ×2.0 |
 | Bullet damage | ×6.0 |
+| Shot look | a spinning violet cube with a gold edge (`.bullet-cube_king`), not a flame like the [Dragon](Ship-Dragon)'s |
 | Max HP | 900 |
 | Colour | `#a23cf0` |
 | Unlock | beat the [Cube King](Boss-Cubeking) at level 50, then buy for 75,000 coins |
@@ -63,6 +65,7 @@
 | معدل الإطلاق | ×2.5 |
 | سرعة الرصاصة | ×2.0 |
 | ضرر الرصاصة | ×6.0 |
+| شكل الطلقة | مكعب بنفسجي يدور بحافة ذهبية (`.bullet-cube_king`)، وليس لهبًا مثل طلقة [التنين](Ship-Dragon) |
 | أقصى صحة | 900 |
 | اللون | `#a23cf0` |
 | الفتح | هزيمة [ملك المكعبات](Boss-Cubeking) في المرحلة 50، ثم الشراء بـ 75,000 عملة |
@@ -91,6 +94,7 @@
 | Скорострельность | ×2.5 |
 | Скорость пули | ×2.0 |
 | Урон пули | ×6.0 |
+| Вид выстрела | вращающийся фиолетовый куб с золотой кромкой (`.bullet-cube_king`), а не пламя, как у [Дракона](Ship-Dragon) |
 | Макс. HP | 900 |
 | Цвет | `#a23cf0` |
 | Открытие | победа над [Королём Кубов](Boss-Cubeking) на уровне 50, затем покупка за 75 000 монет |
@@ -119,6 +123,7 @@
 | Cadence de tir | ×2.5 |
 | Vitesse du projectile | ×2.0 |
 | Dégâts du projectile | ×6.0 |
+| Aspect du tir | un cube violet qui tourne, bordé d'or (`.bullet-cube_king`), et non une flamme comme celle du [Dragon](Ship-Dragon) |
 | PV max | 900 |
 | Couleur | `#a23cf0` |
 | Déblocage | vaincre le [Roi des Cubes](Boss-Cubeking) au niveau 50, puis l'acheter 75 000 pièces |
@@ -147,6 +152,7 @@
 | Cadencia de disparo | ×2.5 |
 | Velocidad de la bala | ×2.0 |
 | Daño de la bala | ×6.0 |
+| Aspecto del disparo | un cubo violeta que gira con borde dorado (`.bullet-cube_king`), no una llama como la del [Dragón](Ship-Dragon) |
 | Vida máx. | 900 |
 | Color | `#a23cf0` |
 | Desbloqueo | vencer al [Rey de los Cubos](Boss-Cubeking) en el nivel 50, luego comprarla por 75 000 monedas |
