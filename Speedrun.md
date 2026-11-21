@@ -16,6 +16,8 @@
 | `bosses_5` | 5 בוסים | בוסים |
 | `bosses_10` | 10 בוסים | בוסים |
 
+> בוס שהובס ביכולת המיוחדת שהורגת בפגיעה אחת (ראו [בוסים: דילוג, מכה אחת וקנייה](Mech-Boss-Skip-OneHit)) **לא נספר** ביעדי הבוסים. אם קבעת שיא עם הריגה כזו, הבוס לא נחשב והספירה ממשיכה לבוס הבא שתהרוג בדרך רגילה.
+
 ## יעדים מותאמים אישית
 
 - אפשר להוסיף יעד משלכם: ניקוד או שלב, עם מספר כלשהו.
@@ -55,6 +57,8 @@ Time challenges with their own leaderboards. The game measures the time from the
 | `bosses_1` | One boss | Bosses |
 | `bosses_5` | 5 bosses | Bosses |
 | `bosses_10` | 10 bosses | Bosses |
+
+> A boss killed with the one-hit special power (see [Bosses: skip, one-hit kill and buying](Mech-Boss-Skip-OneHit)) **does not count** toward the boss goals. If a run would set a record with such a kill, that boss is ignored and the count waits for the next boss you kill normally.
 
 ## Custom goals
 
@@ -96,6 +100,8 @@ Time challenges with their own leaderboards. The game measures the time from the
 | `bosses_5` | 5 زعماء | زعماء |
 | `bosses_10` | 10 زعماء | زعماء |
 
+> الزعيم الذي يُقتل بالقدرة الخاصة ذات الضربة الواحدة (انظر [الزعماء: التخطي والضربة الواحدة والشراء](Mech-Boss-Skip-OneHit)) **لا يُحتسب** في أهداف الزعماء. ينتظر العد الزعيم التالي الذي تقتله بالطريقة العادية.
+
 ## أهداف مخصصة
 
 - يمكنك إضافة هدف خاص بك: نقاط أو مرحلة، بأي رقم.
@@ -135,6 +141,8 @@ Time challenges with their own leaderboards. The game measures the time from the
 | `bosses_1` | Один босс | Боссы |
 | `bosses_5` | 5 боссов | Боссы |
 | `bosses_10` | 10 боссов | Боссы |
+
+> Босс, убитый специальной силой одним ударом (см. [Боссы: пропуск, убийство одним ударом и покупка](Mech-Boss-Skip-OneHit)), **не засчитывается** в целях по боссам. Счёт ждёт следующего босса, убитого обычным способом.
 
 ## Свои цели
 
@@ -176,6 +184,8 @@ Défis de temps avec leur propre classement. Le jeu mesure le temps depuis le d�
 | `bosses_5` | 5 boss | Boss |
 | `bosses_10` | 10 boss | Boss |
 
+> Un boss tué avec le pouvoir spécial en un coup (voir [Boss : saut, mort en un coup et achat](Mech-Boss-Skip-OneHit)) **ne compte pas** pour les objectifs de boss. Le compte attend le prochain boss tué normalement.
+
 ## Objectifs personnalisés
 
 - Vous pouvez ajouter votre propre objectif : un score ou un niveau, avec le nombre de votre choix.
@@ -215,6 +225,8 @@ Desafíos de tiempo con su propia clasificación. El juego mide el tiempo desde 
 | `bosses_1` | Un jefe | Jefes |
 | `bosses_5` | 5 jefes | Jefes |
 | `bosses_10` | 10 jefes | Jefes |
+
+> Un jefe eliminado con el poder especial de un golpe (ver [Jefes: saltar, muerte de un golpe y compra](Mech-Boss-Skip-OneHit)) **no cuenta** para los objetivos de jefes. El conteo espera al siguiente jefe que mates de forma normal.
 
 ## Objetivos personalizados
 
